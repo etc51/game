@@ -1,0 +1,2400 @@
+{
+  "country": "United States of America",
+  "iso3": "USA",
+  "asOf": "2026-12-26",
+  "methodology": {
+    "cutoff": "Only information observable on or before 2026-12-26 is used.",
+    "quantityRule": "Inventory, secondary inventory summaries, projected deliveries, programs of record, statutory minima and authorized end strength are labeled separately and are not interchangeable.",
+    "unknownRule": "Unknown values are null and carry a gapId resolved in researchGaps.",
+    "partyCoverage": "Targeted, not exhaustive: Democrats and Republicans are included for congressional representation; Libertarian, Green, Constitution and Reform are explicitly listed in the FEC other-party-committee summary; Working Families and Forward are included for separately verified federal activity without implying national party committee status.",
+    "scenarioRule": "Every scenario hook is fictional and is not a forecast, even where it cites a real structural condition."
+  },
+  "sources": [
+    {
+      "sourceId": "dod-uniformed-services",
+      "title": "Uniformed Services / Our Forces",
+      "publisher": "U.S. Department of Defense",
+      "url": "https://www.defense.gov/About/Military-Departments/Uniformed-Services",
+      "sourceDate": null,
+      "sourceDateStatus": "not stated on the page",
+      "observedAsOf": "2026-12-26",
+      "accessedDate": "2026-12-26",
+      "gapId": "source-date-dod-service-pages"
+    },
+    {
+      "sourceId": "demographics-2024",
+      "title": "2024 Demographics Report: Profile of the Military Community",
+      "publisher": "Military OneSource / Department of Defense",
+      "url": "https://download.militaryonesource.mil/12038/MOS/Reports/2024-demographics-report.pdf",
+      "sourceDate": "2024 report year",
+      "observedAsOf": "2024-09",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "ndaa-2026",
+      "title": "FY2026 National Defense Authorization Act, Public Law 119-60, sections 401 and 411",
+      "publisher": "U.S. Government Publishing Office",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+      "sourceDate": "2025-12-18",
+      "observedAsOf": "FY2026; active end strengths authorized for 2026-09-30",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "crs-coastguard-personnel",
+      "title": "Coast Guard personnel and FY2026 authorization overview",
+      "publisher": "Congressional Research Service",
+      "url": "https://www.congress.gov/crs-product/R46783",
+      "sourceDate": "2026-05-08",
+      "observedAsOf": "FY2026",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "army-equipment-2019",
+      "title": "Operationalizing DLA's Support to the Army",
+      "publisher": "U.S. Army",
+      "url": "https://www.army.mil/article/219020/operationalizing_dlas_support_to_the_army",
+      "sourceDate": "2019-11-04",
+      "observedAsOf": "2019-11-04; used only to identify major equipment families",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "army-procurement-fy2026",
+      "title": "FY2026 Procurement of Weapons and Tracked Combat Vehicles",
+      "publisher": "Assistant Secretary of the Army (Financial Management and Comptroller)",
+      "url": "https://www.asafm.army.mil/Portals/72/Documents/BudgetMaterial/2026/Discretionary%20Budget/Procurement/Procurement%20of%20Weapons%20and%20Tracked%20Combat%20Vehicles.pdf",
+      "sourceDate": "2025-06-11",
+      "observedAsOf": "FY2026 budget request documentation",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "crs-navy-2026",
+      "title": "Navy Force Structure and Shipbuilding Plans",
+      "publisher": "Congressional Research Service",
+      "url": "https://www.congress.gov/crs-product/RL32665",
+      "sourceDate": "2026-01-20",
+      "observedAsOf": "2025-10-01 for the 293-ship count",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "aerocorner-navy-2026",
+      "title": "How Many Ships Does the US Navy Have?",
+      "publisher": "AeroCorner, summarizing the Naval Vessel Register",
+      "url": "https://aerocorner.com/blog/how-many-ships-does-the-us-navy-have/",
+      "sourceDate": "2026-11-20",
+      "observedAsOf": "2026-11-12",
+      "accessedDate": "2026-12-26",
+      "evidenceTier": "secondary inventory summary"
+    },
+    {
+      "sourceId": "navy-shipbuilding-2026",
+      "title": "Navy Shipbuilding Plan",
+      "publisher": "U.S. Department of the Navy",
+      "url": "https://media.defense.gov/2026/May/11/2003928909/-1/-1/1/NAVY%20SHIPBUILDING%20PLAN%20MAY%202026.PDF",
+      "sourceDate": "2026-05-11",
+      "observedAsOf": "2026 planning document",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "airforce-almanac-2026",
+      "title": "2026 USAF & USSF Almanac: Total Aircraft Inventory",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+      "sourceDate": "2026-06-18",
+      "observedAsOf": "2025-09-30",
+      "accessedDate": "2026-12-26",
+      "evidenceTier": "independent almanac; TAI snapshot, not readiness"
+    },
+    {
+      "sourceId": "usmc-aviation-2026",
+      "title": "2026 Marine Corps Aviation Plan",
+      "publisher": "U.S. Marine Corps",
+      "url": "https://media.defense.gov/2026/Feb/10/2003873872/-1/-1/0/260210-USMC-2026-AVIATION-PLAN.PDF",
+      "sourceDate": "2026-02-10",
+      "observedAsOf": "2026 plan; delivery and force-design values are not current inventory",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "usmc-ch53e-ea-2026",
+      "title": "CH-53K Environmental Assessment, final",
+      "publisher": "U.S. Marine Corps",
+      "url": "https://www.miramar.marines.mil/Portals/164/WCB%20CH-53K_EA_FINAL.pdf",
+      "sourceDate": "2026-01",
+      "observedAsOf": "2026-01",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "gao-spaceforce-2026",
+      "title": "Space Force personnel, reserve construct and organizational challenges",
+      "publisher": "U.S. Government Accountability Office",
+      "url": "https://www.gao.gov/assets/890/887689.pdf",
+      "sourceDate": "2026-07-14",
+      "observedAsOf": "FY2025 personnel; organizational observations through 2026-02 where stated",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "spacecom-dsp-2026",
+      "title": "USSF Retires DSP Constellation, Prepares for Next-Gen OPIR",
+      "publisher": "U.S. Space Command",
+      "url": "https://www.spacecom.mil/Newsroom/News/Article-Display/Article/4617500/ussf-retires-dsp-constellation-prepares-for-next-gen-opir/",
+      "sourceDate": "2026-09",
+      "observedAsOf": "2026-09",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "uscg-fy2026-factsheet",
+      "title": "FY2026 President's Budget Coast Guard Fact Sheet",
+      "publisher": "U.S. Coast Guard / Department of Homeland Security",
+      "url": "https://media.defense.gov/2025/Jun/11/2003737161/-1/-1/0/FY%202026%20PRESIDENT'S%20BUDGET%20FACT%20SHEET_6.3.25%20508%20COMPLIANT%2006112025.PDF",
+      "sourceDate": "2025-06-11",
+      "observedAsOf": "FY2026 budget documentation; not an inventory count",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "uscg-fy2027-budget",
+      "title": "FY2027 Budget in Brief: United States Coast Guard",
+      "publisher": "U.S. Department of Homeland Security",
+      "url": "https://www.dhs.gov/sites/default/files/2026-04/26_0403_ocfo_fy27-budget-united-states-coast-guard.pdf",
+      "sourceDate": "2026-04-03",
+      "observedAsOf": "FY2027 planning document",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "uscg-hearing-2026",
+      "title": "Coast Guard missions and personnel requirements hearing",
+      "publisher": "U.S. Government Publishing Office",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65555/html/CHRG-119hhrg65555.htm",
+      "sourceDate": "2026-07-30",
+      "observedAsOf": "2026-07-30",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "crs-congress-2026",
+      "title": "Membership of the 119th Congress and 2026 election results",
+      "publisher": "Congressional Research Service via Congress.gov",
+      "url": "https://www.congress.gov/crs-product/R48647",
+      "sourceDate": "2026-12-17",
+      "observedAsOf": "After the 2026-11-03 election; published 2026-12-17",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "fec-18mo-2026",
+      "title": "Statistical Summary of 18-Month Campaign Activity of the 2025-2026 Election Cycle",
+      "publisher": "Federal Election Commission",
+      "url": "https://www.fec.gov/updates/statistical-summary-of-18-month-campaign-activity-of-the-2025-2026-election-cycle/",
+      "sourceDate": "2026-10-01",
+      "observedAsOf": "2025-01-01 through 2026-06-30",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "fec-wfp",
+      "title": "Working Families Party PAC committee profile, C00606962",
+      "publisher": "Federal Election Commission",
+      "url": "https://www.fec.gov/data/committee/C00606962/",
+      "sourceDate": "2026-10-14 coverage endpoint",
+      "observedAsOf": "2025-01-01 through 2026-10-14",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "fec-forward-calendar",
+      "title": "2026 Congressional Pre-election Reporting Dates",
+      "publisher": "Federal Election Commission",
+      "url": "https://www.fec.gov/help-candidates-and-committees/dates-and-deadlines/2026-reporting-dates/congressional-pre-election-reporting-dates-2026/",
+      "sourceDate": "2026 reporting calendar",
+      "observedAsOf": "Utah Forward Party convention on 2026-04-11",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "census-vintage-2026",
+      "title": "U.S. Population Growth Slows Due to Historically Low Net International Migration",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "sourceDate": "2026-12-17",
+      "observedAsOf": "2025-07-01 through 2026-07-01",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "census-popclock-2026",
+      "title": "Population Clock: Vintage 2026 annual population estimate",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://www.census.gov/popclock/",
+      "sourceDate": "2026-12-17 Vintage 2026 release",
+      "observedAsOf": "2026-07-01",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "bea-gdp-q3-2026",
+      "title": "GDP Third Estimate, Industries, Corporate Profits, State GDP and State Personal Income, 3rd Quarter 2026",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "sourceDate": "2026-12-23",
+      "observedAsOf": "2026 Q3",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "bea-current-account-q3-2026",
+      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "sourceDate": "2026-12-18",
+      "observedAsOf": "2026 Q3",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "bls-jobs-nov-2026",
+      "title": "The Employment Situation — November 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "sourceDate": "2026-12-04",
+      "observedAsOf": "2026-11",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "bls-cpi-nov-2026",
+      "title": "Consumer Price Index — November 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "sourceDate": "2026-12-10",
+      "observedAsOf": "2026-11",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "fomc-2026-12",
+      "title": "Federal Reserve issues FOMC statement and implementation note",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "sourceDate": "2026-12-09",
+      "observedAsOf": "Effective 2026-12-10",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "treasury-debt-2026-12-23",
+      "title": "Debt to the Penny, record date 2026-12-23",
+      "publisher": "U.S. Treasury Fiscal Data",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:eq:2026-12-23",
+      "sourceDate": "2026-12-24 update",
+      "observedAsOf": "2026-12-23",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "treasury-mts-nov-2026",
+      "title": "Monthly Treasury Statement, November 2026",
+      "publisher": "U.S. Department of the Treasury",
+      "url": "https://fiscal.treasury.gov/files/reports-statements/mts/mts1126.pdf",
+      "sourceDate": "2026-12-10",
+      "observedAsOf": "2026-11 and FY2027 year-to-date",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "eia-electricity-2026",
+      "title": "EIA forecasts record U.S. electricity generation in 2026",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/pressroom/releases/press592.php",
+      "sourceDate": "2026-09-09",
+      "observedAsOf": "Forecast for calendar year 2026 made on 2026-09-09",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "eia-ercot-2026",
+      "title": "High data-center demand scenario and ERCOT wholesale prices",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67344",
+      "sourceDate": "2026-03-12",
+      "observedAsOf": "Modeled 2027 high-demand scenario, not an observed price",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "nasa-fy2027",
+      "title": "Fiscal Year 2027 Budget Request",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/budgets-plans-and-reports/fiscal-year-2027-budget-request/",
+      "sourceDate": "2026-05-27",
+      "observedAsOf": "FY2027 request",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "nasa-artemis-2026",
+      "title": "NASA FY2027 Budget Request Prioritizes Moon, Mars Exploration",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/budgets-plans-and-reports/nasa-fiscal-year-2027-budget-request-prioritizes-moon-mars-exploration/",
+      "sourceDate": "2026-05-27",
+      "observedAsOf": "Program status and plans announced 2026-05-27",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "sourceId": "nasa-artemis-iii-architecture",
+      "title": "NASA Refines Artemis III Mission Architecture",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/game-changing-development-program/human-landing-system-program/nasa-refines-artemis-iii-mission-architecture-to-accelerate-lunar-landings/",
+      "sourceDate": "2026-05-27",
+      "observedAsOf": "Mission plan announced 2026-05-27",
+      "accessedDate": "2026-12-26"
+    }
+  ],
+  "parties": [
+    {
+      "name": "Democratic Party",
+      "abbreviation": "D",
+      "inclusionBasis": "Congressional representation",
+      "federalStatus": "Major party represented in Congress; 45 Senate Democrats plus two independents caucusing with Democrats, and 213 House Democrats in the cited post-election snapshot.",
+      "congressionalBalance": {
+        "senateDemocrats": 45,
+        "senateIndependentsCaucusingWithDemocrats": 2,
+        "houseDemocrats": 213
+      },
+      "source": {
+        "sourceId": "crs-congress-2026",
+        "url": "https://www.congress.gov/crs-product/R48647",
+        "sourceDate": "2026-12-17",
+        "observedAsOf": "After the 2026-11-03 election",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    {
+      "name": "Republican Party",
+      "abbreviation": "R",
+      "inclusionBasis": "Congressional representation",
+      "federalStatus": "Major party represented in Congress; 53 Senate Republicans and 221 House Republicans in the cited post-election snapshot.",
+      "congressionalBalance": {
+        "senateRepublicans": 53,
+        "houseRepublicans": 221
+      },
+      "source": {
+        "sourceId": "crs-congress-2026",
+        "url": "https://www.congress.gov/crs-product/R48647",
+        "sourceDate": "2026-12-17",
+        "observedAsOf": "After the 2026-11-03 election",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    {
+      "name": "Libertarian Party",
+      "abbreviation": "LP",
+      "inclusionBasis": "Explicitly listed by the FEC among other party committees",
+      "federalStatus": "Included in the FEC 18-month statistical summary; this record does not assert congressional representation.",
+      "source": {
+        "sourceId": "fec-18mo-2026",
+        "url": "https://www.fec.gov/updates/statistical-summary-of-18-month-campaign-activity-of-the-2025-2026-election-cycle/",
+        "sourceDate": "2026-10-01",
+        "observedAsOf": "2025-01-01 through 2026-06-30",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    {
+      "name": "Green Party",
+      "abbreviation": "GP",
+      "inclusionBasis": "Explicitly listed by the FEC among other party committees",
+      "federalStatus": "Included in the FEC 18-month statistical summary; this record does not assert congressional representation.",
+      "source": {
+        "sourceId": "fec-18mo-2026",
+        "url": "https://www.fec.gov/updates/statistical-summary-of-18-month-campaign-activity-of-the-2025-2026-election-cycle/",
+        "sourceDate": "2026-10-01",
+        "observedAsOf": "2025-01-01 through 2026-06-30",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    {
+      "name": "Constitution Party",
+      "abbreviation": "CP",
+      "inclusionBasis": "Explicitly listed by the FEC among other party committees",
+      "federalStatus": "Included in the FEC 18-month statistical summary; this record does not assert congressional representation.",
+      "source": {
+        "sourceId": "fec-18mo-2026",
+        "url": "https://www.fec.gov/updates/statistical-summary-of-18-month-campaign-activity-of-the-2025-2026-election-cycle/",
+        "sourceDate": "2026-10-01",
+        "observedAsOf": "2025-01-01 through 2026-06-30",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    {
+      "name": "Reform Party",
+      "abbreviation": "RP",
+      "inclusionBasis": "Explicitly listed by the FEC among other party committees",
+      "federalStatus": "Included in the FEC 18-month statistical summary; this record does not assert congressional representation.",
+      "source": {
+        "sourceId": "fec-18mo-2026",
+        "url": "https://www.fec.gov/updates/statistical-summary-of-18-month-campaign-activity-of-the-2025-2026-election-cycle/",
+        "sourceDate": "2026-10-01",
+        "observedAsOf": "2025-01-01 through 2026-06-30",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    {
+      "name": "Working Families Party",
+      "abbreviation": "WFP",
+      "inclusionBasis": "Separately verified federal committee activity",
+      "federalStatus": "FEC committee C00606962 is an active qualified hybrid PAC registered on 2016-01-26. A hybrid PAC is not equated here with a national party committee.",
+      "fecCommitteeId": "C00606962",
+      "source": {
+        "sourceId": "fec-wfp",
+        "url": "https://www.fec.gov/data/committee/C00606962/",
+        "sourceDate": "2026-10-14 coverage endpoint",
+        "observedAsOf": "2025-01-01 through 2026-10-14",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    {
+      "name": "Forward Party",
+      "abbreviation": "FWD",
+      "inclusionBasis": "Separately verified federally listed state-party activity",
+      "federalStatus": "The FEC calendar records a Utah Forward Party convention on 2026-04-11; this does not establish national party committee status.",
+      "source": {
+        "sourceId": "fec-forward-calendar",
+        "url": "https://www.fec.gov/help-candidates-and-committees/dates-and-deadlines/2026-reporting-dates/congressional-pre-election-reporting-dates-2026/",
+        "sourceDate": "2026 reporting calendar",
+        "observedAsOf": "2026-04-11",
+        "accessedDate": "2026-12-26"
+      }
+    }
+  ],
+  "congressionalBalance": {
+    "senate": {
+      "republican": 53,
+      "democratic": 45,
+      "independentsCaucusingWithDemocrats": 2,
+      "total": 100
+    },
+    "house": {
+      "republican": 221,
+      "democratic": 213,
+      "vacant": 1,
+      "totalSeatsIncludingVacancy": 435,
+      "vacancyNote": "Georgia's 14th district after Marjorie Taylor Greene's departure on 2026-01-05."
+    },
+    "source": {
+      "sourceId": "crs-congress-2026",
+      "url": "https://www.congress.gov/crs-product/R48647",
+      "sourceDate": "2026-12-17",
+      "observedAsOf": "After the 2026-11-03 election",
+      "accessedDate": "2026-12-26"
+    }
+  },
+  "military": {
+    "branches": [
+      {
+        "name": "U.S. Army",
+        "shortName": "Army",
+        "role": "Land warfare and sustained ground operations; one of the six armed forces.",
+        "authorizedActiveEndStrength": {
+          "value": 454000,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "2026-09-30",
+          "note": "FY2026 NDAA section 401 authorization, not actual assigned strength.",
+          "source": {
+            "sourceId": "ndaa-2026",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+            "sourceDate": "2025-12-18",
+            "observedAsOf": "2026-09-30",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "actualActivePersonnel": {
+          "value": null,
+          "status": "unknown",
+          "note": "No cutoff-aligned official actual-strength figure was verified.",
+          "gapId": "actual-active-personnel"
+        },
+        "reserveComponents": [
+          "Army National Guard",
+          "Army Reserve"
+        ],
+        "structureSource": {
+          "sourceId": "dod-uniformed-services",
+          "url": "https://www.defense.gov/About/Military-Departments/Uniformed-Services",
+          "sourceDate": null,
+          "sourceDateStatus": "not stated on the page",
+          "observedAsOf": "2026-12-26",
+          "accessedDate": "2026-12-26",
+          "gapId": "source-date-dod-service-pages"
+        }
+      },
+      {
+        "name": "U.S. Marine Corps",
+        "shortName": "Marine Corps",
+        "role": "Expeditionary and amphibious operations; one of the six armed forces.",
+        "authorizedActiveEndStrength": {
+          "value": 172300,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "2026-09-30",
+          "note": "FY2026 NDAA section 401 authorization, not actual assigned strength.",
+          "source": {
+            "sourceId": "ndaa-2026",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+            "sourceDate": "2025-12-18",
+            "observedAsOf": "2026-09-30",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "actualActivePersonnel": {
+          "value": null,
+          "status": "unknown",
+          "gapId": "actual-active-personnel"
+        },
+        "reserveComponents": [
+          "Marine Corps Reserve"
+        ],
+        "structureSource": {
+          "sourceId": "dod-uniformed-services",
+          "url": "https://www.defense.gov/About/Military-Departments/Uniformed-Services",
+          "sourceDate": null,
+          "sourceDateStatus": "not stated on the page",
+          "observedAsOf": "2026-12-26",
+          "accessedDate": "2026-12-26",
+          "gapId": "source-date-dod-service-pages"
+        }
+      },
+      {
+        "name": "U.S. Navy",
+        "shortName": "Navy",
+        "role": "Maritime operations, sea control and naval power projection; one of the six armed forces.",
+        "authorizedActiveEndStrength": {
+          "value": 334600,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "2026-09-30",
+          "note": "FY2026 NDAA section 401 authorization, not actual assigned strength.",
+          "source": {
+            "sourceId": "ndaa-2026",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+            "sourceDate": "2025-12-18",
+            "observedAsOf": "2026-09-30",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "actualActivePersonnel": {
+          "value": null,
+          "status": "unknown",
+          "gapId": "actual-active-personnel"
+        },
+        "reserveComponents": [
+          "Navy Reserve"
+        ],
+        "structureSource": {
+          "sourceId": "dod-uniformed-services",
+          "url": "https://www.defense.gov/About/Military-Departments/Uniformed-Services",
+          "sourceDate": null,
+          "sourceDateStatus": "not stated on the page",
+          "observedAsOf": "2026-12-26",
+          "accessedDate": "2026-12-26",
+          "gapId": "source-date-dod-service-pages"
+        }
+      },
+      {
+        "name": "U.S. Air Force",
+        "shortName": "Air Force",
+        "role": "Air operations and airpower; one of the six armed forces.",
+        "authorizedActiveEndStrength": {
+          "value": 321500,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "2026-09-30",
+          "note": "FY2026 NDAA section 401 authorization, not actual assigned strength and not a Total Force total.",
+          "source": {
+            "sourceId": "ndaa-2026",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+            "sourceDate": "2025-12-18",
+            "observedAsOf": "2026-09-30",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "actualActivePersonnel": {
+          "value": null,
+          "status": "unknown",
+          "gapId": "actual-active-personnel"
+        },
+        "reserveComponents": [
+          "Air National Guard",
+          "Air Force Reserve"
+        ],
+        "structureSource": {
+          "sourceId": "dod-uniformed-services",
+          "url": "https://www.defense.gov/About/Military-Departments/Uniformed-Services",
+          "sourceDate": null,
+          "sourceDateStatus": "not stated on the page",
+          "observedAsOf": "2026-12-26",
+          "accessedDate": "2026-12-26",
+          "gapId": "source-date-dod-service-pages"
+        }
+      },
+      {
+        "name": "U.S. Space Force",
+        "shortName": "Space Force",
+        "role": "Space operations; one of the six armed forces. It has no traditional separate reserve component and instead uses a single personnel-management construct with full-time and part-time roles.",
+        "authorizedActiveEndStrength": {
+          "value": 10400,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "2026-09-30",
+          "note": "FY2026 NDAA section 401 authorization, not actual assigned strength.",
+          "source": {
+            "sourceId": "ndaa-2026",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+            "sourceDate": "2025-12-18",
+            "observedAsOf": "2026-09-30",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "actualActivePersonnel": {
+          "value": 10185,
+          "unit": "military personnel",
+          "status": "reportedWorkforceNotAuthorizedStrength",
+          "observedAsOf": "FY2025",
+          "components": {
+            "officers": 4849,
+            "enlisted": 5336
+          },
+          "derivation": "4,849 + 5,336 = 10,185; arithmetic derived from GAO component counts.",
+          "civiliansReportedSeparately": 5407,
+          "source": {
+            "sourceId": "gao-spaceforce-2026",
+            "url": "https://www.gao.gov/assets/890/887689.pdf",
+            "sourceDate": "2026-07-14",
+            "observedAsOf": "FY2025",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "reserveComponents": [],
+        "organizationalFacts": {
+          "airNationalGuardSpaceMissionsTransferred": "2025-10-01",
+          "squadrons": 84,
+          "squadronsObservedAsOf": "2026-02",
+          "constraintNote": "GAO identifies personnel and training constraints; these are not quantified here as equipment readiness.",
+          "source": {
+            "sourceId": "gao-spaceforce-2026",
+            "url": "https://www.gao.gov/assets/890/887689.pdf",
+            "sourceDate": "2026-07-14",
+            "observedAsOf": "2025-10-01 transfer; 84 squadrons as of 2026-02",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "structureSource": {
+          "sourceId": "dod-uniformed-services",
+          "url": "https://www.defense.gov/About/Military-Departments/Uniformed-Services",
+          "sourceDate": null,
+          "sourceDateStatus": "not stated on the page",
+          "observedAsOf": "2026-12-26",
+          "accessedDate": "2026-12-26",
+          "gapId": "source-date-dod-service-pages"
+        }
+      },
+      {
+        "name": "U.S. Coast Guard",
+        "shortName": "Coast Guard",
+        "role": "Armed service with 11 statutory maritime safety, security and stewardship missions.",
+        "authorizedActiveEndStrength": {
+          "value": 50000,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "FY2026",
+          "note": "CRS reports FY2026 active-duty authorization separately; the Coast Guard is not in NDAA section 401's table.",
+          "source": {
+            "sourceId": "crs-coastguard-personnel",
+            "url": "https://www.congress.gov/crs-product/R46783",
+            "sourceDate": "2026-05-08",
+            "observedAsOf": "FY2026",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "actualActivePersonnel": {
+          "value": null,
+          "status": "unknown",
+          "gapId": "actual-active-personnel"
+        },
+        "reserveComponents": [
+          "Coast Guard Reserve"
+        ],
+        "missionAndRequirementNote": {
+          "statutoryMissions": 11,
+          "statedGrowthRequirement": 15000,
+          "note": "The 15,000 figure is a requirement stated at the hearing, not an authorized or actual increase.",
+          "source": {
+            "sourceId": "uscg-hearing-2026",
+            "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65555/html/CHRG-119hhrg65555.htm",
+            "sourceDate": "2026-07-30",
+            "observedAsOf": "2026-07-30",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "structureSource": {
+          "sourceId": "dod-uniformed-services",
+          "url": "https://www.defense.gov/About/Military-Departments/Uniformed-Services",
+          "sourceDate": null,
+          "sourceDateStatus": "not stated on the page",
+          "observedAsOf": "2026-12-26",
+          "accessedDate": "2026-12-26",
+          "gapId": "source-date-dod-service-pages"
+        }
+      }
+    ],
+    "reserveComponents": [
+      {
+        "name": "Army National Guard",
+        "parentBranch": "U.S. Army",
+        "authorityNote": "National Guard units have state and federal roles; state authority is a defining feature outside federal activation.",
+        "actualSelectedReserve": {
+          "value": 323756,
+          "unit": "personnel",
+          "status": "reportedActual",
+          "observedAsOf": "2024-09",
+          "source": {
+            "sourceId": "demographics-2024",
+            "url": "https://download.militaryonesource.mil/12038/MOS/Reports/2024-demographics-report.pdf",
+            "sourceDate": "2024 report year",
+            "observedAsOf": "2024-09",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "authorizedFY2026EndStrength": {
+          "value": 325000,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "FY2026",
+          "source": {
+            "sourceId": "ndaa-2026",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+            "sourceDate": "2025-12-18",
+            "observedAsOf": "FY2026 section 411",
+            "accessedDate": "2026-12-26"
+          }
+        }
+      },
+      {
+        "name": "Army Reserve",
+        "parentBranch": "U.S. Army",
+        "actualSelectedReserve": {
+          "value": 172717,
+          "unit": "personnel",
+          "status": "reportedActual",
+          "observedAsOf": "2024-09",
+          "source": {
+            "sourceId": "demographics-2024",
+            "url": "https://download.militaryonesource.mil/12038/MOS/Reports/2024-demographics-report.pdf",
+            "sourceDate": "2024 report year",
+            "observedAsOf": "2024-09",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "authorizedFY2026EndStrength": {
+          "value": 174800,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "FY2026",
+          "source": {
+            "sourceId": "ndaa-2026",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+            "sourceDate": "2025-12-18",
+            "observedAsOf": "FY2026 section 411",
+            "accessedDate": "2026-12-26"
+          }
+        }
+      },
+      {
+        "name": "Navy Reserve",
+        "parentBranch": "U.S. Navy",
+        "actualSelectedReserve": {
+          "value": 56067,
+          "unit": "personnel",
+          "status": "reportedActual",
+          "observedAsOf": "2024-09",
+          "source": {
+            "sourceId": "demographics-2024",
+            "url": "https://download.militaryonesource.mil/12038/MOS/Reports/2024-demographics-report.pdf",
+            "sourceDate": "2024 report year",
+            "observedAsOf": "2024-09",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "authorizedFY2026EndStrength": {
+          "value": 57700,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "FY2026",
+          "source": {
+            "sourceId": "ndaa-2026",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+            "sourceDate": "2025-12-18",
+            "observedAsOf": "FY2026 section 411",
+            "accessedDate": "2026-12-26"
+          }
+        }
+      },
+      {
+        "name": "Marine Corps Reserve",
+        "parentBranch": "U.S. Marine Corps",
+        "actualSelectedReserve": {
+          "value": 32579,
+          "unit": "personnel",
+          "status": "reportedActual",
+          "observedAsOf": "2024-09",
+          "source": {
+            "sourceId": "demographics-2024",
+            "url": "https://download.militaryonesource.mil/12038/MOS/Reports/2024-demographics-report.pdf",
+            "sourceDate": "2024 report year",
+            "observedAsOf": "2024-09",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "authorizedFY2026EndStrength": {
+          "value": 32500,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "FY2026",
+          "source": {
+            "sourceId": "ndaa-2026",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+            "sourceDate": "2025-12-18",
+            "observedAsOf": "FY2026 section 411",
+            "accessedDate": "2026-12-26"
+          }
+        }
+      },
+      {
+        "name": "Air National Guard",
+        "parentBranch": "U.S. Air Force",
+        "authorityNote": "National Guard units have state and federal roles; Air National Guard space missions transferred to the Space Force on 2025-10-01.",
+        "actualSelectedReserve": {
+          "value": 103605,
+          "unit": "personnel",
+          "status": "reportedActual",
+          "observedAsOf": "2024-09",
+          "source": {
+            "sourceId": "demographics-2024",
+            "url": "https://download.militaryonesource.mil/12038/MOS/Reports/2024-demographics-report.pdf",
+            "sourceDate": "2024 report year",
+            "observedAsOf": "2024-09",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "authorizedFY2026EndStrength": {
+          "value": 105000,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "FY2026",
+          "source": {
+            "sourceId": "ndaa-2026",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+            "sourceDate": "2025-12-18",
+            "observedAsOf": "FY2026 section 411",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "spaceMissionTransferSource": {
+          "sourceId": "gao-spaceforce-2026",
+          "url": "https://www.gao.gov/assets/890/887689.pdf",
+          "sourceDate": "2026-07-14",
+          "observedAsOf": "2025-10-01",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "name": "Air Force Reserve",
+        "parentBranch": "U.S. Air Force",
+        "actualSelectedReserve": {
+          "value": 65679,
+          "unit": "personnel",
+          "status": "reportedActual",
+          "observedAsOf": "2024-09",
+          "source": {
+            "sourceId": "demographics-2024",
+            "url": "https://download.militaryonesource.mil/12038/MOS/Reports/2024-demographics-report.pdf",
+            "sourceDate": "2024 report year",
+            "observedAsOf": "2024-09",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "authorizedFY2026EndStrength": {
+          "value": 67000,
+          "unit": "personnel",
+          "status": "authorizedStrength",
+          "observedAsOf": "FY2026",
+          "source": {
+            "sourceId": "ndaa-2026",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm",
+            "sourceDate": "2025-12-18",
+            "observedAsOf": "FY2026 section 411",
+            "accessedDate": "2026-12-26"
+          }
+        }
+      },
+      {
+        "name": "Coast Guard Reserve",
+        "parentBranch": "U.S. Coast Guard",
+        "actualSelectedReserve": {
+          "value": 6341,
+          "unit": "personnel",
+          "status": "reportedActual",
+          "observedAsOf": "2024-09",
+          "source": {
+            "sourceId": "demographics-2024",
+            "url": "https://download.militaryonesource.mil/12038/MOS/Reports/2024-demographics-report.pdf",
+            "sourceDate": "2024 report year",
+            "observedAsOf": "2024-09",
+            "accessedDate": "2026-12-26"
+          }
+        },
+        "authorizedFY2026EndStrength": {
+          "value": null,
+          "unit": "personnel",
+          "status": "unknown",
+          "note": "Coast Guard Reserve is not included in NDAA section 411's six-component table.",
+          "gapId": "uscg-reserve-fy2026-authorized"
+        }
+      }
+    ],
+    "reserveTotals": {
+      "allSevenComponentsSeptember2024": 760744,
+      "sixDodComponentsSeptember2024": 754403,
+      "status": "reportedActualSelectedReserve",
+      "source": {
+        "sourceId": "demographics-2024",
+        "url": "https://download.militaryonesource.mil/12038/MOS/Reports/2024-demographics-report.pdf",
+        "sourceDate": "2024 report year",
+        "observedAsOf": "2024-09",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    "equipment": [
+      {
+        "branch": "U.S. Army",
+        "category": "mainBattleTank",
+        "system": "M1 Abrams family",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major family identified; no current official inventory total verified. FY2026 procurement documents are not stock counts.",
+        "gapId": "army-current-inventory",
+        "source": {
+          "sourceId": "army-procurement-fy2026",
+          "url": "https://www.asafm.army.mil/Portals/72/Documents/BudgetMaterial/2026/Discretionary%20Budget/Procurement/Procurement%20of%20Weapons%20and%20Tracked%20Combat%20Vehicles.pdf",
+          "sourceDate": "2025-06-11",
+          "observedAsOf": "FY2026 procurement documentation",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Army",
+        "category": "infantryFightingVehicle",
+        "system": "M2 Bradley family",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major family identified; current inventory not verified.",
+        "gapId": "army-current-inventory",
+        "source": {
+          "sourceId": "army-procurement-fy2026",
+          "url": "https://www.asafm.army.mil/Portals/72/Documents/BudgetMaterial/2026/Discretionary%20Budget/Procurement/Procurement%20of%20Weapons%20and%20Tracked%20Combat%20Vehicles.pdf",
+          "sourceDate": "2025-06-11",
+          "observedAsOf": "FY2026 procurement documentation",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Army",
+        "category": "armoredPersonnelCarrier",
+        "system": "Stryker family",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major family identified; current inventory not verified.",
+        "gapId": "army-current-inventory",
+        "source": {
+          "sourceId": "army-equipment-2019",
+          "url": "https://www.army.mil/article/219020/operationalizing_dlas_support_to_the_army",
+          "sourceDate": "2019-11-04",
+          "observedAsOf": "2019-11-04 family identification only",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Army",
+        "category": "selfPropelledArtillery",
+        "system": "M109 Paladin family",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major family identified; current inventory not verified.",
+        "gapId": "army-current-inventory",
+        "source": {
+          "sourceId": "army-equipment-2019",
+          "url": "https://www.army.mil/article/219020/operationalizing_dlas_support_to_the_army",
+          "sourceDate": "2019-11-04",
+          "observedAsOf": "2019-11-04 family identification only",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Army",
+        "category": "airAndMissileDefense",
+        "system": "Patriot family",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major family identified; no current launcher, battery or interceptor inventory is asserted.",
+        "gapId": "army-current-inventory",
+        "source": {
+          "sourceId": "army-equipment-2019",
+          "url": "https://www.army.mil/article/219020/operationalizing_dlas_support_to_the_army",
+          "sourceDate": "2019-11-04",
+          "observedAsOf": "2019-11-04 family identification only",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Army",
+        "category": "attackHelicopter",
+        "system": "AH-64 Apache family",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major family identified; current inventory not verified.",
+        "gapId": "army-current-inventory",
+        "source": {
+          "sourceId": "army-equipment-2019",
+          "url": "https://www.army.mil/article/219020/operationalizing_dlas_support_to_the_army",
+          "sourceDate": "2019-11-04",
+          "observedAsOf": "2019-11-04 family identification only",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Army",
+        "category": "utilityHelicopter",
+        "system": "UH-60 Black Hawk family",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major family identified; current inventory not verified.",
+        "gapId": "army-current-inventory",
+        "source": {
+          "sourceId": "army-equipment-2019",
+          "url": "https://www.army.mil/article/219020/operationalizing_dlas_support_to_the_army",
+          "sourceDate": "2019-11-04",
+          "observedAsOf": "2019-11-04 family identification only",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Army",
+        "category": "heavyLiftHelicopter",
+        "system": "CH-47 Chinook family",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major family identified; current inventory not verified.",
+        "gapId": "army-current-inventory",
+        "source": {
+          "sourceId": "army-equipment-2019",
+          "url": "https://www.army.mil/article/219020/operationalizing_dlas_support_to_the_army",
+          "sourceDate": "2019-11-04",
+          "observedAsOf": "2019-11-04 family identification only",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Navy",
+        "category": "aggregateBattleForce",
+        "system": "Battle force ships, all types",
+        "quantity": 293,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-10-01",
+        "note": "CRS official baseline. Do not combine with the later secondary 286-ship summary.",
+        "source": {
+          "sourceId": "crs-navy-2026",
+          "url": "https://www.congress.gov/crs-product/RL32665",
+          "sourceDate": "2026-01-20",
+          "observedAsOf": "2025-10-01",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Navy",
+        "category": "aggregateBattleForce",
+        "system": "Battle force ships, all types",
+        "quantity": 286,
+        "quantityStatus": "secondaryInventorySummary",
+        "observedAsOf": "2026-11-12",
+        "note": "AeroCorner attributes this later count to the Naval Vessel Register; it remains secondary pending direct official confirmation.",
+        "gapId": "navy-current-official-inventory",
+        "source": {
+          "sourceId": "aerocorner-navy-2026",
+          "url": "https://aerocorner.com/blog/how-many-ships-does-the-us-navy-have/",
+          "sourceDate": "2026-11-20",
+          "observedAsOf": "2026-11-12",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Navy",
+        "category": "aircraftCarrier",
+        "system": "Aircraft carriers",
+        "quantity": 11,
+        "quantityStatus": "secondaryInventorySummary",
+        "observedAsOf": "2026-11-12",
+        "note": "Secondary NVR summary. Separately, statute requires not fewer than 11 operational carriers; this inventory summary is not readiness evidence.",
+        "gapId": "navy-current-official-inventory",
+        "source": {
+          "sourceId": "aerocorner-navy-2026",
+          "url": "https://aerocorner.com/blog/how-many-ships-does-the-us-navy-have/",
+          "sourceDate": "2026-11-20",
+          "observedAsOf": "2026-11-12",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Navy",
+        "category": "surfaceCombatant",
+        "system": "Surface combatants, all included classes",
+        "quantity": 111,
+        "quantityStatus": "secondaryInventorySummary",
+        "observedAsOf": "2026-11-12",
+        "note": "Secondary NVR summary.",
+        "gapId": "navy-current-official-inventory",
+        "source": {
+          "sourceId": "aerocorner-navy-2026",
+          "url": "https://aerocorner.com/blog/how-many-ships-does-the-us-navy-have/",
+          "sourceDate": "2026-11-20",
+          "observedAsOf": "2026-11-12",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Navy",
+        "category": "submarine",
+        "system": "Submarines, all included types",
+        "quantity": 64,
+        "quantityStatus": "secondaryInventorySummary",
+        "observedAsOf": "2026-11-12",
+        "note": "Secondary NVR summary.",
+        "gapId": "navy-current-official-inventory",
+        "source": {
+          "sourceId": "aerocorner-navy-2026",
+          "url": "https://aerocorner.com/blog/how-many-ships-does-the-us-navy-have/",
+          "sourceDate": "2026-11-20",
+          "observedAsOf": "2026-11-12",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Navy",
+        "category": "amphibiousWarfareShip",
+        "system": "Amphibious warfare ships",
+        "quantity": 31,
+        "quantityStatus": "secondaryInventorySummary",
+        "observedAsOf": "2026-11-12",
+        "note": "Secondary NVR summary. Separately, statute requires 31 operational amphibious warfare ships; inventory is not operational availability.",
+        "gapId": "navy-current-official-inventory",
+        "source": {
+          "sourceId": "aerocorner-navy-2026",
+          "url": "https://aerocorner.com/blog/how-many-ships-does-the-us-navy-have/",
+          "sourceDate": "2026-11-20",
+          "observedAsOf": "2026-11-12",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Navy",
+        "category": "mineWarfareShip",
+        "system": "Mine warfare ships",
+        "quantity": 4,
+        "quantityStatus": "secondaryInventorySummary",
+        "observedAsOf": "2026-11-12",
+        "note": "Secondary NVR summary.",
+        "gapId": "navy-current-official-inventory",
+        "source": {
+          "sourceId": "aerocorner-navy-2026",
+          "url": "https://aerocorner.com/blog/how-many-ships-does-the-us-navy-have/",
+          "sourceDate": "2026-11-20",
+          "observedAsOf": "2026-11-12",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Navy",
+        "category": "combatLogisticsShip",
+        "system": "Combat logistics ships",
+        "quantity": 33,
+        "quantityStatus": "secondaryInventorySummary",
+        "observedAsOf": "2026-11-12",
+        "note": "Secondary NVR summary.",
+        "gapId": "navy-current-official-inventory",
+        "source": {
+          "sourceId": "aerocorner-navy-2026",
+          "url": "https://aerocorner.com/blog/how-many-ships-does-the-us-navy-have/",
+          "sourceDate": "2026-11-20",
+          "observedAsOf": "2026-11-12",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Navy",
+        "category": "fleetSupportShip",
+        "system": "Fleet support ships",
+        "quantity": 32,
+        "quantityStatus": "secondaryInventorySummary",
+        "observedAsOf": "2026-11-12",
+        "note": "Secondary NVR summary. The seven secondary category counts sum to 286.",
+        "gapId": "navy-current-official-inventory",
+        "source": {
+          "sourceId": "aerocorner-navy-2026",
+          "url": "https://aerocorner.com/blog/how-many-ships-does-the-us-navy-have/",
+          "sourceDate": "2026-11-20",
+          "observedAsOf": "2026-11-12",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "totalAircraftInventory",
+        "system": "Total Force aircraft, all missions",
+        "quantity": 4870,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "Independent Almanac Total Aircraft Inventory snapshot; not mission-capable or otherwise ready aircraft. Aggregates may overlap and should not be summed indiscriminately.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "bomberAggregate",
+        "system": "Bombers, all types",
+        "quantity": 141,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI; component counts are 45 B-1B, 20 B-2A and 76 B-52H.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "bomber",
+        "system": "B-1B",
+        "quantity": 45,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI, not readiness.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "bomber",
+        "system": "B-2A",
+        "quantity": 20,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI, not readiness.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "bomber",
+        "system": "B-52H",
+        "quantity": 76,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI, not readiness.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "fighterAttackAggregate",
+        "system": "Fighter and attack aircraft, all types",
+        "quantity": 1978,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI; listed model counts sum to 1,978.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "attackAircraft",
+        "system": "A-10C",
+        "quantity": 163,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI, not readiness.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "fighter",
+        "system": "F-15",
+        "quantity": 75,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI, not readiness; excludes separately listed F-15E and F-15EX.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "fighter",
+        "system": "F-15E",
+        "quantity": 217,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI, not readiness.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "fighter",
+        "system": "F-15EX",
+        "quantity": 13,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI, not readiness.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "fighter",
+        "system": "F-16",
+        "quantity": 826,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI, not readiness.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "fighter",
+        "system": "F-22A",
+        "quantity": 184,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI, not readiness.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "fighter",
+        "system": "F-35A",
+        "quantity": 500,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI, not readiness.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "transportAggregate",
+        "system": "Transport aircraft, all included types",
+        "quantity": 633,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI aggregate; not readiness.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "tankerAggregate",
+        "system": "Tanker aircraft, all included types",
+        "quantity": 510,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI aggregate; not readiness.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Air Force",
+        "category": "reserveCommandAircraftAggregate",
+        "system": "Air Force Reserve Command aircraft, all types",
+        "quantity": 295,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2025-09-30",
+        "note": "TAI reporting aggregate; do not add to mission-category totals without checking overlap.",
+        "source": {
+          "sourceId": "airforce-almanac-2026",
+          "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+          "sourceDate": "2026-06-18",
+          "observedAsOf": "2025-09-30",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Marine Corps",
+        "category": "fighter",
+        "system": "F-35B",
+        "quantity": 205,
+        "quantityStatus": "projectedDelivery",
+        "observedAsOf": "2026-12-31 projection",
+        "note": "2026 Aviation Plan projection for deliveries by end-2026, not an observed inventory count.",
+        "source": {
+          "sourceId": "usmc-aviation-2026",
+          "url": "https://media.defense.gov/2026/Feb/10/2003873872/-1/-1/0/260210-USMC-2026-AVIATION-PLAN.PDF",
+          "sourceDate": "2026-02-10",
+          "observedAsOf": "Projection for end-2026",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Marine Corps",
+        "category": "fighter",
+        "system": "F-35C",
+        "quantity": 56,
+        "quantityStatus": "projectedDelivery",
+        "observedAsOf": "2026-12-31 projection",
+        "note": "2026 Aviation Plan projection for deliveries by end-2026, not an observed inventory count.",
+        "source": {
+          "sourceId": "usmc-aviation-2026",
+          "url": "https://media.defense.gov/2026/Feb/10/2003873872/-1/-1/0/260210-USMC-2026-AVIATION-PLAN.PDF",
+          "sourceDate": "2026-02-10",
+          "observedAsOf": "Projection for end-2026",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Marine Corps",
+        "category": "fighterProgram",
+        "system": "F-35B and F-35C combined program of record",
+        "quantity": 420,
+        "quantityStatus": "programOfRecord",
+        "observedAsOf": "2026 Aviation Plan",
+        "note": "Planned 280 F-35B plus 140 F-35C; not current inventory or a delivery schedule total.",
+        "source": {
+          "sourceId": "usmc-aviation-2026",
+          "url": "https://media.defense.gov/2026/Feb/10/2003873872/-1/-1/0/260210-USMC-2026-AVIATION-PLAN.PDF",
+          "sourceDate": "2026-02-10",
+          "observedAsOf": "2026 program of record",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Marine Corps",
+        "category": "heavyLiftHelicopter",
+        "system": "CH-53E",
+        "quantity": 147,
+        "quantityStatus": "inventory",
+        "observedAsOf": "2026-01",
+        "note": "Inventory in the January 2026 environmental assessment; do not automatically carry forward to 2026-12-26.",
+        "availabilityEstimate": 0.37,
+        "availabilityStatus": "separate estimate, not inventory",
+        "source": {
+          "sourceId": "usmc-ch53e-ea-2026",
+          "url": "https://www.miramar.marines.mil/Portals/164/WCB%20CH-53K_EA_FINAL.pdf",
+          "sourceDate": "2026-01",
+          "observedAsOf": "2026-01",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Marine Corps",
+        "category": "heavyLiftHelicopterProgram",
+        "system": "CH-53K force-design aircraft",
+        "quantity": 136,
+        "quantityStatus": "programOfRecord",
+        "observedAsOf": "2026 Aviation Plan",
+        "note": "Derived plan total: six active squadrons x 16, one reserve squadron x 16, FRS 18 and two test detachments of three each; not current inventory.",
+        "derivation": "6*16 + 1*16 + 18 + 3 + 3 = 136",
+        "source": {
+          "sourceId": "usmc-aviation-2026",
+          "url": "https://media.defense.gov/2026/Feb/10/2003873872/-1/-1/0/260210-USMC-2026-AVIATION-PLAN.PDF",
+          "sourceDate": "2026-02-10",
+          "observedAsOf": "2026 force design",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Marine Corps",
+        "category": "tiltrotor",
+        "system": "MV-22B",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Confirmed major system; current inventory not extracted from the plan.",
+        "gapId": "usmc-current-aircraft-inventory",
+        "source": {
+          "sourceId": "usmc-aviation-2026",
+          "url": "https://media.defense.gov/2026/Feb/10/2003873872/-1/-1/0/260210-USMC-2026-AVIATION-PLAN.PDF",
+          "sourceDate": "2026-02-10",
+          "observedAsOf": "2026 Aviation Plan",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Marine Corps",
+        "category": "attackHelicopter",
+        "system": "AH-1Z",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Confirmed major system; current inventory not extracted from the plan.",
+        "gapId": "usmc-current-aircraft-inventory",
+        "source": {
+          "sourceId": "usmc-aviation-2026",
+          "url": "https://media.defense.gov/2026/Feb/10/2003873872/-1/-1/0/260210-USMC-2026-AVIATION-PLAN.PDF",
+          "sourceDate": "2026-02-10",
+          "observedAsOf": "2026 Aviation Plan",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Marine Corps",
+        "category": "utilityHelicopter",
+        "system": "UH-1Y",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Confirmed major system; current inventory not extracted from the plan.",
+        "gapId": "usmc-current-aircraft-inventory",
+        "source": {
+          "sourceId": "usmc-aviation-2026",
+          "url": "https://media.defense.gov/2026/Feb/10/2003873872/-1/-1/0/260210-USMC-2026-AVIATION-PLAN.PDF",
+          "sourceDate": "2026-02-10",
+          "observedAsOf": "2026 Aviation Plan",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Marine Corps",
+        "category": "unmannedAircraft",
+        "system": "MQ-9A",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Confirmed major system; current inventory not extracted from the plan.",
+        "gapId": "usmc-current-aircraft-inventory",
+        "source": {
+          "sourceId": "usmc-aviation-2026",
+          "url": "https://media.defense.gov/2026/Feb/10/2003873872/-1/-1/0/260210-USMC-2026-AVIATION-PLAN.PDF",
+          "sourceDate": "2026-02-10",
+          "observedAsOf": "2026 Aviation Plan",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Space Force",
+        "category": "missileWarningSatellite",
+        "system": "SBIRS / Next-Gen OPIR missile-warning architecture",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "No verified total satellite inventory. The last two DSP satellites were retired or moved to supersynchronous orbit in September 2026; this event is not a count of successor satellites.",
+        "gapId": "spaceforce-satellite-inventory",
+        "source": {
+          "sourceId": "spacecom-dsp-2026",
+          "url": "https://www.spacecom.mil/Newsroom/News/Article-Display/Article/4617500/ussf-retires-dsp-constellation-prepares-for-next-gen-opir/",
+          "sourceDate": "2026-09",
+          "observedAsOf": "2026-09",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Coast Guard",
+        "category": "nationalSecurityCutter",
+        "system": "National Security Cutter (NSC)",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major platform family confirmed in budget documentation; no current inventory total verified.",
+        "gapId": "coastguard-current-inventory",
+        "source": {
+          "sourceId": "uscg-fy2026-factsheet",
+          "url": "https://media.defense.gov/2025/Jun/11/2003737161/-1/-1/0/FY%202026%20PRESIDENT'S%20BUDGET%20FACT%20SHEET_6.3.25%20508%20COMPLIANT%2006112025.PDF",
+          "sourceDate": "2025-06-11",
+          "observedAsOf": "FY2026 budget documentation",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Coast Guard",
+        "category": "offshorePatrolCutter",
+        "system": "Offshore Patrol Cutter (OPC)",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major platform family confirmed; planned deliveries are not current inventory.",
+        "gapId": "coastguard-current-inventory",
+        "source": {
+          "sourceId": "uscg-fy2026-factsheet",
+          "url": "https://media.defense.gov/2025/Jun/11/2003737161/-1/-1/0/FY%202026%20PRESIDENT'S%20BUDGET%20FACT%20SHEET_6.3.25%20508%20COMPLIANT%2006112025.PDF",
+          "sourceDate": "2025-06-11",
+          "observedAsOf": "FY2026 budget documentation",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Coast Guard",
+        "category": "fastResponseCutter",
+        "system": "Fast Response Cutter (FRC)",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major platform family confirmed; no current inventory total verified.",
+        "gapId": "coastguard-current-inventory",
+        "source": {
+          "sourceId": "uscg-fy2026-factsheet",
+          "url": "https://media.defense.gov/2025/Jun/11/2003737161/-1/-1/0/FY%202026%20PRESIDENT'S%20BUDGET%20FACT%20SHEET_6.3.25%20508%20COMPLIANT%2006112025.PDF",
+          "sourceDate": "2025-06-11",
+          "observedAsOf": "FY2026 budget documentation",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Coast Guard",
+        "category": "polarSecurityCutter",
+        "system": "Polar Security Cutter (PSC)",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Program family confirmed; acquisition plans are not an operational-inventory count.",
+        "gapId": "coastguard-current-inventory",
+        "source": {
+          "sourceId": "uscg-fy2026-factsheet",
+          "url": "https://media.defense.gov/2025/Jun/11/2003737161/-1/-1/0/FY%202026%20PRESIDENT'S%20BUDGET%20FACT%20SHEET_6.3.25%20508%20COMPLIANT%2006112025.PDF",
+          "sourceDate": "2025-06-11",
+          "observedAsOf": "FY2026 budget documentation",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Coast Guard",
+        "category": "longRangeSurveillanceAircraft",
+        "system": "HC-130J",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major aircraft family confirmed; no current inventory total verified.",
+        "gapId": "coastguard-current-inventory",
+        "source": {
+          "sourceId": "uscg-fy2026-factsheet",
+          "url": "https://media.defense.gov/2025/Jun/11/2003737161/-1/-1/0/FY%202026%20PRESIDENT'S%20BUDGET%20FACT%20SHEET_6.3.25%20508%20COMPLIANT%2006112025.PDF",
+          "sourceDate": "2025-06-11",
+          "observedAsOf": "FY2026 budget documentation",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Coast Guard",
+        "category": "mediumRangeRecoveryHelicopter",
+        "system": "MH-60T",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major aircraft family confirmed; no current inventory total verified.",
+        "gapId": "coastguard-current-inventory",
+        "source": {
+          "sourceId": "uscg-fy2026-factsheet",
+          "url": "https://media.defense.gov/2025/Jun/11/2003737161/-1/-1/0/FY%202026%20PRESIDENT'S%20BUDGET%20FACT%20SHEET_6.3.25%20508%20COMPLIANT%2006112025.PDF",
+          "sourceDate": "2025-06-11",
+          "observedAsOf": "FY2026 budget documentation",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Coast Guard",
+        "category": "shortRangeRecoveryHelicopter",
+        "system": "MH-65E",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major aircraft family confirmed; no current inventory total verified.",
+        "gapId": "coastguard-current-inventory",
+        "source": {
+          "sourceId": "uscg-fy2026-factsheet",
+          "url": "https://media.defense.gov/2025/Jun/11/2003737161/-1/-1/0/FY%202026%20PRESIDENT'S%20BUDGET%20FACT%20SHEET_6.3.25%20508%20COMPLIANT%2006112025.PDF",
+          "sourceDate": "2025-06-11",
+          "observedAsOf": "FY2026 budget documentation",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      {
+        "branch": "U.S. Coast Guard",
+        "category": "maritimePatrolAircraft",
+        "system": "HC-144",
+        "quantity": null,
+        "quantityStatus": "unknown",
+        "observedAsOf": "2026-12-26",
+        "note": "Major aircraft family confirmed; no current inventory total verified.",
+        "gapId": "coastguard-current-inventory",
+        "source": {
+          "sourceId": "uscg-fy2026-factsheet",
+          "url": "https://media.defense.gov/2025/Jun/11/2003737161/-1/-1/0/FY%202026%20PRESIDENT'S%20BUDGET%20FACT%20SHEET_6.3.25%20508%20COMPLIANT%2006112025.PDF",
+          "sourceDate": "2025-06-11",
+          "observedAsOf": "FY2026 budget documentation",
+          "accessedDate": "2026-12-26"
+        }
+      }
+    ]
+  },
+  "economy": {
+    "population": {
+      "residentPopulation": {
+        "value": 342294771,
+        "unit": "persons",
+        "observedAsOf": "2026-07-01",
+        "status": "officialVintage2026Estimate",
+        "source": {
+          "sourceId": "census-popclock-2026",
+          "url": "https://www.census.gov/popclock/",
+          "sourceDate": "2026-12-17 Vintage 2026 release",
+          "observedAsOf": "2026-07-01",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      "annualChange": {
+        "value": 507881,
+        "unit": "persons",
+        "period": "2025-07-01 to 2026-07-01",
+        "growthPercent": 0.15,
+        "previousPeriodGrowthPercent": 0.52,
+        "source": {
+          "sourceId": "census-vintage-2026",
+          "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+          "sourceDate": "2026-12-17",
+          "observedAsOf": "2025-07-01 to 2026-07-01",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      "netInternationalMigration": {
+        "value": -28344,
+        "unit": "persons",
+        "period": "2025-07-01 to 2026-07-01",
+        "source": {
+          "sourceId": "census-vintage-2026",
+          "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+          "sourceDate": "2026-12-17",
+          "observedAsOf": "2025-07-01 to 2026-07-01",
+          "accessedDate": "2026-12-26"
+        }
+      },
+      "naturalIncrease": {
+        "value": 536225,
+        "unit": "persons",
+        "period": "2025-07-01 to 2026-07-01",
+        "note": "Births minus deaths; distinct from net international migration.",
+        "source": {
+          "sourceId": "census-vintage-2026",
+          "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+          "sourceDate": "2026-12-17",
+          "observedAsOf": "2025-07-01 to 2026-07-01",
+          "accessedDate": "2026-12-26"
+        }
+      }
+    },
+    "grossDomesticProduct": {
+      "period": "2026 Q3",
+      "estimate": "third estimate",
+      "realGdpAnnualizedQuarterlyGrowthPercent": 4.3,
+      "currentDollarGdpAnnualizedQuarterlyGrowthPercent": 6.3,
+      "realFinalSalesToPrivateDomesticPurchasersAnnualizedGrowthPercent": 5.5,
+      "realGrossDomesticIncomeAnnualizedGrowthPercent": 4.6,
+      "pcePriceIndexAnnualizedGrowthPercent": 2.2,
+      "corePcePriceIndexAnnualizedGrowthPercent": 2.6,
+      "unit": "seasonally adjusted annual rate, percent",
+      "source": {
+        "sourceId": "bea-gdp-q3-2026",
+        "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+        "sourceDate": "2026-12-23",
+        "observedAsOf": "2026 Q3",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    "currentAccount": {
+      "period": "2026 Q3",
+      "deficitUsdBillions": 361.4,
+      "deficitPercentOfCurrentDollarGdp": 4.4,
+      "previousQuarterRevisedDeficitUsdBillions": 260.0,
+      "increaseFromPreviousQuarterUsdBillions": 101.4,
+      "source": {
+        "sourceId": "bea-current-account-q3-2026",
+        "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+        "sourceDate": "2026-12-18",
+        "observedAsOf": "2026 Q3",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    "laborMarket": {
+      "period": "2026-11",
+      "nonfarmPayrollChange": -6000,
+      "unemploymentRatePercent": 4.0,
+      "unemployedMillions": 6.9,
+      "laborForceParticipationPercent": 61.8,
+      "employmentPopulationRatioPercent": 59.3,
+      "longTermUnemployedMillions": 1.9,
+      "longTermUnemployedSharePercent": 28.0,
+      "note": "One monthly payroll reading does not by itself establish a trend.",
+      "source": {
+        "sourceId": "bls-jobs-nov-2026",
+        "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+        "sourceDate": "2026-12-04",
+        "observedAsOf": "2026-11",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    "consumerPrices": {
+      "period": "2026-11",
+      "headlineMonthOverMonthSeasonallyAdjustedPercent": -0.1,
+      "headlineYearOverYearNotSeasonallyAdjustedPercent": 3.7,
+      "coreMonthOverMonthPercent": 0.2,
+      "coreYearOverYearPercent": 2.9,
+      "energyYearOverYearPercent": 13.9,
+      "foodYearOverYearPercent": 3.4,
+      "shelterYearOverYearPercent": 3.7,
+      "freshnessNote": "The December 2026 CPI release was scheduled for 2027-01-13 and was therefore unavailable at the cutoff.",
+      "source": {
+        "sourceId": "bls-cpi-nov-2026",
+        "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+        "sourceDate": "2026-12-10",
+        "observedAsOf": "2026-11",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    "monetaryPolicy": {
+      "decisionDate": "2026-12-09",
+      "effectiveDate": "2026-12-10",
+      "actionBasisPoints": 25,
+      "actionDirection": "increase",
+      "federalFundsTargetRangePercent": {
+        "lower": 4.0,
+        "upper": 4.25
+      },
+      "source": {
+        "sourceId": "fomc-2026-12",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "sourceDate": "2026-12-09",
+        "observedAsOf": "Effective 2026-12-10",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    "federalDebt": {
+      "observedAsOf": "2026-12-23",
+      "totalPublicDebtOutstandingUsd": 38502177725907.76,
+      "debtHeldByPublicUsd": 31023079930146.58,
+      "intragovernmentalHoldingsUsd": 7479097795761.18,
+      "note": "Point-in-time debt observations, not an annual deficit.",
+      "source": {
+        "sourceId": "treasury-debt-2026-12-23",
+        "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:eq:2026-12-23",
+        "sourceDate": "2026-12-24 update",
+        "observedAsOf": "2026-12-23",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    "federalBudgetFlow": {
+      "november2026": {
+        "receiptsUsdBillions": 336,
+        "outlaysUsdBillions": 509,
+        "deficitUsdBillions": 173
+      },
+      "fiscalYear2027YearToDateThroughNovember": {
+        "receiptsUsdBillions": 681,
+        "outlaysUsdBillions": 1192,
+        "deficitUsdBillions": 511
+      },
+      "note": "Monthly and fiscal-year-to-date flows, not a full-year result.",
+      "source": {
+        "sourceId": "treasury-mts-nov-2026",
+        "url": "https://fiscal.treasury.gov/files/reports-statements/mts/mts1126.pdf",
+        "sourceDate": "2026-12-10",
+        "observedAsOf": "2026-11 and FY2027 year-to-date",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    "electricity": {
+      "status": "forecastNotActualAnnualTotal",
+      "forecastYear": 2026,
+      "generationBillionKwh": 4368,
+      "growthPercent": 2.2,
+      "recordForecast": true,
+      "forecast2027GrowthPercent": 1.7,
+      "forecast2026GenerationSharesPercent": {
+        "naturalGas": 40,
+        "coal": 16,
+        "nuclear": 18,
+        "hydro": 6,
+        "wind": 11,
+        "solar": 8,
+        "other": 1
+      },
+      "identifiedDemandDrivers": [
+        "data centers",
+        "manufacturing"
+      ],
+      "source": {
+        "sourceId": "eia-electricity-2026",
+        "url": "https://www.eia.gov/pressroom/releases/press592.php",
+        "sourceDate": "2026-09-09",
+        "observedAsOf": "2026 forecast issued 2026-09-09",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    "gridScenarioAnalysis": {
+      "status": "modeledScenarioNotForecastFact",
+      "market": "ERCOT",
+      "scenarioYear": 2027,
+      "wholesalePriceIncreaseUsdPerMwh": 37,
+      "wholesalePriceIncreasePercent": 79,
+      "condition": "Faster data-center demand growth than baseline",
+      "structuralNote": "EIA notes ERCOT's limited interconnection with neighboring grids.",
+      "source": {
+        "sourceId": "eia-ercot-2026",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=67344",
+        "sourceDate": "2026-03-12",
+        "observedAsOf": "2027 high-demand scenario modeled in 2026-03-12 analysis",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    "constraints": [
+      {
+        "id": "debt-deficit-and-rates",
+        "description": "High debt stock, continuing deficits and a 4.00-4.25% policy target range constrain the fiscal-monetary backdrop; this is not a forecast of default or recession.",
+        "basisSources": [
+          {
+            "sourceId": "treasury-debt-2026-12-23",
+            "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:eq:2026-12-23",
+            "sourceDate": "2026-12-24 update",
+            "observedAsOf": "2026-12-23",
+            "accessedDate": "2026-12-26"
+          },
+          {
+            "sourceId": "treasury-mts-nov-2026",
+            "url": "https://fiscal.treasury.gov/files/reports-statements/mts/mts1126.pdf",
+            "sourceDate": "2026-12-10",
+            "observedAsOf": "2026-11 and FY2027 year-to-date",
+            "accessedDate": "2026-12-26"
+          },
+          {
+            "sourceId": "fomc-2026-12",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "sourceDate": "2026-12-09",
+            "observedAsOf": "Effective 2026-12-10",
+            "accessedDate": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "inflation-energy-and-labor",
+        "description": "November inflation was 3.7% year over year with energy up 13.9%, while payrolls fell by 6,000; the figures identify pressure points but do not establish a single causal chain.",
+        "basisSources": [
+          {
+            "sourceId": "bls-cpi-nov-2026",
+            "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+            "sourceDate": "2026-12-10",
+            "observedAsOf": "2026-11",
+            "accessedDate": "2026-12-26"
+          },
+          {
+            "sourceId": "bls-jobs-nov-2026",
+            "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+            "sourceDate": "2026-12-04",
+            "observedAsOf": "2026-11",
+            "accessedDate": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "population-and-migration",
+        "description": "Population growth slowed to 0.15% and net international migration was negative, creating a demographic constraint for scenario assumptions about labor and mobilization.",
+        "basisSources": [
+          {
+            "sourceId": "census-vintage-2026",
+            "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+            "sourceDate": "2026-12-17",
+            "observedAsOf": "2025-07-01 to 2026-07-01",
+            "accessedDate": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "electricity-and-data-centers",
+        "description": "Record forecast electricity demand and modeled ERCOT price sensitivity make generation, transmission and interregional constraints relevant; the ERCOT figures are scenario outputs, not observed prices.",
+        "basisSources": [
+          {
+            "sourceId": "eia-electricity-2026",
+            "url": "https://www.eia.gov/pressroom/releases/press592.php",
+            "sourceDate": "2026-09-09",
+            "observedAsOf": "2026 forecast",
+            "accessedDate": "2026-12-26"
+          },
+          {
+            "sourceId": "eia-ercot-2026",
+            "url": "https://www.eia.gov/todayinenergy/detail.php?id=67344",
+            "sourceDate": "2026-03-12",
+            "observedAsOf": "2027 modeled scenario",
+            "accessedDate": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "external-account",
+        "description": "The Q3 current-account deficit reached 4.4% of current-dollar GDP; this is an external-balance indicator, not evidence by itself of imminent financing stress.",
+        "basisSources": [
+          {
+            "sourceId": "bea-current-account-q3-2026",
+            "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+            "sourceDate": "2026-12-18",
+            "observedAsOf": "2026 Q3",
+            "accessedDate": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  "civilSpace": {
+    "scopeNote": "NASA is a civil agency. These programs and budget figures are not Space Force military capabilities.",
+    "fy2027BudgetRequest": {
+      "amountUsdBillions": 18.8,
+      "decreaseFromFy2026EnactedUsdBillions": 5.6,
+      "programsCancelledModifiedOrReduced": "more than 40",
+      "status": "budget request, not enacted appropriation",
+      "priorityNote": "NASA emphasizes Moon and Mars exploration despite proposed reductions elsewhere.",
+      "source": {
+        "sourceId": "nasa-fy2027",
+        "url": "https://www.nasa.gov/budgets-plans-and-reports/fiscal-year-2027-budget-request/",
+        "sourceDate": "2026-05-27",
+        "observedAsOf": "FY2027 request",
+        "accessedDate": "2026-12-26"
+      }
+    },
+    "artemis": {
+      "artemisIICompleted": "2026-04-10",
+      "artemisIIIPlan": "2027 docking tests with commercial lunar landers",
+      "moonMarsSurfaceMissionsNotEarlierThan": 2028,
+      "status": "mix of completed event and forward plan; planned dates are not accomplished milestones",
+      "source": {
+        "sourceId": "nasa-artemis-iii-architecture",
+        "url": "https://www.nasa.gov/directorates/stmd/game-changing-development-program/human-landing-system-program/nasa-refines-artemis-iii-mission-architecture-to-accelerate-lunar-landings/",
+        "sourceDate": "2026-05-27",
+        "observedAsOf": "2026-05-27 program announcement",
+        "accessedDate": "2026-12-26"
+      }
+    }
+  },
+  "scenarioHooks": [
+    {
+      "id": "gps-pnt-outage",
+      "title": "Twenty-four-hour PNT blackout",
+      "fictional": true,
+      "notAForecast": true,
+      "event": "A fictional simultaneous degradation of positioning, navigation and timing services forces civil agencies and the Space Force to prioritize timing restoration over routine operations while a small reserve-like part-time cadre is surged.",
+      "realBasis": "The Space Force operates with full-time and part-time roles in a single personnel construct, and GAO reports personnel and training constraints; the outage itself and its effects are invented.",
+      "basisSources": [
+        {
+          "sourceId": "gao-spaceforce-2026",
+          "url": "https://www.gao.gov/assets/890/887689.pdf",
+          "sourceDate": "2026-07-14",
+          "observedAsOf": "FY2025 personnel and 2026 organizational findings",
+          "accessedDate": "2026-12-26"
+        }
+      ],
+      "decisionTension": "Restore civil timing first or preserve protected military capacity."
+    },
+    {
+      "id": "guard-command-dispute",
+      "title": "Competing state and federal Guard orders",
+      "fictional": true,
+      "notAForecast": true,
+      "event": "A fictional governor and the federal executive issue inconsistent activation priorities during a multi-state infrastructure emergency, leaving unit commanders to resolve lawful command and mission sequencing.",
+      "realBasis": "Army and Air National Guard organizations have state and federal roles; no such 2026 dispute is asserted.",
+      "basisSources": [
+        {
+          "sourceId": "dod-uniformed-services",
+          "url": "https://www.defense.gov/About/Military-Departments/Uniformed-Services",
+          "sourceDate": null,
+          "sourceDateStatus": "not stated on the page",
+          "observedAsOf": "2026-12-26",
+          "accessedDate": "2026-12-26",
+          "gapId": "source-date-dod-service-pages"
+        }
+      ],
+      "decisionTension": "State disaster priorities versus federal strategic mobility."
+    },
+    {
+      "id": "arctic-coastguard-comms",
+      "title": "Arctic communications saturation",
+      "fictional": true,
+      "notAForecast": true,
+      "event": "A fictional convergence of a polar rescue, a research-vessel casualty and a communications outage overloads Coast Guard command channels and forces mission triage.",
+      "realBasis": "The Coast Guard has 11 statutory missions and witnesses stated a requirement for 15,000 additional personnel; neither fact predicts this event.",
+      "basisSources": [
+        {
+          "sourceId": "uscg-hearing-2026",
+          "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65555/html/CHRG-119hhrg65555.htm",
+          "sourceDate": "2026-07-30",
+          "observedAsOf": "2026-07-30",
+          "accessedDate": "2026-12-26"
+        },
+        {
+          "sourceId": "uscg-fy2026-factsheet",
+          "url": "https://media.defense.gov/2025/Jun/11/2003737161/-1/-1/0/FY%202026%20PRESIDENT'S%20BUDGET%20FACT%20SHEET_6.3.25%20508%20COMPLIANT%2006112025.PDF",
+          "sourceDate": "2025-06-11",
+          "observedAsOf": "FY2026 budget documentation",
+          "accessedDate": "2026-12-26"
+        }
+      ],
+      "decisionTension": "Immediate lifesaving response versus protection of long-duration polar capability."
+    },
+    {
+      "id": "navy-repair-capacity",
+      "title": "Ship-repair queue under crisis mobilization",
+      "fictional": true,
+      "notAForecast": true,
+      "event": "A fictional surge requirement exposes a shortage of immediately available repair slots, so planners must choose between returning damaged ships to service and sustaining forward presence.",
+      "realBasis": "The force-count snapshots differ by observation date and evidence tier, while the Navy maintains a formal shipbuilding plan; no actual repair backlog is inferred from those documents.",
+      "basisSources": [
+        {
+          "sourceId": "crs-navy-2026",
+          "url": "https://www.congress.gov/crs-product/RL32665",
+          "sourceDate": "2026-01-20",
+          "observedAsOf": "2025-10-01 fleet count",
+          "accessedDate": "2026-12-26"
+        },
+        {
+          "sourceId": "aerocorner-navy-2026",
+          "url": "https://aerocorner.com/blog/how-many-ships-does-the-us-navy-have/",
+          "sourceDate": "2026-11-20",
+          "observedAsOf": "2026-11-12 secondary fleet count",
+          "accessedDate": "2026-12-26"
+        },
+        {
+          "sourceId": "navy-shipbuilding-2026",
+          "url": "https://media.defense.gov/2026/May/11/2003928909/-1/-1/1/NAVY%20SHIPBUILDING%20PLAN%20MAY%202026.PDF",
+          "sourceDate": "2026-05-11",
+          "observedAsOf": "2026 planning document",
+          "accessedDate": "2026-12-26"
+        }
+      ],
+      "decisionTension": "Repair throughput versus deployed presence; inventory counts do not answer readiness."
+    },
+    {
+      "id": "ercot-pjm-datacenter-shock",
+      "title": "Data-center demand shocks in ERCOT and PJM",
+      "fictional": true,
+      "notAForecast": true,
+      "event": "A fictional synchronized data-center ramp and extreme-weather event triggers emergency power allocations in ERCOT and PJM; the quantitative ERCOT sensitivity is only a modeling reference, not a scripted outcome.",
+      "realBasis": "EIA modeled a $37/MWh, or 79%, ERCOT wholesale-price increase in a 2027 high-demand scenario and notes limited ties to neighboring grids; EIA separately forecasts record 2026 generation driven partly by data centers and manufacturing.",
+      "basisSources": [
+        {
+          "sourceId": "eia-ercot-2026",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=67344",
+          "sourceDate": "2026-03-12",
+          "observedAsOf": "2027 modeled scenario",
+          "accessedDate": "2026-12-26"
+        },
+        {
+          "sourceId": "eia-electricity-2026",
+          "url": "https://www.eia.gov/pressroom/releases/press592.php",
+          "sourceDate": "2026-09-09",
+          "observedAsOf": "2026 forecast",
+          "accessedDate": "2026-12-26"
+        }
+      ],
+      "decisionTension": "Serve computing loads, industry and households without treating modeled price sensitivity as a prediction."
+    },
+    {
+      "id": "small-party-space-transparency",
+      "title": "Minor parties demand disclosure of a dual-use launch",
+      "fictional": true,
+      "notAForecast": true,
+      "event": "After a fictional civil-science launch carries a classified hosted payload, several minor parties and political committees demand a public mission ledger while NASA and national-security agencies assert different disclosure boundaries.",
+      "realBasis": "The FEC records activity by smaller party committees and organizations, while NASA's civil Artemis plans and the Space Force's military mission are institutionally distinct; no secret payload is asserted.",
+      "basisSources": [
+        {
+          "sourceId": "fec-18mo-2026",
+          "url": "https://www.fec.gov/updates/statistical-summary-of-18-month-campaign-activity-of-the-2025-2026-election-cycle/",
+          "sourceDate": "2026-10-01",
+          "observedAsOf": "2025-01-01 through 2026-06-30",
+          "accessedDate": "2026-12-26"
+        },
+        {
+          "sourceId": "nasa-artemis-2026",
+          "url": "https://www.nasa.gov/budgets-plans-and-reports/nasa-fiscal-year-2027-budget-request-prioritizes-moon-mars-exploration/",
+          "sourceDate": "2026-05-27",
+          "observedAsOf": "Civil space plans as of 2026-05-27",
+          "accessedDate": "2026-12-26"
+        },
+        {
+          "sourceId": "gao-spaceforce-2026",
+          "url": "https://www.gao.gov/assets/890/887689.pdf",
+          "sourceDate": "2026-07-14",
+          "observedAsOf": "Space Force organization through 2026",
+          "accessedDate": "2026-12-26"
+        }
+      ],
+      "decisionTension": "Public accountability versus operational secrecy without conflating NASA and the Space Force."
+    }
+  ],
+  "researchGaps": [
+    {
+      "gapId": "army-current-inventory",
+      "topic": "Army equipment inventories",
+      "missing": "Cutoff-aligned official totals for Abrams, Bradley, Stryker, Paladin, Patriot, Apache, Black Hawk and Chinook families.",
+      "reason": "Procurement and older family descriptions do not establish current stock.",
+      "neededSource": "Official Army or DoD inventory table with model variant, quantity and observation date."
+    },
+    {
+      "gapId": "coastguard-current-inventory",
+      "topic": "Coast Guard cutter and aircraft inventories",
+      "missing": "Current operational or total inventory counts for NSC, OPC, FRC, PSC, HC-130J, MH-60T, MH-65E and HC-144.",
+      "reason": "Budget requests and planned deliveries or retirements are not actual inventory.",
+      "neededSource": "Dated Coast Guard asset register or official current fleet/aircraft inventory."
+    },
+    {
+      "gapId": "spaceforce-satellite-inventory",
+      "topic": "Space Force satellite totals",
+      "missing": "Verified total and mission-level active satellite inventory, including SBIRS and Next-Gen OPIR.",
+      "reason": "DSP retirement reporting does not disclose a successor constellation count.",
+      "neededSource": "Official dated constellation status or a rigorously sourced catalog reconciled to the cutoff."
+    },
+    {
+      "gapId": "reserve-2025-exact-values",
+      "topic": "More recent reserve actuals",
+      "missing": "Exact component values from the 2025 Selected Reserve dashboard were not extracted.",
+      "reason": "The dashboard exists, but this profile uses the fully verified September 2024 report values rather than approximating 2025 values.",
+      "neededSource": "2025 dashboard export or underlying table for all seven components.",
+      "url": "https://demographics.militaryonesource.mil/chapter-3-selected-reserve-personnel/"
+    },
+    {
+      "gapId": "actual-active-personnel",
+      "topic": "Actual active-duty strength",
+      "missing": "Cutoff-aligned actual assigned active-duty personnel for Army, Navy, Marine Corps, Air Force and Coast Guard.",
+      "reason": "FY2026 authorized end strengths are legislative authorizations, not actual assigned personnel.",
+      "neededSource": "Dated official personnel-strength reports for each service."
+    },
+    {
+      "gapId": "navy-current-official-inventory",
+      "topic": "Current Navy battle-force count",
+      "missing": "Direct official confirmation of the 286-ship secondary summary observed on 2026-11-12 and its category counts.",
+      "reason": "The latest directly cited CRS baseline is 293 ships on 2025-10-01; the old NVR fleet-size page is not valid for 2026.",
+      "neededSource": "Current Naval Vessel Register extract or Navy release with an explicit observation date."
+    },
+    {
+      "gapId": "usmc-current-aircraft-inventory",
+      "topic": "Marine Corps current aircraft inventory",
+      "missing": "Observed current quantities for MV-22B, AH-1Z, UH-1Y and MQ-9A, plus cutoff-day confirmation of projected F-35 deliveries and CH-53K fielding.",
+      "reason": "Aviation Plan delivery projections and programs of record are not actual inventory.",
+      "neededSource": "Dated Marine Corps aircraft inventory or aviation almanac reconciled to official records."
+    },
+    {
+      "gapId": "uscg-reserve-fy2026-authorized",
+      "topic": "Coast Guard Reserve FY2026 authorization",
+      "missing": "A separately verified FY2026 authorized end strength for the Coast Guard Reserve.",
+      "reason": "It is outside the six-component NDAA section 411 table.",
+      "neededSource": "DHS appropriations or Coast Guard authorization documentation with an explicit reserve end strength."
+    },
+    {
+      "gapId": "party-registry-exhaustiveness",
+      "topic": "Party coverage",
+      "missing": "An exhaustive registry of all national, state and minor parties and their ballot status.",
+      "reason": "The eight-entry list follows explicit representation and FEC-activity criteria rather than claiming completeness.",
+      "neededSource": "State-by-state ballot-qualified party registry reconciled with FEC committee records."
+    },
+    {
+      "gapId": "december-2026-cpi-jobs-unpublished",
+      "topic": "December economic freshness",
+      "missing": "December 2026 CPI and employment observations.",
+      "reason": "They were not published by the 2026-12-26 cutoff; December CPI was scheduled for 2027-01-13.",
+      "neededSource": "Later BLS releases, incorporated only when advancing the scenario as-of date."
+    },
+    {
+      "gapId": "airforce-inventory-staleness",
+      "topic": "Air Force inventory freshness",
+      "missing": "A verified 2026-12-26 aircraft inventory and readiness breakdown.",
+      "reason": "The Almanac snapshot is TAI on 2025-09-30, and TAI does not measure mission capability.",
+      "neededSource": "Newer official or independently attributed inventory and separate readiness reporting."
+    },
+    {
+      "gapId": "nasa-enacted-budget",
+      "topic": "NASA FY2027 enacted funding",
+      "missing": "Confirmation of final enacted FY2027 appropriations and program-level changes.",
+      "reason": "The cited $18.8 billion is a budget request, not enacted funding.",
+      "neededSource": "Final appropriations law and NASA operating plan."
+    },
+    {
+      "gapId": "source-date-dod-service-pages",
+      "topic": "Undated structural web pages",
+      "missing": "Publication or revision dates on the DoD uniformed-services pages.",
+      "reason": "The pages were observed on 2026-12-26 but do not state a source date; the structure is corroborated by dated personnel and service documents.",
+      "neededSource": "Archived page metadata or an equivalent dated official service-structure publication."
+    }
+  ]
+}

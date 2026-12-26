@@ -1,0 +1,12 @@
+RESEARCH PREVIEW — NOT A FINAL GAME ASSET
+
+File: kenney_tanks_preview.png
+Work: Top-down Tanks Redux
+Author/publisher: Kenney
+Original page: https://opengameart.org/content/top-down-tanks-redux
+Official asset page: https://kenney.nl/assets/top-down-tanks-redux
+License: CC0; attribution optional.
+License confirmation: https://kenney.nl/support
+Preview bytes were fetched from the image URL returned while reading the OGA page.
+Stored only to document visual sourcing review on 2026-12-26.
+No pixels from this preview are used in final unit sprites.

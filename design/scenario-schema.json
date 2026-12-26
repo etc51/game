@@ -1,0 +1,1382 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sovereign-vector.local/schema/scenario-schema.json",
+  "title": "SOVEREIGN VECTOR: EARTH 2026 — data-driven scenario",
+  "description": "Схема сценарного набора для восьмиактного вертикального среза. Все кризисы относятся к альтернативной истории. Схема описывает данные, а не реализацию исполнителя.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scenario_id",
+    "scenario_title",
+    "alternate_history",
+    "default_locale",
+    "supported_locales",
+    "timing",
+    "country_stats",
+    "run_variables",
+    "countries",
+    "acts",
+    "events",
+    "coalitions",
+    "endings",
+    "content_budget"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "scenario_id": {
+      "$ref": "#/$defs/id"
+    },
+    "scenario_title": {
+      "$ref": "#/$defs/localizedText"
+    },
+    "alternate_history": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["enabled", "no_real_persons", "disclaimer"],
+      "properties": {
+        "enabled": {
+          "const": true
+        },
+        "no_real_persons": {
+          "const": true
+        },
+        "disclaimer": {
+          "$ref": "#/$defs/localizedText"
+        }
+      }
+    },
+    "default_locale": {
+      "const": "ru-RU"
+    },
+    "supported_locales": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "contains": {
+        "const": "ru-RU"
+      },
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{2}-[A-Z]{2}$"
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["minimum_minutes", "target_minutes", "maximum_minutes", "hard_timer"],
+      "properties": {
+        "minimum_minutes": {
+          "type": "integer",
+          "minimum": 90,
+          "maximum": 150
+        },
+        "target_minutes": {
+          "type": "integer",
+          "minimum": 90,
+          "maximum": 150
+        },
+        "maximum_minutes": {
+          "type": "integer",
+          "minimum": 90,
+          "maximum": 150
+        },
+        "hard_timer": {
+          "const": false
+        }
+      }
+    },
+    "country_stats": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "$ref": "#/$defs/countryStatDefinition"
+      }
+    },
+    "run_variables": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/runVariableDefinition"
+      }
+    },
+    "countries": {
+      "type": "object",
+      "minProperties": 8,
+      "maxProperties": 8,
+      "required": ["RUS", "USA", "CHN", "IND", "DEU", "FRA", "BRA", "JPN"],
+      "propertyNames": {
+        "$ref": "#/$defs/countryCode"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/country"
+      }
+    },
+    "acts": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "$ref": "#/$defs/act"
+      }
+    },
+    "events": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    },
+    "coalitions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/coalition"
+      }
+    },
+    "endings": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "$ref": "#/$defs/ending"
+      }
+    },
+    "content_budget": {
+      "$ref": "#/$defs/contentBudget"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "maxLength": 96
+    },
+    "countryCode": {
+      "enum": ["RUS", "USA", "CHN", "IND", "DEU", "FRA", "BRA", "JPN"]
+    },
+    "countryRef": {
+      "anyOf": [
+        {
+          "const": "self"
+        },
+        {
+          "$ref": "#/$defs/countryCode"
+        }
+      ]
+    },
+    "localizedText": {
+      "type": "object",
+      "required": ["ru-RU"],
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z]{2}-[A-Z]{2}$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "properties": {
+        "ru-RU": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "countryStatDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "name", "minimum", "maximum", "initial"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^country\\.[a-z][a-z0-9_]*$"
+        },
+        "name": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "minimum": {
+          "const": 0
+        },
+        "maximum": {
+          "const": 100
+        },
+        "initial": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "runVariableDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "name", "minimum", "maximum", "initial"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^run\\.[a-z][a-z0-9_]*$"
+        },
+        "name": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "minimum": {
+          "type": "number"
+        },
+        "maximum": {
+          "type": "number"
+        },
+        "initial": {
+          "type": "number"
+        }
+      }
+    },
+    "country": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "name",
+        "fantasy",
+        "initial_state",
+        "initial_relations",
+        "starting_objectives",
+        "crisis_event_id",
+        "mandate_event_id",
+        "trade_role",
+        "military_approach",
+        "ai_approach",
+        "signature_choice_ids",
+        "preferred_coalition_ids",
+        "blocked_coalition_ids",
+        "event_weights",
+        "minimum_completed_objectives",
+        "victory_when",
+        "dialogue"
+      ],
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/countryCode"
+        },
+        "name": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "fantasy": {
+          "$ref": "#/$defs/localizedText",
+          "description": "Короткое описание игровой фантазии, не утверждение о реальной стране."
+        },
+        "initial_state": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["treasury", "legitimacy", "cohesion", "industry", "energy", "research", "defense", "influence"],
+          "properties": {
+            "treasury": {
+              "$ref": "#/$defs/statValue"
+            },
+            "legitimacy": {
+              "$ref": "#/$defs/statValue"
+            },
+            "cohesion": {
+              "$ref": "#/$defs/statValue"
+            },
+            "industry": {
+              "$ref": "#/$defs/statValue"
+            },
+            "energy": {
+              "$ref": "#/$defs/statValue"
+            },
+            "research": {
+              "$ref": "#/$defs/statValue"
+            },
+            "defense": {
+              "$ref": "#/$defs/statValue"
+            },
+            "influence": {
+              "$ref": "#/$defs/statValue"
+            }
+          }
+        },
+        "initial_relations": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/countryCode"
+          },
+          "additionalProperties": {
+            "type": "number",
+            "minimum": -100,
+            "maximum": 100
+          }
+        },
+        "starting_objectives": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/objective"
+          }
+        },
+        "crisis_event_id": {
+          "$ref": "#/$defs/id"
+        },
+        "mandate_event_id": {
+          "$ref": "#/$defs/id"
+        },
+        "trade_role": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "military_approach": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "ai_approach": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "signature_choice_ids": {
+          "type": "array",
+          "minItems": 3,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "preferred_coalition_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "blocked_coalition_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "event_weights": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/id"
+          },
+          "additionalProperties": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
+        "minimum_completed_objectives": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 3
+        },
+        "victory_when": {
+          "$ref": "#/$defs/condition"
+        },
+        "dialogue": {
+          "$ref": "#/$defs/countryDialogue"
+        }
+      }
+    },
+    "statValue": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "objective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "text", "target", "reward", "failure_effects"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "text": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "target": {
+          "$ref": "#/$defs/condition"
+        },
+        "reward": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        },
+        "failure_effects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        }
+      }
+    },
+    "countryDialogue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["intro", "internal", "budget", "trade", "diplomacy", "military", "ai", "moon", "victory", "defeat"],
+      "properties": {
+        "intro": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "internal": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "budget": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "trade": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "diplomacy": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "military": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "ai": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "moon": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "victory": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "defeat": {
+          "$ref": "#/$defs/localizedText"
+        }
+      }
+    },
+    "act": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "phase",
+        "title",
+        "minutes",
+        "decision_count",
+        "event_pool",
+        "fallback_event_id",
+        "entry_effects",
+        "exit_effects"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "phase": {
+          "enum": [
+            "onboarding",
+            "internal_crisis",
+            "budget_election",
+            "trade_war",
+            "diplomacy",
+            "military_incident",
+            "ai_race",
+            "lunar_finale"
+          ]
+        },
+        "title": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "minutes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min", "max"],
+          "properties": {
+            "min": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 60
+            },
+            "max": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 60
+            }
+          }
+        },
+        "decision_count": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min", "max"],
+          "properties": {
+            "min": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "max": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            }
+          }
+        },
+        "event_pool": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "fallback_event_id": {
+          "$ref": "#/$defs/id"
+        },
+        "entry_effects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        },
+        "exit_effects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "act_id", "title", "body", "alternate_history", "trigger", "weight", "once", "tags", "choices"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "act_id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "body": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "alternate_history": {
+          "const": true
+        },
+        "trigger": {
+          "$ref": "#/$defs/trigger"
+        },
+        "conditions": {
+          "$ref": "#/$defs/condition"
+        },
+        "weight": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "once": {
+          "type": "boolean"
+        },
+        "max_occurrences": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "tags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          }
+        },
+        "on_enter": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        },
+        "choices": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/choice"
+          }
+        }
+      }
+    },
+    "trigger": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["on"],
+      "properties": {
+        "on": {
+          "enum": [
+            "run_start",
+            "act_enter",
+            "act_exit",
+            "choice_resolved",
+            "scheduled",
+            "ending_evaluation",
+            "fallback"
+          ]
+        },
+        "act_id": {
+          "$ref": "#/$defs/id"
+        },
+        "source_event_id": {
+          "$ref": "#/$defs/id"
+        },
+        "source_choice_id": {
+          "$ref": "#/$defs/id"
+        },
+        "delay_acts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "when": {
+          "$ref": "#/$defs/condition"
+        }
+      }
+    },
+    "choice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "text", "preview", "outcomes", "tags"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "text": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "available_when": {
+          "$ref": "#/$defs/condition"
+        },
+        "preview": {
+          "$ref": "#/$defs/preview"
+        },
+        "outcomes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/outcome"
+          }
+        },
+        "tags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          }
+        }
+      }
+    },
+    "preview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary", "risk_text"],
+      "properties": {
+        "summary": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "risk_text": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "effect_preview": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        }
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "weight", "effects", "result_text"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "weight": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "when": {
+          "$ref": "#/$defs/condition"
+        },
+        "effects": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        },
+        "result_text": {
+          "$ref": "#/$defs/localizedText"
+        }
+      }
+    },
+    "uncertainty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min", "max", "distribution", "visibility", "reveal", "round_to"],
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "distribution": {
+          "enum": ["uniform", "triangular"]
+        },
+        "mode": {
+          "type": "number"
+        },
+        "visibility": {
+          "enum": ["range", "range_with_risk"]
+        },
+        "reveal": {
+          "enum": ["commit", "resolution", "act_end"]
+        },
+        "round_to": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "distribution": {
+                "const": "triangular"
+              }
+            },
+            "required": ["distribution"]
+          },
+          "then": {
+            "required": ["mode"]
+          }
+        }
+      ]
+    },
+    "numericValue": {
+      "oneOf": [
+        {
+          "type": "number"
+        },
+        {
+          "$ref": "#/$defs/uncertainty"
+        }
+      ]
+    },
+    "variableEffect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "target", "operation", "value"],
+      "properties": {
+        "kind": {
+          "const": "variable"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^(country|run)\\.[a-z][a-z0-9_]*$"
+        },
+        "operation": {
+          "enum": ["add", "set", "multiply"]
+        },
+        "value": {
+          "$ref": "#/$defs/numericValue"
+        },
+        "clamp": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "flagEffect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "path", "operation"],
+      "properties": {
+        "kind": {
+          "const": "flag"
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^flags\\.[a-z][a-z0-9_.]*$"
+        },
+        "operation": {
+          "enum": ["set", "clear"]
+        }
+      }
+    },
+    "relationEffect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "country_a", "country_b", "operation", "value"],
+      "properties": {
+        "kind": {
+          "const": "relation"
+        },
+        "country_a": {
+          "$ref": "#/$defs/countryRef"
+        },
+        "country_b": {
+          "$ref": "#/$defs/countryRef"
+        },
+        "operation": {
+          "enum": ["add", "set", "multiply"]
+        },
+        "value": {
+          "$ref": "#/$defs/numericValue"
+        }
+      }
+    },
+    "scheduleEffect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "event_id", "delay_acts"],
+      "properties": {
+        "kind": {
+          "const": "schedule"
+        },
+        "event_id": {
+          "$ref": "#/$defs/id"
+        },
+        "delay_acts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "when": {
+          "$ref": "#/$defs/condition"
+        }
+      }
+    },
+    "cancelEventEffect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "event_id"],
+      "properties": {
+        "kind": {
+          "const": "cancel_event"
+        },
+        "event_id": {
+          "$ref": "#/$defs/id"
+        }
+      }
+    },
+    "objectiveEffect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "objective_id", "status"],
+      "properties": {
+        "kind": {
+          "const": "objective"
+        },
+        "objective_id": {
+          "$ref": "#/$defs/id"
+        },
+        "status": {
+          "enum": ["completed", "failed", "active"]
+        }
+      }
+    },
+    "logEffect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "text", "tone"],
+      "properties": {
+        "kind": {
+          "const": "log"
+        },
+        "text": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "tone": {
+          "enum": ["neutral", "positive", "warning", "critical"]
+        }
+      }
+    },
+    "effect": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/variableEffect"
+        },
+        {
+          "$ref": "#/$defs/flagEffect"
+        },
+        {
+          "$ref": "#/$defs/relationEffect"
+        },
+        {
+          "$ref": "#/$defs/scheduleEffect"
+        },
+        {
+          "$ref": "#/$defs/cancelEventEffect"
+        },
+        {
+          "$ref": "#/$defs/objectiveEffect"
+        },
+        {
+          "$ref": "#/$defs/logEffect"
+        }
+      ]
+    },
+    "operand": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["path"],
+          "properties": {
+            "path": {
+              "type": "string",
+              "pattern": "^(country|run)\\.[a-z][a-z0-9_]*$"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["value"],
+          "properties": {
+            "value": {
+              "type": ["number", "string", "boolean"]
+            }
+          }
+        }
+      ]
+    },
+    "allCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "conditions"],
+      "properties": {
+        "kind": {
+          "const": "all"
+        },
+        "conditions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        }
+      }
+    },
+    "anyCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "conditions"],
+      "properties": {
+        "kind": {
+          "const": "any"
+        },
+        "conditions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        }
+      }
+    },
+    "notCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "condition"],
+      "properties": {
+        "kind": {
+          "const": "not"
+        },
+        "condition": {
+          "$ref": "#/$defs/condition"
+        }
+      }
+    },
+    "compareCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "left", "operator", "right"],
+      "properties": {
+        "kind": {
+          "const": "compare"
+        },
+        "left": {
+          "$ref": "#/$defs/operand"
+        },
+        "operator": {
+          "enum": ["==", "!=", ">", ">=", "<", "<="]
+        },
+        "right": {
+          "$ref": "#/$defs/operand"
+        }
+      }
+    },
+    "flagCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "path", "equals"],
+      "properties": {
+        "kind": {
+          "const": "flag"
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^flags\\.[a-z][a-z0-9_.]*$"
+        },
+        "equals": {
+          "type": "boolean"
+        }
+      }
+    },
+    "countryCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "operator", "countries"],
+      "properties": {
+        "kind": {
+          "const": "country"
+        },
+        "operator": {
+          "enum": ["in", "not_in"]
+        },
+        "countries": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/countryCode"
+          }
+        }
+      }
+    },
+    "relationCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "country_a", "country_b", "operator", "value"],
+      "properties": {
+        "kind": {
+          "const": "relation"
+        },
+        "country_a": {
+          "$ref": "#/$defs/countryRef"
+        },
+        "country_b": {
+          "$ref": "#/$defs/countryRef"
+        },
+        "operator": {
+          "enum": ["==", "!=", ">", ">=", "<", "<="]
+        },
+        "value": {
+          "type": "number",
+          "minimum": -100,
+          "maximum": 100
+        }
+      }
+    },
+    "coalitionCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "coalition_id", "test"],
+      "properties": {
+        "kind": {
+          "const": "coalition"
+        },
+        "coalition_id": {
+          "$ref": "#/$defs/id"
+        },
+        "test": {
+          "enum": ["exists", "not_exists", "includes_current", "member_count_at_least"]
+        },
+        "value": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 8
+        }
+      }
+    },
+    "eventCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "event_id", "test"],
+      "properties": {
+        "kind": {
+          "const": "event"
+        },
+        "event_id": {
+          "$ref": "#/$defs/id"
+        },
+        "test": {
+          "enum": ["resolved", "not_resolved", "choice_selected", "scheduled"]
+        },
+        "choice_id": {
+          "$ref": "#/$defs/id"
+        }
+      }
+    },
+    "objectiveCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "objective_ids", "test"],
+      "properties": {
+        "kind": {
+          "const": "objective"
+        },
+        "objective_ids": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "test": {
+          "enum": ["completed", "failed", "min_completed"]
+        },
+        "min_completed": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        }
+      }
+    },
+    "condition": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/allCondition"
+        },
+        {
+          "$ref": "#/$defs/anyCondition"
+        },
+        {
+          "$ref": "#/$defs/notCondition"
+        },
+        {
+          "$ref": "#/$defs/compareCondition"
+        },
+        {
+          "$ref": "#/$defs/flagCondition"
+        },
+        {
+          "$ref": "#/$defs/countryCondition"
+        },
+        {
+          "$ref": "#/$defs/relationCondition"
+        },
+        {
+          "$ref": "#/$defs/coalitionCondition"
+        },
+        {
+          "$ref": "#/$defs/eventCondition"
+        },
+        {
+          "$ref": "#/$defs/objectiveCondition"
+        }
+      ]
+    },
+    "coalition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "allowed_members",
+        "min_members",
+        "formation_when",
+        "benefits",
+        "obligations",
+        "exit_when",
+        "dialogue"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "allowed_members": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/countryCode"
+          }
+        },
+        "min_members": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 8
+        },
+        "formation_when": {
+          "$ref": "#/$defs/condition"
+        },
+        "benefits": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        },
+        "obligations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        },
+        "exit_when": {
+          "$ref": "#/$defs/condition"
+        },
+        "dialogue": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["formation", "demand", "exit"],
+          "properties": {
+            "formation": {
+              "$ref": "#/$defs/localizedText"
+            },
+            "demand": {
+              "$ref": "#/$defs/localizedText"
+            },
+            "exit": {
+              "$ref": "#/$defs/localizedText"
+            }
+          }
+        }
+      }
+    },
+    "countryConditionMap": {
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/countryCode"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/condition"
+      }
+    },
+    "countryEpilogueMap": {
+      "type": "object",
+      "required": ["RUS", "USA", "CHN", "IND", "DEU", "FRA", "BRA", "JPN"],
+      "propertyNames": {
+        "$ref": "#/$defs/countryCode"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/localizedText"
+      }
+    },
+    "ending": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "priority",
+        "title",
+        "body",
+        "base_when",
+        "require_country_victory",
+        "country_when",
+        "country_epilogues"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "enum": ["victory", "defeat", "survival"]
+        },
+        "priority": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "title": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "body": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "base_when": {
+          "$ref": "#/$defs/condition"
+        },
+        "require_country_victory": {
+          "type": "boolean"
+        },
+        "country_when": {
+          "$ref": "#/$defs/countryConditionMap"
+        },
+        "country_epilogues": {
+          "$ref": "#/$defs/countryEpilogueMap"
+        }
+      }
+    },
+    "contentBudget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min_decisions_per_run",
+        "max_decisions_per_run",
+        "scene_templates",
+        "country_event_templates",
+        "returning_event_templates",
+        "victory_ending_ids",
+        "defeat_ending_ids"
+      ],
+      "properties": {
+        "min_decisions_per_run": {
+          "type": "integer",
+          "minimum": 8,
+          "maximum": 20
+        },
+        "max_decisions_per_run": {
+          "type": "integer",
+          "minimum": 8,
+          "maximum": 24
+        },
+        "scene_templates": {
+          "type": "integer",
+          "minimum": 24,
+          "maximum": 80
+        },
+        "country_event_templates": {
+          "type": "integer",
+          "minimum": 16,
+          "maximum": 40
+        },
+        "returning_event_templates": {
+          "type": "integer",
+          "minimum": 6,
+          "maximum": 16
+        },
+        "victory_ending_ids": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "defeat_ending_ids": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      }
+    }
+  }
+}

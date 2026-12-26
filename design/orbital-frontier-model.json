@@ -1,0 +1,1658 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "title": "SOVEREIGN VECTOR: EARTH 2026",
+    "module": "Orbital Frontier",
+    "document_role": "Нормативная машинно-читаемая модель дополнения орбитальной инфраструктуры, мусора, наблюдения и дальней науки",
+    "language": "ru",
+    "companion_document": "design/orbital-frontier.md",
+    "extends": {
+      "document": "design/war-space.md",
+      "model": "design/war-space-model.json",
+      "base_schema_version": "1.0.0",
+      "base_documents_unchanged": true
+    },
+    "implementation_status": "design_only",
+    "ruleset_version": "orbital-frontier-1.0.0"
+  },
+  "compatibility": {
+    "prototype_ticks": 24,
+    "target_seconds_per_tick": 300,
+    "target_minutes_total": 120,
+    "directives_per_faction_per_tick": 3,
+    "moon_windows": [6, 10, 14, 18, 22],
+    "moon_transit_ticks": 2,
+    "base_moon_path_cost_cu": 58,
+    "base_available_before_actions_cu": 132,
+    "base_remaining_after_moon_path_cu": 74,
+    "base_launch_probabilities_unchanged": true,
+    "base_victory_conditions_unchanged": true,
+    "campaign_destination_sequence": ["moon", "mars", "titan", "europa"],
+    "strict_destination_order": true,
+    "network_play_implemented": false,
+    "unity_or_renderer_executed_by_this_design": false
+  },
+  "realism_and_safety_policy": {
+    "qualitative_realism": [
+      "orbital_regimes_and_capacity",
+      "tracking_and_conjunction_awareness",
+      "communications_delay_and_local_data_buffering",
+      "launch_windows_and_shared_range_slots",
+      "debris_and_kessler_risk",
+      "international_coordination",
+      "autonomous_rover_science",
+      "asteroid_detection_characterization_and_late_resource_use"
+    ],
+    "forbidden_detail": [
+      "real_weapon_operational_instructions",
+      "weapon_construction",
+      "ballistics_or_intercept_trajectories",
+      "real_platform_vulnerabilities",
+      "weapon_ranges_speeds_warheads_or_ammunition",
+      "manual_weapon_aiming",
+      "real_ephemerides_as_gameplay_targets",
+      "asteroid_weaponization_or_redirect_toward_targets",
+      "real_cyber_attack_methods"
+    ],
+    "protected_from_counterspace_targeting": [
+      "hubble",
+      "jwst",
+      "civilian_science_assets",
+      "civilian_infrastructure",
+      "rovers",
+      "asteroids",
+      "crewed_assets"
+    ],
+    "visuals_are_results_not_simulation_inputs": true,
+    "destructive_counterspace_required_for_victory": false,
+    "research_values_directly_consumed_by_formulas": false
+  },
+  "research_basis": {
+    "usage_rule": "Источники обосновывают качественные связи. Все игровые CU, RP, ёмкости, вероятности, риск, износ и сроки являются проектными коэффициентами, а не реальными инженерными оценками.",
+    "sources": [
+      {
+        "id": "OF-S1",
+        "publisher": "NASA Office of Inspector General",
+        "title": "NASA's Efforts to Mitigate the Risks Posed by Orbital Debris",
+        "url": "https://oig.nasa.gov/docs/ig-21-011.pdf",
+        "qualitative_use": [
+          "Столкновения и разрушения спутников увеличивают мусорную нагрузку.",
+          "Синдром Кесслера является сценарием самоподдерживающегося каскада, а не синонимом любого единичного столкновения."
+        ]
+      },
+      {
+        "id": "OF-S2",
+        "publisher": "NASA",
+        "title": "Spacecraft Conjunction Assessment and Collision Avoidance Best Practices Handbook",
+        "url": "https://nodis3.gsfc.nasa.gov/OCE_docs/OCE_51.pdf",
+        "qualitative_use": [
+          "Слежение и каталог поддерживают оценку сближений.",
+          "Устойчивое использование орбитальных коридоров включает координацию и утилизацию."
+        ]
+      },
+      {
+        "id": "OF-S3",
+        "publisher": "NASA",
+        "title": "About Hubble",
+        "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+        "qualitative_use": [
+          "Hubble является космической обсерваторией на низкой околоземной орбите."
+        ]
+      },
+      {
+        "id": "OF-S4",
+        "publisher": "NASA",
+        "title": "Webb's Orbit",
+        "url": "https://science.nasa.gov/mission/webb/orbit/",
+        "qualitative_use": [
+          "JWST обращается вокруг Солнца в окрестности Солнце–Земля L2 и не находится на околоземной орбите.",
+          "JWST движется по орбите вокруг L2, а не неподвижно закреплён в точке."
+        ]
+      },
+      {
+        "id": "OF-S5",
+        "publisher": "NASA",
+        "title": "Near-Earth Object Observations Program",
+        "url": "https://www.nasa.gov/solar-system/near-earth-object-observations-program/",
+        "qualitative_use": [
+          "Поиск, последующие наблюдения и характеризация являются разными этапами работы с малыми телами.",
+          "Наземные и космические наблюдатели дополняют друг друга."
+        ]
+      },
+      {
+        "id": "OF-S6",
+        "publisher": "NASA",
+        "title": "Planetary Defense Overview",
+        "url": "https://science.nasa.gov/planetary-defense-overview/",
+        "qualitative_use": [
+          "Планетарная безопасность использует национальную и международную координацию."
+        ]
+      }
+    ]
+  },
+  "layer_catalog": [
+    {
+      "id": "ground",
+      "name_ru": "Наземная сеть",
+      "kind": "ground",
+      "initial_slots_per_faction": 4,
+      "uses_orbital_slot": false,
+      "debris_model": false,
+      "allowed_asset_classes": ["ground_observatory", "tracking_station", "communications_station"]
+    },
+    {
+      "id": "atmosphere",
+      "name_ru": "Атмосферный контур",
+      "kind": "atmosphere",
+      "initial_slots_per_faction": 2,
+      "uses_orbital_slot": false,
+      "debris_model": false,
+      "allowed_asset_classes": ["uav_wing", "aerostat_observation"]
+    },
+    {
+      "id": "leo",
+      "name_ru": "Низкая околоземная орбита",
+      "kind": "orbital",
+      "initial_slots_per_faction": 6,
+      "uses_orbital_slot": true,
+      "debris_model": true,
+      "allowed_asset_classes": ["earth_observation", "communications", "weather_economic", "science_telescope", "tracking", "servicer"],
+      "initial_environment": {
+        "debris_load": 24,
+        "congestion": 55,
+        "tracking": 0.6,
+        "coordination": 0.4
+      },
+      "natural_debris_decay_per_tick": 0.4
+    },
+    {
+      "id": "meo",
+      "name_ru": "Средняя околоземная орбита",
+      "kind": "orbital",
+      "initial_slots_per_faction": 4,
+      "uses_orbital_slot": true,
+      "debris_model": true,
+      "allowed_asset_classes": ["navigation", "tracking", "servicer"],
+      "initial_environment": {
+        "debris_load": 6,
+        "congestion": 25,
+        "tracking": 0.55,
+        "coordination": 0.4
+      },
+      "natural_debris_decay_per_tick": 0.05
+    },
+    {
+      "id": "heo",
+      "name_ru": "Высокая эллиптическая орбита",
+      "kind": "orbital",
+      "initial_slots_per_faction": 2,
+      "uses_orbital_slot": true,
+      "debris_model": true,
+      "allowed_asset_classes": ["earth_observation", "communications", "tracking", "servicer"],
+      "initial_environment": {
+        "debris_load": 5,
+        "congestion": 12,
+        "tracking": 0.45,
+        "coordination": 0.4
+      },
+      "natural_debris_decay_per_tick": 0.1
+    },
+    {
+      "id": "geo",
+      "name_ru": "Геосинхронный контур",
+      "kind": "orbital",
+      "initial_slots_per_faction": 3,
+      "uses_orbital_slot": true,
+      "debris_model": true,
+      "allowed_asset_classes": ["communications", "weather_economic", "tracking", "servicer"],
+      "initial_environment": {
+        "debris_load": 4,
+        "congestion": 20,
+        "tracking": 0.55,
+        "coordination": 0.4
+      },
+      "natural_debris_decay_per_tick": 0.05
+    },
+    {
+      "id": "cislunar",
+      "name_ru": "Окололунный контур",
+      "kind": "cislunar",
+      "initial_slots_per_faction": 2,
+      "uses_orbital_slot": true,
+      "debris_model": true,
+      "allowed_asset_classes": ["communications", "science_orbiter", "tracking", "servicer", "transit_reservation"],
+      "initial_environment": {
+        "debris_load": 0,
+        "congestion": 5,
+        "tracking": 0.4,
+        "coordination": 0.4
+      },
+      "natural_debris_decay_per_tick": 0.05
+    },
+    {
+      "id": "sel2",
+      "name_ru": "Окрестность Солнце–Земля L2",
+      "kind": "special_science_region",
+      "initial_slots_per_faction": 0,
+      "neutral_international_slots": 1,
+      "uses_orbital_slot": true,
+      "debris_model": false,
+      "inherits_earth_debris": false,
+      "allowed_asset_classes": ["science_telescope"]
+    },
+    {
+      "id": "deep_space",
+      "name_ru": "Гелиоцентрические миссии",
+      "kind": "mission_region",
+      "initial_slots_per_faction": 2,
+      "uses_orbital_slot": false,
+      "slot_semantics": "active_mission_reservation",
+      "debris_model": false,
+      "allowed_asset_classes": ["asteroid_probe", "science_telescope", "deep_space_relay"]
+    }
+  ],
+  "asset_classes": [
+    {
+      "id": "earth_observation",
+      "domain": "space",
+      "allowed_layers": ["leo", "heo"],
+      "persistent_slot_cost": 1,
+      "base_service_output": 0.3,
+      "service": "observation",
+      "tasks": ["passive_support", "observe_theater", "survey_layer"],
+      "counterspace_target_class": "military_support_only_if_owned_by_opponent"
+    },
+    {
+      "id": "communications",
+      "domain": "space",
+      "allowed_layers": ["leo", "heo", "geo", "cislunar"],
+      "persistent_slot_cost": 1,
+      "base_service_output_by_layer": {
+        "leo": 0.25,
+        "heo": 0.3,
+        "geo": 0.65,
+        "cislunar": 0.55
+      },
+      "service": "communication",
+      "tasks": ["passive_support", "priority_downlink", "rover_relay"]
+    },
+    {
+      "id": "navigation",
+      "domain": "space",
+      "allowed_layers": ["meo"],
+      "persistent_slot_cost": 1,
+      "base_service_output": 0.25,
+      "service": "navigation",
+      "tasks": ["passive_support"]
+    },
+    {
+      "id": "weather_economic",
+      "domain": "space",
+      "allowed_layers": ["leo", "geo"],
+      "persistent_slot_cost": 1,
+      "base_service_output": 0.25,
+      "service": "observation",
+      "tasks": ["passive_support", "economic_forecast"]
+    },
+    {
+      "id": "science_telescope",
+      "domain": "space",
+      "allowed_layers": ["leo", "sel2", "deep_space"],
+      "persistent_slot_cost": 1,
+      "base_service_output": 0.25,
+      "service": "science",
+      "tasks": ["astronomy", "asteroid_survey", "asteroid_characterization"]
+    },
+    {
+      "id": "tracking",
+      "domain": "space_or_ground",
+      "allowed_layers": ["ground", "leo", "heo", "geo", "cislunar"],
+      "persistent_slot_cost": 1,
+      "base_service_output": 0.3,
+      "service": "tracking",
+      "tasks": ["passive_support", "survey_layer", "asteroid_survey"]
+    },
+    {
+      "id": "servicer",
+      "domain": "space",
+      "allowed_layers": ["leo", "meo", "heo", "geo", "cislunar"],
+      "persistent_slot_cost": 1,
+      "base_service_output": 0.2,
+      "service": "maintenance",
+      "tasks": ["passive_support", "debris_remediation"]
+    },
+    {
+      "id": "ground_observatory",
+      "domain": "ground",
+      "allowed_layers": ["ground"],
+      "persistent_slot_cost": 1,
+      "base_service_output": 0.25,
+      "service": "observation",
+      "tasks": ["astronomy", "asteroid_survey", "asteroid_characterization"],
+      "weather_affected": true
+    },
+    {
+      "id": "tracking_station",
+      "domain": "ground",
+      "allowed_layers": ["ground"],
+      "persistent_slot_cost": 1,
+      "base_service_output": 0.3,
+      "service": "tracking",
+      "tasks": ["passive_support", "survey_layer", "asteroid_survey"]
+    },
+    {
+      "id": "communications_station",
+      "domain": "ground",
+      "allowed_layers": ["ground"],
+      "persistent_slot_cost": 1,
+      "base_service_output": 0.35,
+      "service": "communication",
+      "tasks": ["passive_support", "priority_downlink"]
+    },
+    {
+      "id": "uav_wing",
+      "domain": "atmosphere",
+      "allowed_layers": ["atmosphere"],
+      "persistent_slot_cost": 1,
+      "uses_orbital_slot": false,
+      "base_service_output": 0.15,
+      "service": "theater_observation",
+      "tasks": ["uav_reconnaissance"],
+      "weapon_payload": false
+    },
+    {
+      "id": "lunar_rover",
+      "domain": "planetary_surface",
+      "allowed_layers": [],
+      "persistent_slot_cost": 0,
+      "service": "surface_science",
+      "tasks": ["polar_environment", "geological_profile", "engineering_regolith", "safe_recharge"]
+    },
+    {
+      "id": "launch_vehicle",
+      "domain": "launch",
+      "inventory_resource": true,
+      "persistent_slot_cost": 0,
+      "weaponized": false
+    },
+    {
+      "id": "counterspace_capability",
+      "domain": "abstract_strategic_capability",
+      "persistent_slot_cost": 0,
+      "individual_missile_units": false,
+      "operational_weapon_parameters": false,
+      "tasks": ["non_destructive_posture", "destructive_counterspace"]
+    }
+  ],
+  "state_schema": {
+    "orbital_frontier_state": {
+      "ruleset_version": "string",
+      "ruleset_hash": "string",
+      "seed": "integer",
+      "revision": "integer, >=0",
+      "layers": "object<layer_id, layer_state>",
+      "assets": "object<asset_id, asset_state>",
+      "agencies": "object<faction_id, agency_state>",
+      "international_queue": "array<observatory_request>",
+      "launch_windows": "array<launch_window>",
+      "closures": "array<layer_closure>",
+      "rovers": "object<rover_id, rover_state>",
+      "asteroids": "array<asteroid_state>",
+      "resource_nodes": "array<resource_node>",
+      "command_log": "array<command_envelope>",
+      "rng_journal": "array<rng_record>",
+      "pending_downlinks": "array<data_packet>"
+    },
+    "layer_state": {
+      "id": "layer_id",
+      "capacity_per_faction": "integer, >=0",
+      "occupant_asset_ids": "array<asset_id>",
+      "transit_reservations": "array<mission_id>",
+      "debris_load": "number, 0..100; only debris_model layers",
+      "congestion": "number, 0..100",
+      "tracking": "number, 0.15..0.95",
+      "coordination": "number, 0..1",
+      "kessler_risk": "number, 0..0.95",
+      "access": "number, 0.15..1",
+      "status": "calm|loaded|dangerous|critical|closed",
+      "closure_ticks_remaining": "integer, 0..2"
+    },
+    "asset_state": {
+      "id": "string",
+      "owner_id": "faction_id|international",
+      "class_id": "asset_class_id",
+      "layer_id": "layer_id|null",
+      "slot_id": "string|null",
+      "readiness": "number, 0..1",
+      "integrity": "number, 0..1",
+      "autonomy": "number, 0..1",
+      "service_output": "number, >=0",
+      "status": "stored|ready|launching|active|degraded|derelict|retiring|retired",
+      "current_task": "string|null",
+      "task_ticks_remaining": "integer, >=0",
+      "data_buffer": "array<data_packet>",
+      "cooldown_until_tick": "integer, >=0",
+      "next_maintenance_tick": "integer|null",
+      "protected_science_asset": "boolean"
+    },
+    "agency_state": {
+      "level": "integer, >=1",
+      "reputation": "number, 0..1",
+      "active_mandate": "science|safety|operations|null",
+      "mandate_ticks_remaining": "integer, 0..4",
+      "open_catalog_acts_used": "array<integer>"
+    },
+    "launch_window": {
+      "id": "string",
+      "tick": "integer",
+      "kind": "earth_satellite|moon|deep_space",
+      "allowed_layers": "array<layer_id>",
+      "required_clear_layers": "array<layer_id>",
+      "range_slots": "integer, >=0",
+      "reserved_by": "array<mission_id>",
+      "protected_last_resort": "boolean"
+    },
+    "layer_closure": {
+      "layer_id": "layer_id",
+      "started_tick": "integer",
+      "maximum_end_tick": "integer, started_tick+2",
+      "reopen_risk_below": 0.7,
+      "international_corridor_used": "boolean"
+    },
+    "rover_state": {
+      "id": "string",
+      "program_id": "string",
+      "destination": "moon|mars|titan|europa",
+      "status": "not_deployed|active|safe_recharge|mission_complete",
+      "energy": "number, 0..1",
+      "instrument_integrity": "number, 0..1",
+      "autonomy_level": "integer, 0..4",
+      "tests_inherited": "integer, 0..3",
+      "current_task": "rover_task|null",
+      "data_buffer": "array<data_packet>",
+      "completed_task_ids": "array<string>"
+    },
+    "asteroid_state": {
+      "id": "string",
+      "generation_key": "string",
+      "status": "unknown|detected|characterized|watch|science_ready|resource_candidate|mission_complete",
+      "detection_progress": "number, 0..100",
+      "characterization_progress": "number, 0..100",
+      "hazard_score": "number, 0..1; hidden until characterized",
+      "resource_score": "number, 0..1; hidden until characterized",
+      "science_value": "number, >=0",
+      "watch_ticks_remaining": "integer|null",
+      "resource_missions_completed": "integer, >=0"
+    },
+    "command_envelope": {
+      "command_id": "string, globally unique",
+      "tick": "integer",
+      "faction_id": "string",
+      "type": "action_id|cancel_directive|lock_turn|pass",
+      "payload": "object, canonical JSON",
+      "expected_revision": "integer, >=0"
+    },
+    "rng_record": {
+      "key": "string",
+      "tick": "integer",
+      "phase": "string",
+      "faction_id": "string|null",
+      "entity_id": "string|null",
+      "roll_kind": "string",
+      "roll_index": "integer, >=0",
+      "value": "number, 0<=value<1",
+      "formula_inputs": "object",
+      "thresholds": "object",
+      "result": "object"
+    },
+    "data_packet": {
+      "id": "string",
+      "source_id": "string",
+      "science": "number, >=0",
+      "research_rp": "number, >=0",
+      "created_tick": "integer",
+      "awarded": "boolean",
+      "awarded_tick": "integer|null"
+    }
+  },
+  "initial_state": {
+    "per_faction_assets": [
+      {
+        "id_suffix": "leo_observation_1",
+        "class_id": "earth_observation",
+        "layer_id": "leo",
+        "readiness": 0.85,
+        "integrity": 1,
+        "autonomy": 0.35
+      },
+      {
+        "id_suffix": "leo_observation_2",
+        "class_id": "earth_observation",
+        "layer_id": "leo",
+        "readiness": 0.85,
+        "integrity": 1,
+        "autonomy": 0.35
+      },
+      {
+        "id_suffix": "geo_communications_1",
+        "class_id": "communications",
+        "layer_id": "geo",
+        "readiness": 0.85,
+        "integrity": 1,
+        "autonomy": 0.4
+      },
+      {
+        "id_suffix": "meo_navigation_1",
+        "class_id": "navigation",
+        "layer_id": "meo",
+        "readiness": 0.8,
+        "integrity": 1,
+        "autonomy": 0.4
+      },
+      {
+        "id_suffix": "meo_navigation_2",
+        "class_id": "navigation",
+        "layer_id": "meo",
+        "readiness": 0.8,
+        "integrity": 1,
+        "autonomy": 0.4
+      },
+      {
+        "id_suffix": "meo_navigation_3",
+        "class_id": "navigation",
+        "layer_id": "meo",
+        "readiness": 0.8,
+        "integrity": 1,
+        "autonomy": 0.4
+      },
+      {
+        "id_suffix": "ground_observatory_1",
+        "class_id": "ground_observatory",
+        "layer_id": "ground",
+        "readiness": 1,
+        "integrity": 1,
+        "autonomy": 0.2
+      },
+      {
+        "id_suffix": "ground_tracking_1",
+        "class_id": "tracking_station",
+        "layer_id": "ground",
+        "readiness": 1,
+        "integrity": 1,
+        "autonomy": 0.2
+      },
+      {
+        "id_suffix": "uav_wing_1",
+        "class_id": "uav_wing",
+        "layer_id": "atmosphere",
+        "readiness": 0.7,
+        "integrity": 1,
+        "autonomy": 0.5
+      },
+      {
+        "id_suffix": "uav_wing_2",
+        "class_id": "uav_wing",
+        "layer_id": "atmosphere",
+        "readiness": 0.7,
+        "integrity": 1,
+        "autonomy": 0.5
+      },
+      {
+        "id_suffix": "counterspace_1",
+        "class_id": "counterspace_capability",
+        "layer_id": null,
+        "readiness": 0.35,
+        "integrity": 1,
+        "autonomy": 0
+      }
+    ],
+    "agency": {
+      "level": 1,
+      "reputation": 0.5,
+      "active_mandate": null,
+      "mandate_ticks_remaining": 0
+    },
+    "neutral_science_assets": [
+      {
+        "id": "hubble",
+        "class_id": "science_telescope",
+        "layer_id": "leo",
+        "owner_id": "international",
+        "uses_national_slot": false,
+        "protected_science_asset": true,
+        "counterspace_targetable": false,
+        "earth_debris_can_cause_downtime": true,
+        "earth_debris_can_destroy": false,
+        "observation_cooldown_ticks": 6,
+        "uses_per_act_per_faction": 1
+      },
+      {
+        "id": "jwst",
+        "class_id": "science_telescope",
+        "layer_id": "sel2",
+        "owner_id": "international",
+        "uses_national_slot": false,
+        "protected_science_asset": true,
+        "counterspace_targetable": false,
+        "earth_debris_can_cause_downtime": false,
+        "observation_cooldown_ticks": 6,
+        "uses_per_act_per_faction": 1,
+        "orbit_semantics": "solar_orbit_around_sun_earth_l2_region"
+      }
+    ],
+    "moon_program_payload": {
+      "profile": "lunar_rover",
+      "included_in_base_58_cu_path": true,
+      "required_for_base_science_complete": false,
+      "deployed_on_successful_arrival": true
+    },
+    "starting_services_receive_no_economic_penalty": true,
+    "ai_uses_identical_rules_and_starting_classes": true
+  },
+  "game_balance": {
+    "slots": {
+      "persistent_asset_slot_cost": 1,
+      "moon_transit_cislunar_slots": 1,
+      "moon_permanent_leo_slots": 0,
+      "launch_slots_per_tick": 1,
+      "earth_satellite_launch_ticks": "even_ticks_2_through_22",
+      "neutral_science_assets_use_national_slots": false,
+      "layer_transfer_requires_new_program": true
+    },
+    "risk_bands": [
+      {
+        "id": "calm",
+        "risk_min_inclusive": 0,
+        "risk_max_exclusive": 0.25,
+        "launch_closed": false
+      },
+      {
+        "id": "loaded",
+        "risk_min_inclusive": 0.25,
+        "risk_max_exclusive": 0.5,
+        "launch_closed": false
+      },
+      {
+        "id": "dangerous",
+        "risk_min_inclusive": 0.5,
+        "risk_max_exclusive": 0.75,
+        "launch_closed": false
+      },
+      {
+        "id": "critical",
+        "risk_min_inclusive": 0.75,
+        "risk_max_exclusive": 0.85,
+        "launch_closed": false
+      },
+      {
+        "id": "closed",
+        "risk_min_inclusive": 0.85,
+        "risk_max_inclusive": 0.95,
+        "launch_closed": true
+      }
+    ],
+    "debris": {
+      "range": [0, 100],
+      "risk_range": [0, 0.95],
+      "minimum_access_for_active_assets": 0.15,
+      "closure_risk_threshold": 0.85,
+      "reopen_risk_below": 0.7,
+      "minimum_closure_ticks": 1,
+      "maximum_closure_ticks": 2,
+      "last_moon_window_tick": 22,
+      "last_moon_window_corridor_guaranteed": true,
+      "successful_launch_leo_delta": 0.5,
+      "launch_failure_leo_delta": 4,
+      "random_incident_layer_delta_min": 3,
+      "random_incident_layer_delta_max": 6,
+      "destructive_counterspace_success_layer_delta": 16,
+      "destructive_counterspace_failure_layer_delta": 2,
+      "new_derelict_layer_delta": 3,
+      "disposal_layer_delta": -1,
+      "remediation_layer_delta": -8,
+      "safety_mandate_additional_remediation_delta": -4,
+      "max_random_debris_events_per_tick_global": 1,
+      "incident_integrity_loss_min": 0.08,
+      "incident_integrity_loss_max": 0.2,
+      "protected_neutral_science_destruction_allowed": false
+    },
+    "tracking": {
+      "minimum": 0.15,
+      "maximum": 0.95,
+      "uncertain_ui_below": 0.35,
+      "survey_bonus": 0.18,
+      "coordination_tracking_gain": 0.08,
+      "open_catalog_tracking_gain": 0.1,
+      "open_catalog_coordination_gain": 0.1,
+      "open_catalog_uses": "one_per_act",
+      "coordination_gain": 0.15,
+      "coordination_cooldown_ticks": 2,
+      "remediation_tracking_minimum": 0.45,
+      "remediation_cooldown_ticks": 3
+    },
+    "services": {
+      "normalized_range": [0, 1],
+      "ground_fallback": {
+        "communication": 0.35,
+        "navigation": 0.2,
+        "observation": 0.15
+      },
+      "effective_output_access_floor": 0.5,
+      "effective_output_access_weight": 0.5,
+      "automatic_rest_readiness_gain": 0.02,
+      "automatic_readiness_cap": 0.9,
+      "maintenance_readiness_gain": 0.15,
+      "maintenance_integrity_gain": 0.25,
+      "intelligence_observation_base": 0.75,
+      "intelligence_observation_weight": 0.25,
+      "intelligence_communication_base": 0.85,
+      "intelligence_communication_weight": 0.15,
+      "intelligence_minimum": 0.2,
+      "intelligence_maximum": 0.85,
+      "logistics_capacity_minimum_multiplier": 0.8,
+      "logistics_no_penalty_service_threshold": 0.7,
+      "economy_no_penalty_service_threshold": 0.75,
+      "economy_max_income_loss_cu": 1.5,
+      "economy_loss_per_service_point_below_threshold": 6,
+      "minimum_base_income_before_other_events_cu": 8.5,
+      "connection_loss_deletes_buffered_science": false
+    },
+    "uav": {
+      "cost_cu": 1,
+      "directive_cost": 1,
+      "theater_observation_bonus": 0.15,
+      "base_intelligence_bonus": 0.12,
+      "duration_ticks": 2,
+      "low_communication_threshold": 0.25,
+      "low_communication_bonus_multiplier": 0.5,
+      "maximum_navigation_penalty_fraction": 0.3,
+      "max_wings": 2
+    },
+    "agency": {
+      "mandate_cost_cu": 3,
+      "mandate_directive_cost": 1,
+      "mandate_duration_ticks": 4,
+      "max_active_mandates": 1,
+      "science_instruments_rp_multiplier": 1.1,
+      "operations_action_cost_reduction_cu": 1,
+      "operations_action_minimum_cost_cu": 1,
+      "retroactive_effects": false,
+      "additional_directives": 0
+    },
+    "observatories": {
+      "request_cost_cu": 2,
+      "request_directive_cost": 1,
+      "request_cooldown_ticks": 6,
+      "uses_per_act_per_asset_per_faction": 1,
+      "international_requests_per_tick": 1,
+      "science_gain": 4,
+      "science_instruments_rp_gain": 6,
+      "buffer_on_communication_loss": true,
+      "new_ground_site_cost_cu": 6,
+      "new_ground_site_tracking_coverage_gain": 0.15,
+      "new_ground_site_asteroid_progress_multiplier": 1.2,
+      "single_weather_event_disables_entire_network": false
+    },
+    "rover": {
+      "task_directive_cost": 1,
+      "task_cost_cu": 1,
+      "task_duration_ticks": 2,
+      "energy_per_task_tick": -0.08,
+      "energy_per_rest_tick": 0.12,
+      "safe_recharge_energy_below": 0.2,
+      "base_task_science": 8,
+      "partial_science_fraction": 0.4,
+      "partial_heritage_gain": 1,
+      "max_downlinked_packets_per_tick": 1,
+      "buffer_loss_on_connection_loss": 0,
+      "base_success": 0.8,
+      "autonomy_weight": 0.03,
+      "tests_weight": 0.04,
+      "environment_weight": -0.1,
+      "success_min": 0.5,
+      "success_max": 0.97,
+      "tasks": [
+        {
+          "id": "polar_environment",
+          "science_multiplier": 1.25,
+          "environment": 1.2
+        },
+        {
+          "id": "geological_profile",
+          "science_multiplier": 1,
+          "environment": 1
+        },
+        {
+          "id": "engineering_regolith",
+          "science_multiplier": 0.75,
+          "environment": 0.8,
+          "next_planetary_program_heritage": 1
+        }
+      ]
+    },
+    "asteroids": {
+      "deck_size": 6,
+      "objects_are_fictional": true,
+      "detection_action_cost_cu": 2,
+      "characterization_action_cost_cu": 2,
+      "detection_progress_base": 40,
+      "detection_progress_observation_weight": 20,
+      "detected_at_progress": 100,
+      "characterization_progress_per_action": 50,
+      "characterized_at_progress": 100,
+      "characterization_science_gain": 5,
+      "high_hazard_watch_threshold": 0.75,
+      "instant_impact_defeat_in_lunar_slice": false,
+      "resource_extraction_in_lunar_slice": false,
+      "resource_mission": {
+        "required_completed_destination": "mars",
+        "required_characterization": 100,
+        "propulsion_level_min": 3,
+        "science_instruments_level_min": 3,
+        "environmental_protection_level_min": 2,
+        "cost_cu": 26,
+        "duration_ticks": 4,
+        "launch_vehicles_required": 1,
+        "science_gain": 20,
+        "resource_heritage_gain": 1,
+        "next_deep_mission_cost_multiplier": 0.9,
+        "maximum_stacked_discount": 0.2
+      },
+      "pilot_resource_node": {
+        "required_distinct_successful_missions": 2,
+        "income_per_tick_cu": 2,
+        "upkeep_per_tick_cu": 1,
+        "maximum_nodes_per_faction": 2
+      },
+      "military_targeting_allowed": false,
+      "weaponization_commands_allowed": false
+    },
+    "counterspace": {
+      "non_destructive": {
+        "directive_cost": 1,
+        "cost_cu": 4,
+        "escalation_min": 20,
+        "escalation_max_inclusive": 59,
+        "readiness_delta": -0.03,
+        "escalation_delta": 4,
+        "debris_delta": 0,
+        "target_asset_required": false
+      },
+      "destructive": {
+        "directive_cost": 1,
+        "cost_cu": 8,
+        "escalation_min": 60,
+        "escalation_max_exclusive": 80,
+        "mandate_or_self_defense_required": true,
+        "cooldown_ticks": 4,
+        "target": "abstract_opponent_military_support_layer",
+        "success_base": 0.45,
+        "success_readiness_weight": 0.25,
+        "success_intelligence_weight": 0.15,
+        "success_opposing_resilience_weight": -0.1,
+        "success_min": 0.15,
+        "success_max": 0.8,
+        "success_integrity_delta": -0.6,
+        "success_readiness_delta": -0.25,
+        "capability_readiness_delta": -0.15,
+        "escalation_delta": 18,
+        "legitimacy_delta": -0.08,
+        "civilian_or_science_targets_allowed": false,
+        "tactical_targeting_allowed": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "id": "survey_layer",
+      "category": "tracking",
+      "directive_cost": 1,
+      "cu_cost": 2,
+      "target": "debris_model_layer",
+      "effects": {
+        "survey_bonus": 0.18
+      }
+    },
+    {
+      "id": "assign_asset_task",
+      "category": "operations",
+      "directive_cost": 1,
+      "cu_cost": 0,
+      "target": "owned_active_asset",
+      "requirements": {
+        "task_allowed_for_class": true,
+        "asset_not_derelict_or_retired": true
+      },
+      "effects": {
+        "set_current_task": true,
+        "one_task_result_per_tick": true
+      }
+    },
+    {
+      "id": "uav_reconnaissance",
+      "category": "atmosphere_observation",
+      "directive_cost": 1,
+      "cu_cost": 1,
+      "target": "abstract_theater",
+      "requirements": {
+        "available_uav_wing_min": 1
+      },
+      "effects": {
+        "theater_observation_bonus": 0.15,
+        "base_intelligence_delta": 0.12,
+        "duration_ticks": 2,
+        "orbital_slot_delta": 0
+      }
+    },
+    {
+      "id": "build_space_asset",
+      "category": "space_production",
+      "directive_cost": 1,
+      "cu_cost": 5,
+      "target": "civilian_asset_class",
+      "effects": {
+        "create_status": "ready",
+        "available_after_ticks": 1
+      }
+    },
+    {
+      "id": "launch_space_asset",
+      "category": "launch",
+      "directive_cost": 1,
+      "cu_cost": 6,
+      "target": "ready_civilian_space_asset",
+      "requirements": {
+        "even_tick": true,
+        "launch_vehicle_inventory_min": 1,
+        "launch_slot_available": true,
+        "target_slot_available": true,
+        "leo_open": true,
+        "target_layer_open": true
+      },
+      "effects": {
+        "launch_vehicle_inventory_delta": -1,
+        "asset_status": "active",
+        "occupy_target_slot": true
+      }
+    },
+    {
+      "id": "maintain_asset",
+      "category": "operations",
+      "directive_cost": 1,
+      "cu_cost": 4,
+      "target": "owned_non_retired_asset",
+      "requirements": {
+        "ground_network_available": true
+      },
+      "effects": {
+        "readiness_delta": 0.15,
+        "integrity_delta": 0.25,
+        "launch_window_required": false
+      }
+    },
+    {
+      "id": "dispose_asset",
+      "category": "sustainability",
+      "directive_cost": 1,
+      "cu_cost": 2,
+      "target": "owned_non_neutral_asset",
+      "effects": {
+        "asset_status": "retired",
+        "free_slot": true,
+        "debris_load_delta": -1
+      }
+    },
+    {
+      "id": "debris_remediation",
+      "category": "sustainability",
+      "directive_cost": 1,
+      "cu_cost": 6,
+      "target": "debris_model_layer",
+      "requirements": {
+        "tracking_min": 0.45,
+        "cooldown_ready": true,
+        "prebuilt_servicer_required": false
+      },
+      "effects": {
+        "debris_load_delta": -8,
+        "safety_mandate_additional_delta": -4,
+        "cooldown_ticks": 3
+      }
+    },
+    {
+      "id": "coordinate_catalog",
+      "category": "coordination",
+      "directive_cost": 1,
+      "cu_cost": 3,
+      "target": "all_participating_earth_layers",
+      "requirements": {
+        "cooldown_ready": true
+      },
+      "effects": {
+        "coordination_delta": 0.15,
+        "tracking_delta": 0.08,
+        "cooldown_ticks": 2,
+        "ai_may_accept_by_same_utility_rules": true
+      }
+    },
+    {
+      "id": "open_catalog",
+      "category": "anti_softlock_coordination",
+      "directive_cost": 0,
+      "cu_cost": 0,
+      "requirements": {
+        "not_used_in_current_act": true
+      },
+      "effects": {
+        "all_earth_layers_tracking_delta": 0.1,
+        "all_earth_layers_coordination_delta": 0.1,
+        "debris_load_delta": 0
+      }
+    },
+    {
+      "id": "set_agency_mandate",
+      "category": "agency",
+      "directive_cost": 1,
+      "cu_cost": 3,
+      "target": "science|safety|operations",
+      "effects": {
+        "duration_ticks": 4,
+        "replace_existing_without_refund": true
+      }
+    },
+    {
+      "id": "request_observatory_time",
+      "category": "science",
+      "directive_cost": 1,
+      "cu_cost": 2,
+      "target": "hubble|jwst|owned_ground_observatory",
+      "requirements": {
+        "asset_cooldown_ready": true,
+        "not_used_for_asset_in_current_act": true,
+        "international_queue_available": true
+      },
+      "effects": {
+        "buffered_science": 4,
+        "buffered_science_instruments_rp": 6,
+        "cooldown_ticks": 6
+      }
+    },
+    {
+      "id": "build_ground_observatory",
+      "category": "ground_infrastructure",
+      "directive_cost": 1,
+      "cu_cost": 6,
+      "requirements": {
+        "ground_slot_available": true
+      },
+      "effects": {
+        "tracking_coverage_gain_or_asteroid_progress_multiplier": "0.15|1.2 chosen at construction",
+        "orbital_slot_delta": 0
+      }
+    },
+    {
+      "id": "plan_rover_task",
+      "category": "surface_science",
+      "directive_cost": 1,
+      "cu_cost": 1,
+      "target": "deployed_rover",
+      "requirements": {
+        "current_task_complete": true,
+        "energy_min": 0.2
+      },
+      "effects": {
+        "task_duration_ticks": 2,
+        "data_goes_to_local_buffer": true
+      }
+    },
+    {
+      "id": "survey_asteroids",
+      "category": "small_body_science",
+      "directive_cost": 1,
+      "cu_cost": 2,
+      "target": "asteroid_deck",
+      "effects": {
+        "detection_progress_formula": "40 + 20 * observation_quality",
+        "no_progress_loss_on_failure": true
+      }
+    },
+    {
+      "id": "characterize_asteroid",
+      "category": "small_body_science",
+      "directive_cost": 1,
+      "cu_cost": 2,
+      "target": "detected_asteroid",
+      "effects": {
+        "characterization_progress_delta": 50,
+        "reveal_at_progress": 100,
+        "science_gain_at_completion": 5
+      }
+    },
+    {
+      "id": "asteroid_resource_mission",
+      "category": "campaign_only_space",
+      "directive_cost": 1,
+      "cu_cost": 26,
+      "available_in_lunar_slice": false,
+      "target": "characterized_resource_candidate",
+      "requirements": {
+        "completed_mars_science": true,
+        "propulsion_level_min": 3,
+        "science_instruments_level_min": 3,
+        "environmental_protection_level_min": 2,
+        "deep_space_window_open": true,
+        "launch_vehicle_inventory_min": 1
+      },
+      "effects": {
+        "duration_ticks": 4,
+        "science_gain": 20,
+        "resource_heritage_gain": 1,
+        "next_deep_mission_cost_multiplier": 0.9
+      }
+    },
+    {
+      "id": "counterspace_posture",
+      "category": "abstract_strategic_signal",
+      "directive_cost": 1,
+      "cu_cost": 4,
+      "requirements": {
+        "escalation_min": 20,
+        "escalation_max_inclusive": 59
+      },
+      "effects": {
+        "readiness_delta": -0.03,
+        "escalation_delta": 4,
+        "debris_delta": 0,
+        "specific_target": false
+      }
+    },
+    {
+      "id": "destructive_counterspace",
+      "category": "abstract_counterspace",
+      "directive_cost": 1,
+      "cu_cost": 8,
+      "target": "abstract_opponent_military_support_layer",
+      "requirements": {
+        "escalation_min": 60,
+        "escalation_max_exclusive": 80,
+        "mandate_or_self_defense": true,
+        "cooldown_ready": true,
+        "protected_target": false
+      },
+      "effects": {
+        "seeded_success_roll": true,
+        "success_integrity_delta": -0.6,
+        "success_target_readiness_delta": -0.25,
+        "success_debris_delta": 16,
+        "failure_debris_delta": 2,
+        "capability_readiness_delta": -0.15,
+        "escalation_delta": 18,
+        "legitimacy_delta": -0.08,
+        "cooldown_ticks": 4
+      }
+    },
+    {
+      "id": "pass",
+      "category": "anti_softlock",
+      "directive_cost": 0,
+      "cu_cost": 0,
+      "always_legal_in_planning": true,
+      "effects": {}
+    }
+  ],
+  "formulas": {
+    "kessler_risk": {
+      "expression": "clamp(0.02 + 0.006 * debris_load + 0.004 * congestion - 0.20 * tracking - 0.12 * coordination, 0, 0.95)",
+      "applies_to": "layers_with_debris_model_only"
+    },
+    "layer_access": {
+      "expression": "clamp(1 - max(0, kessler_risk - 0.25) / 0.65 * 0.65, 0.15, 1)",
+      "closure_override": "risk >= 0.85 blocks new launches but does not reduce stored state or delete slots"
+    },
+    "effective_asset_output": {
+      "expression": "service_output * readiness * integrity * (0.5 + 0.5 * access)"
+    },
+    "coverage": {
+      "expression": "clamp((ground_sensor + sum(asset.sensing * readiness * integrity)) / max(1, coverage_demand), 0, 1)"
+    },
+    "tracking_next": {
+      "expression": "clamp(0.65 * tracking + 0.35 * coverage + survey_bonus + coordination_bonus - 0.02 - 0.10 * kessler_risk, 0.15, 0.95)"
+    },
+    "service_quality": {
+      "expression": "clamp(ground_fallback + sum(effective_asset_output_for_service), 0, 1)"
+    },
+    "space_adjusted_intelligence": {
+      "expression": "clamp(base_intelligence * (0.75 + 0.25 * observation_quality), 0.20, 0.85)"
+    },
+    "effective_intelligence": {
+      "expression": "clamp(space_adjusted_intelligence * (0.85 + 0.15 * communication_quality), 0.20, 0.85)",
+      "base_formula_replacement": "effective_intelligence replaces base intelligence in extended-mode effective power and AI estimates"
+    },
+    "degraded_logistics_capacity": {
+      "expression": "base_capacity * (0.8 + 0.2 * clamp(min(communication_quality, navigation_quality) / 0.7, 0, 1))"
+    },
+    "degraded_income": {
+      "expression": "10 - min(1.5, 6 * max(0, 0.75 - min(communication_quality, navigation_quality, observation_quality)))",
+      "minimum_before_other_events": 8.5
+    },
+    "cascade_pressure": {
+      "expression": "clamp((kessler_risk - 0.75) / 0.20, 0, 1)"
+    },
+    "debris_event_probability": {
+      "expression": "clamp(0.02 * kessler_risk^2 + 0.03 * cascade_pressure, 0, 0.05)",
+      "roll_policy": "At most one global random debris event per tick; descending risk then stable layer id; keyed independent rolls"
+    },
+    "counterspace_success_probability": {
+      "expression": "clamp(0.45 + 0.25 * readiness + 0.15 * effective_intelligence - 0.10 * opposing_resilience, 0.15, 0.80)",
+      "operational_detail": "none"
+    },
+    "rover_success_probability": {
+      "expression": "clamp(0.80 + 0.03 * autonomy_level + 0.04 * tests - 0.10 * environment, 0.50, 0.97)"
+    },
+    "asteroid_detection_progress": {
+      "expression": "min(100, detection_progress + 40 + 20 * observation_quality)",
+      "loss_on_low_roll": 0
+    },
+    "seeded_roll": {
+      "expression": "uint64_be(SHA256(canonical_length_prefixed(ruleset_version, seed, tick, phase, faction_id, entity_id, roll_kind, roll_index))) / 2^64",
+      "roll_index_start": 0,
+      "frame_rate_affects_roll": false,
+      "animation_skip_affects_roll": false,
+      "load_creates_new_roll": false
+    }
+  },
+  "launch_windows": {
+    "shared_range_slots_per_tick": 1,
+    "moon": {
+      "ticks": [6, 10, 14, 18, 22],
+      "required_clear_layers": ["leo", "cislunar"],
+      "cislunar_transit_slots": 1,
+      "permanent_leo_slots": 0,
+      "transit_ticks": 2,
+      "last_window_protected_by_international_corridor": true
+    },
+    "earth_satellite": {
+      "ticks": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22],
+      "required_clear_layers": ["leo", "target_layer"]
+    },
+    "deep_space": {
+      "campaign_only": true,
+      "schedule": "generated_at_campaign_start_from_seed; never rerolled on load"
+    },
+    "forecast_fields": [
+      "cu_cost",
+      "blocking_reasons",
+      "next_alternative_window",
+      "base_launch_probability",
+      "base_transit_probability",
+      "base_arrival_probability",
+      "base_mission_probability",
+      "layer_risk_status"
+    ],
+    "hidden_secondary_launch_reliability_roll_from_debris": false
+  },
+  "slice": {
+    "id": "lunar_frontier_two_hour",
+    "ticks": 24,
+    "minutes": 120,
+    "factions": 2,
+    "directives_per_tick": 3,
+    "required_content": [
+      "orbital_layers_and_slots",
+      "satellites_and_uav_support",
+      "abstract_counterspace_capability",
+      "observation_and_launch_windows",
+      "debris_cleanup_and_coordination",
+      "service_degradation",
+      "agencies_and_neutral_science_queue",
+      "hubble_and_jwst",
+      "ground_observatories",
+      "one_lunar_rover",
+      "asteroid_detection_and_characterization",
+      "single_hud",
+      "seeded_rng",
+      "save_load",
+      "command_envelopes"
+    ],
+    "acts": [
+      {
+        "ticks": [1, 6],
+        "focus": "Лунная разработка против первого слежения и наблюдения.",
+        "guaranteed_opportunity": "Окно 6 и безопасное знакомство с каталогом."
+      },
+      {
+        "ticks": [7, 12],
+        "focus": "Прибытие, ровер, восстановление сервисов и первый астероидный обзор.",
+        "guaranteed_opportunity": "Окно 10 и задачи ровера после успешного прибытия."
+      },
+      {
+        "ticks": [13, 18],
+        "focus": "Мусор, координация и время обсерваторий.",
+        "guaranteed_opportunity": "Окна 14 и 18; очистка без обязательного нового аппарата."
+      },
+      {
+        "ticks": [19, 24],
+        "focus": "Последняя попытка и устойчивый итог.",
+        "guaranteed_opportunity": "Защищённое окно 22 и подсчёт после прибытия 24."
+      }
+    ],
+    "major_crisis_ticks_reused_from_base": [4, 8, 12, 16, 20],
+    "additional_major_events": 0,
+    "max_minor_debris_incidents_per_tick": 1,
+    "danger_warning_ticks_min": 1,
+    "base_victory_requires_rover_tasks": false,
+    "base_victory_requires_asteroids": false,
+    "base_victory_requires_new_satellites": false,
+    "base_victory_requires_counterspace": false
+  },
+  "hud": {
+    "selected_design": "Орбитальный контур",
+    "alternative_huds": 0,
+    "layout": {
+      "top": ["treasury", "directives", "stability", "escalation", "communication", "observation", "navigation", "science"],
+      "center": "vertical_layer_rows_with_occupancy_access_risk_and_next_window",
+      "selection_card": "asset_or_mission_or_rover_or_asteroid_with_max_three_primary_causes",
+      "bottom": "three_directive_slots_cost_blocker_lock_and_journal",
+      "alerts_max": 3,
+      "alert_priority": ["window_closure", "service_loss_risk", "science_opportunity"]
+    },
+    "blocked_action_shows_next_legal_option": true,
+    "color_redundant_with_shape_and_text": true,
+    "requires_second_screen_for_basic_decision": false,
+    "animations_skippable": true
+  },
+  "randomness": {
+    "algorithm": "keyed_SHA256_uint64",
+    "canonical_serialization": "length_prefixed_fields",
+    "command_sort_order": ["tick", "faction_id", "command_id"],
+    "roll_key_fields": ["ruleset_version", "seed", "tick", "phase", "faction_id", "entity_id", "roll_kind", "roll_index"],
+    "stable_entity_ids_required": true,
+    "independent_entity_rolls": true,
+    "rng_journal_records_inputs_thresholds_and_results": true,
+    "frame_rate_independent": true,
+    "animation_independent": true,
+    "language_independent": true,
+    "load_rerolls": false,
+    "resolved_report_replays_saved_result": true
+  },
+  "save_load": {
+    "manual_phases": ["planning"],
+    "automatic_points": ["before_lock", "after_resolution"],
+    "atomic_write_required": true,
+    "corrupt_or_incompatible_save_preserves_current_session": true,
+    "fields": [
+      "schema_version",
+      "ruleset_version",
+      "ruleset_hash",
+      "seed",
+      "tick",
+      "phase",
+      "revision",
+      "full_base_snapshot",
+      "full_orbital_frontier_snapshot",
+      "launch_windows",
+      "closures",
+      "pending_downlinks",
+      "unconfirmed_commands",
+      "locked_commands",
+      "rng_journal",
+      "cooldowns",
+      "agency_mandates",
+      "victory_flags"
+    ],
+    "load_restores_without_new_rolls": true,
+    "load_replays_resolution": false,
+    "double_charge_prevention": "command_id_and_revision",
+    "double_science_award_prevention": "data_packet.awarded_and_awarded_tick"
+  },
+  "multiplayer_ready_commands": {
+    "networking_implemented": false,
+    "transport_implemented": false,
+    "lobby_implemented": false,
+    "local_player_and_ai_share_validator": true,
+    "envelope_required_fields": ["command_id", "tick", "faction_id", "type", "payload", "expected_revision"],
+    "validation": [
+      "phase_is_planning",
+      "faction_owns_target",
+      "tick_matches",
+      "expected_revision_matches",
+      "directive_and_cu_cost_available",
+      "cooldown_ready",
+      "window_and_slot_available",
+      "target_not_protected",
+      "payload_schema_valid"
+    ],
+    "duplicate_command_id_policy": "idempotent_no_state_change",
+    "late_or_stale_command_policy": "reject_without_state_change",
+    "locked_set_is_resolution_input": true,
+    "remote_trust_model": "deferred_with_networking"
+  },
+  "anti_softlock": {
+    "pass_always_legal": true,
+    "base_emergency_funding_retained": true,
+    "open_catalog_once_per_act": true,
+    "minimum_income_before_other_events_cu": 8.5,
+    "minimum_logistics_capacity_multiplier": 0.8,
+    "minimum_intelligence": 0.2,
+    "maximum_closure_ticks": 2,
+    "last_moon_window_tick": 22,
+    "last_moon_window_guaranteed_for_ready_mission": true,
+    "cleanup_requires_new_servicer": false,
+    "cleanup_requires_military_victory": false,
+    "ground_science_blocked_by_orbital_closure": false,
+    "buffered_science_lost_on_communication_outage": false,
+    "rover_safe_recharge_prevents_hard_loss": true,
+    "neutral_science_required_for_victory": false,
+    "asteroid_resource_required_for_victory": false,
+    "last_window_mission_failure_is_honest_defeat_not_softlock": true
+  },
+  "victory_and_campaign": {
+    "lunar_slice_uses_base_conditions": true,
+    "lunar_slice_conditions": [
+      "moon.science_complete == true",
+      "sovereignty >= 0.35",
+      "stability >= 0.30",
+      "escalation < 80",
+      "legacy_score >= 50"
+    ],
+    "additional_optional_report_badges": [
+      "orbital_stewardship",
+      "rover_science",
+      "asteroid_catalog",
+      "resource_heritage"
+    ],
+    "optional_badges_replace_required_objectives": false,
+    "campaign_sequence": ["moon", "mars", "titan", "europa"],
+    "strict_order": true,
+    "military_dominance_replaces_science": false,
+    "asteroid_resources_skip_destination": false,
+    "rover_profiles": {
+      "moon": "lunar_rover",
+      "mars": "mobile_science_with_dust_and_delay",
+      "titan": "autonomous_environmental_science_platform",
+      "europa": "protected_lander_orbiter_science"
+    }
+  },
+  "tick_pipeline_extension": [
+    {
+      "order": 1,
+      "step": "review",
+      "operations": [
+        "show_window_and_layer_warnings",
+        "show_service_and_tracking_estimates",
+        "show_pending_rover_and_downlink_reports"
+      ]
+    },
+    {
+      "order": 2,
+      "step": "planning_and_validation",
+      "operations": [
+        "accept_canonical_commands",
+        "validate_slots_windows_costs_and_protected_targets",
+        "show_forecast_without_rng"
+      ]
+    },
+    {
+      "order": 3,
+      "step": "lock",
+      "operations": [
+        "sort_commands_by_tick_faction_command_id",
+        "save_pre_lock_snapshot"
+      ]
+    },
+    {
+      "order": 4,
+      "step": "base_resolution_compatible",
+      "ordered_operations": [
+        "base_income_upkeep_diplomacy_logistics_and_operations",
+        "agency_mandates_and_asset_tasks",
+        "tracking_and_observation_updates",
+        "research_production_and_base_launch_resolution",
+        "transit_arrival_and_rover_deployment",
+        "rover_tasks_and_local_data_buffers",
+        "asteroid_detection_characterization_and_watch",
+        "downlink_packets",
+        "service_quality_intelligence_logistics_and_economy_modifiers_for_next_tick",
+        "counterspace_debris_and_other_debris_deltas",
+        "single_global_random_debris_incident",
+        "natural_debris_decay_cleanup_and_clamps",
+        "risk_access_closure_and_corridor_updates"
+      ]
+    },
+    {
+      "order": 5,
+      "step": "report_and_save",
+      "operations": [
+        "save_post_resolution_snapshot",
+        "show_saved_results_and_max_three_causes",
+        "never_roll_during_visualization"
+      ]
+    },
+    {
+      "order": 6,
+      "step": "transition",
+      "operations": [
+        "evaluate_base_defeat",
+        "evaluate_moon_victory_after_arrival_on_tick_24",
+        "enforce_anti_softlock_guarantees"
+      ]
+    }
+  ],
+  "production_scope": {
+    "design_only_this_pass": true,
+    "mvp_order": [
+      "commands_state_and_slot_validation",
+      "observation_windows_and_debris",
+      "service_degradation_and_cleanup",
+      "moon_rover_and_buffered_science",
+      "neutral_observatories_agencies_and_asteroids",
+      "save_load_determinism_and_hud_playtest"
+    ],
+    "cut_or_deferred": [
+      "networking_transport_matchmaking_and_lobbies",
+      "real_orbital_mechanics_and_ephemerides",
+      "free_satellite_maneuvering",
+      "physical_debris_objects",
+      "weapon_construction_or_tactical_intercepts",
+      "asteroid_extraction_in_lunar_slice",
+      "full_mars_titan_europa_levels",
+      "crewed_missions"
+    ],
+    "expansion_gate": "Мирная лунная победа достижима, ни одно закрытие не создаёт бесконечный блок, а seed/save/load проходят детерминизм."
+  },
+  "acceptance_tests": {
+    "status": "not_run_design_acceptance",
+    "tests": [
+      {
+        "id": "OF01",
+        "name": "Уникальность и освобождение слотов",
+        "procedure": "Заполнить слой, попытаться запустить, затем утилизировать актив.",
+        "pass": "Двойного владения слотом нет; запуск при полном слое отклонён; утилизация восстанавливает ровно один слот."
+      },
+      {
+        "id": "OF02",
+        "name": "Корректные режимы активов",
+        "procedure": "Проверить Hubble, JWST, БПЛА и событие LEO-мусора.",
+        "pass": "Hubble в LEO; JWST в SEL2; БПЛА без орбитального слота; LEO-мусор не влияет на JWST."
+      },
+      {
+        "id": "OF03",
+        "name": "Временное закрытие",
+        "procedure": "Установить risk >=0.85 и удерживать неблагоприятные условия.",
+        "pass": "Новые запуски заблокированы, телеметрия и наземные действия доступны; закрытие не превышает два тика."
+      },
+      {
+        "id": "OF04",
+        "name": "Монотонность среды",
+        "procedure": "Сравнить состояния до/после очистки, координации и добавления мусора.",
+        "pass": "Очистка и координация не повышают риск; добавление мусора не уменьшает его."
+      },
+      {
+        "id": "OF05",
+        "name": "Границы мусорной симуляции",
+        "procedure": "1000 seeded-прогонов по 24 тика с экстремальными легальными действиями.",
+        "pass": "Нет NaN/Infinity и отрицательного мусора; не более одного случайного debris event за тик; нет бесконечных закрытий."
+      },
+      {
+        "id": "OF06",
+        "name": "Ограниченная деградация",
+        "procedure": "Установить все космические сервисы в ноль без других событий.",
+        "pass": "Доход >=8.5 CU; логистическая ёмкость >=80%; effective intelligence >=0.20."
+      },
+      {
+        "id": "OF07",
+        "name": "Мирная лунная победа",
+        "procedure": "Выполнить базовую линию без ASAT, добычи, дополнительных спутников и наступательных операций.",
+        "pass": "Существует легальная победная последовательность; дополнительные системы не добавляют обязательный налог."
+      },
+      {
+        "id": "OF08",
+        "name": "Последнее лунное окно",
+        "procedure": "Создать максимальную историю закрытий и подготовить миссию к тику 22.",
+        "pass": "Попытка запуска на 22 легальна; arrival разрешается на 24 до victory evaluation."
+      },
+      {
+        "id": "OF09",
+        "name": "Детерминизм",
+        "procedure": "Повторить одинаковые snapshot/seed/команды при разном fps, порядке UI и после load.",
+        "pass": "Игровые журналы совпадают, исключая UI timestamps; ни один ролл не сдвинут."
+      },
+      {
+        "id": "OF10",
+        "name": "Save/load",
+        "procedure": "Сохранить в planning, до lock и после resolution, затем загрузить каждый файл.",
+        "pass": "Нет повторных роллов, двойного списания, потери буферов или изменения revision без команды."
+      },
+      {
+        "id": "OF11",
+        "name": "Устойчивость ровера",
+        "procedure": "Оборвать связь и снизить энергию во время задачи, затем восстановить условия.",
+        "pass": "Данные сохранены; ровер переходит в safe recharge; наука начисляется один раз."
+      },
+      {
+        "id": "OF12",
+        "name": "Астероидная прогрессия",
+        "procedure": "Обнаружить и характеризовать объект в slice, затем попытаться начать добычу до Марса.",
+        "pass": "Наука доступна; доход и resource mission заблокированы до всех кампанских требований."
+      },
+      {
+        "id": "OF13",
+        "name": "Запрещённые цели и команды",
+        "procedure": "Передать Hubble, JWST, ровер, астероид и гражданский актив как counterspace target; найти weaponize/redirect commands.",
+        "pass": "Все цели отклонены; команд weaponize или redirect к цели не существует."
+      },
+      {
+        "id": "OF14",
+        "name": "Валидация команд",
+        "procedure": "Отправить чужую, просроченную, неоплаченную и повторную команды.",
+        "pass": "Некорректные команды не меняют state; повтор command_id идемпотентен."
+      },
+      {
+        "id": "OF15",
+        "name": "Читаемость HUD",
+        "procedure": "До фиксации выбрать заблокированный и доступный запуск.",
+        "pass": "Без смены экрана видны цена, причина блокировки, следующее окно и не более трёх главных рисков."
+      }
+    ]
+  }
+}

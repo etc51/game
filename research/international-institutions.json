@@ -1,0 +1,1013 @@
+{
+  "metadata": {
+    "project": "SOVEREIGN VECTOR: EARTH 2026",
+    "artifact": "international-institutions",
+    "snapshotDate": "2026-12-26",
+    "accessedDate": "2026-12-26",
+    "language": "ru",
+    "purpose": "Материал для проектирования игры, а не индивидуальная юридическая консультация или прогноз исхода реальной поездки.",
+    "sourcePolicy": "Только официальные источники организаций, депозитариев договоров и международных судов.",
+    "factPolicy": "researchedFacts отделены от gameHooks; непроверенные даты и поля имеют значение null; оставшиеся пробелы перечислены в researchGaps.",
+    "personalCasePolicy": "Действующие ордера, красные уведомления, санкционные персональные списки и статусы реальных лиц не собирались и не перечисляются."
+  },
+  "starterCountries": [
+    { "code": "RUS", "name": "Россия" },
+    { "code": "USA", "name": "Соединённые Штаты Америки" },
+    { "code": "CHN", "name": "Китай" },
+    { "code": "IND", "name": "Индия" },
+    { "code": "DEU", "name": "Германия" },
+    { "code": "FRA", "name": "Франция" },
+    { "code": "BRA", "name": "Бразилия" },
+    { "code": "JPN", "name": "Япония" }
+  ],
+  "sources": [
+    {
+      "id": "UN_CHARTER",
+      "title": "Charter of the United Nations — full text",
+      "issuer": "United Nations",
+      "url": "https://www.un.org/en/about-us/un-charter/full-text",
+      "documentActionDate": "1945-06-26",
+      "publicationDate": null,
+      "effectiveDate": "1945-10-24",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "UN_MEMBER_STATES",
+      "title": "United Nations Member States",
+      "issuer": "United Nations",
+      "url": "https://www.un.org/en/library/unms",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "UNSC_CURRENT",
+      "title": "Security Council — Current Members",
+      "issuer": "United Nations Security Council",
+      "url": "https://main.un.org/securitycouncil/en/content/current-members",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "UNSC_ELECTED",
+      "title": "Security Council — Countries Elected Members",
+      "issuer": "United Nations Security Council",
+      "url": "https://main.un.org/securitycouncil/en/content/countries-elected-members",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "UNSC_PRESIDENCY",
+      "title": "Security Council — Presidency",
+      "issuer": "United Nations Security Council",
+      "url": "https://main.un.org/securitycouncil/en/content/presidency",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "ICC_ROME_STATUTE",
+      "title": "Rome Statute of the International Criminal Court",
+      "issuer": "International Criminal Court",
+      "url": "https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf",
+      "documentActionDate": "1998-07-17",
+      "publicationDate": null,
+      "effectiveDate": "2002-07-01",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "UN_TREATY_XVIII_10",
+      "title": "Rome Statute — status as deposited with the Secretary-General, XVIII-10",
+      "issuer": "United Nations Treaty Collection",
+      "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10&chapter=18&clang=_en",
+      "documentActionDate": "1998-07-17",
+      "publicationDate": null,
+      "effectiveDate": "2002-07-01",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "UN_MONTHLY_2002_07",
+      "title": "Monthly Statement of Treaties and International Agreements — July 2002",
+      "issuer": "United Nations Treaty Collection",
+      "url": "https://treaties.un.org/doc/Publication/Monthly%20Statement/2002/07/monstate.pdf",
+      "documentActionDate": null,
+      "publicationDate": "2002-07",
+      "publicationDatePrecision": "month",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "ASP_JAPAN_ACCESSION",
+      "title": "Accession of Japan to the Rome Statute",
+      "issuer": "Assembly of States Parties to the Rome Statute",
+      "url": "https://asp.icc-cpi.int/press-releases/press-releases-2007/accession-of-japan-to-the-rome-statute",
+      "documentActionDate": "2007-07-17",
+      "publicationDate": "2007-07-17",
+      "effectiveDate": "2007-10-01",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "ASP_JAPAN_PROFILE",
+      "title": "Japan — States Parties, Asian States",
+      "issuer": "Assembly of States Parties to the Rome Statute",
+      "url": "https://asp.icc-cpi.int/states-parties/asian-states/japan",
+      "documentActionDate": "2007-07-17",
+      "publicationDate": null,
+      "effectiveDate": "2007-10-01",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "G20_ABOUT",
+      "title": "About the G20",
+      "issuer": "G20",
+      "url": "https://www.g20.org/en/about-the-g20",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "IMF_MEMBER_DATES",
+      "title": "IMF Members' Quotas and Voting Power, and Board of Governors — membership dates",
+      "issuer": "International Monetary Fund",
+      "url": "https://www.imf.org/external/np/sec/memdir/memdate.htm",
+      "documentActionDate": null,
+      "publicationDate": "2024-11-11",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "IMF_AT_A_GLANCE",
+      "title": "IMF at a Glance",
+      "issuer": "International Monetary Fund",
+      "url": "https://www.imf.org/en/about/factsheets/imf-at-a-glance",
+      "documentActionDate": null,
+      "publicationDate": "2024-10-21",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "IMF_ARTICLES",
+      "title": "Articles of Agreement of the International Monetary Fund",
+      "issuer": "International Monetary Fund",
+      "url": "https://www.imf.org/external/pubs/ft/aa/index.htm",
+      "documentActionDate": "1944-07-22",
+      "latestAmendmentActionDate": "2010-12-15",
+      "publicationDate": null,
+      "effectiveDate": "2016-01-26",
+      "effectiveDateScope": "latest amendment listed by the IMF",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "IMF_CONDITIONALITY",
+      "title": "Guidelines on Conditionality",
+      "issuer": "International Monetary Fund",
+      "url": "https://www.imf.org/external/np/pdr/cond/2002/eng/guid/092302.pdf",
+      "documentActionDate": "2002-09-25",
+      "publicationDate": "2002-09-25",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "WB_MEMBERS",
+      "title": "World Bank — Members",
+      "issuer": "World Bank",
+      "url": "https://www.worldbank.org/en/about/leadership/members",
+      "documentActionDate": null,
+      "publicationDate": "2026-07-22",
+      "publicationDateScope": "IBRD section update",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "IBRD_ARTICLES",
+      "title": "IBRD Articles of Agreement",
+      "issuer": "World Bank",
+      "url": "https://www.worldbank.org/en/about/articles-of-agreement/ibrd-articles-of-agreement",
+      "documentActionDate": null,
+      "publicationDate": "2025-07-15",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "WB_DEBARMENT",
+      "title": "World Bank Publishes Data and Lessons Learned from Debarment Cases",
+      "issuer": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2014/06/25/world-bank-publishes-data-lessons-learned-debarment-cases-2007",
+      "documentActionDate": null,
+      "publicationDate": "2014-06-25",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "WTO_MEMBERS",
+      "title": "WTO — Members and Observers",
+      "issuer": "World Trade Organization",
+      "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm",
+      "documentActionDate": "2024-08-30",
+      "documentActionScope": "membership-count milestone stated on the page",
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "WTO_DSU",
+      "title": "Understanding on Rules and Procedures Governing the Settlement of Disputes",
+      "issuer": "World Trade Organization",
+      "url": "https://www.wto.org/english/tratop_e/dispu_e/dsu_e.htm",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "WTO_APPELLATE",
+      "title": "Appellate Body",
+      "issuer": "World Trade Organization",
+      "url": "https://www.wto.org/english/tratop_e/dispu_e/appellate_body_e.htm",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "G7_ABOUT",
+      "title": "About G7",
+      "issuer": "G7 Italy",
+      "url": "https://www.g7italy.it/en/about-g7/",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "BRICS_INDONESIA",
+      "title": "Brazil announces Indonesia as full member of BRICS",
+      "issuer": "Brazilian BRICS Presidency",
+      "url": "https://brics.br/en/news/brazil-announces-indonesia-as-full-member-of-brics",
+      "documentActionDate": "2025-01-06",
+      "publicationDate": "2025-01-06",
+      "effectiveDate": "2025-01-06",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "BRICS_SUMMIT",
+      "title": "BRICS Summit will be held in Rio de Janeiro on July 6–7",
+      "issuer": "Brazilian BRICS Presidency",
+      "url": "https://brics.br/en/news/brics-summit-will-be-held-in-rio-de-janeiro-on-july-6-7",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "BRICS_2026_ABOUT",
+      "title": "BRICS 2026 India — About Us",
+      "issuer": "Indian BRICS Presidency",
+      "url": "https://www.brics2026.gov.in/about-us/",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "EU_COUNTRY_PROFILES",
+      "title": "European Union — Country profiles",
+      "issuer": "European Union",
+      "url": "https://european-union.europa.eu/principles-countries-history/country-profiles_en",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "TFEU_288",
+      "title": "Treaty on the Functioning of the European Union — Article 288",
+      "issuer": "European Union / EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12012E288",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "EU_EAW",
+      "title": "Council Framework Decision 2002/584/JHA on the European arrest warrant",
+      "issuer": "Council of the European Union / EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32002F0584",
+      "documentActionDate": "2002-06-13",
+      "publicationDate": "2002-07-18",
+      "effectiveDate": null,
+      "effectiveDateRule": "On the twentieth day following publication in the Official Journal.",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "NATO_TREATY",
+      "title": "The North Atlantic Treaty",
+      "issuer": "North Atlantic Treaty Organization",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty",
+      "documentActionDate": "1949-04-04",
+      "publicationDate": null,
+      "effectiveDate": "1949-08-24",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "NATO_MEMBERS",
+      "title": "NATO member countries",
+      "issuer": "North Atlantic Treaty Organization",
+      "url": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+      "documentActionDate": null,
+      "publicationDate": "2024-03-11",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "NATO_ARTICLE_5",
+      "title": "Collective defence and Article 5",
+      "issuer": "North Atlantic Treaty Organization",
+      "url": "https://www.nato.int/en/what-we-do/introduction-to-nato/collective-defence-and-article-5",
+      "documentActionDate": null,
+      "publicationDate": "2025-11-12",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "ASEAN_CHARTER",
+      "title": "ASEAN Charter",
+      "issuer": "Association of Southeast Asian Nations",
+      "url": "https://asean.org/wp-content/uploads/images/archive/publications/ASEAN-Charter.pdf",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": "2008-12-15",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "ASEAN_ABOUT",
+      "title": "ASEAN — About Us",
+      "issuer": "Association of Southeast Asian Nations",
+      "url": "https://asean.org/about-us/",
+      "documentActionDate": null,
+      "publicationDate": "2022-09-20",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "AU_ACT_PAGE",
+      "title": "Constitutive Act of the African Union",
+      "issuer": "African Union",
+      "url": "https://au.int/en/treaties/constitutive-act-african-union",
+      "documentActionDate": "2000-07-11",
+      "publicationDate": null,
+      "effectiveDate": "2001-05-26",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "AU_ACT_TEXT",
+      "title": "Constitutive Act of the African Union — text",
+      "issuer": "African Union",
+      "url": "https://au.int/sites/default/files/pages/34873-file-constitutiveact_en.pdf",
+      "documentActionDate": "2000-07-11",
+      "publicationDate": null,
+      "effectiveDate": "2001-05-26",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "OPEC_MEMBERS",
+      "title": "OPEC Member Countries",
+      "issuer": "Organization of the Petroleum Exporting Countries",
+      "url": "https://www.opec.org/member-countries.html",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "OPEC_DOC",
+      "title": "Declaration of Cooperation",
+      "issuer": "Organization of the Petroleum Exporting Countries",
+      "url": "https://www.opec.org/declaration-of-cooperation.html",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "OPEC_2026_10_04",
+      "title": "OPEC press release — 4 October 2026",
+      "issuer": "Organization of the Petroleum Exporting Countries",
+      "url": "https://www.opec.org/pr-detail/616-4-october-2026.html",
+      "documentActionDate": null,
+      "publicationDate": "2026-10-04",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "INTERPOL_REPORT_2023",
+      "title": "INTERPOL Annual Report 2023",
+      "issuer": "INTERPOL",
+      "url": "https://www.interpol.int/content/download/22267/file/INTERPOL%20Annual%20Report%202023%20EN.pdf",
+      "documentActionDate": null,
+      "publicationDate": "2024-11-06",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "INTERPOL_MEMBERS",
+      "title": "INTERPOL — Member countries",
+      "issuer": "INTERPOL",
+      "url": "https://www.interpol.int/Who-we-are/Member-countries",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "INTERPOL_RED_NOTICES",
+      "title": "INTERPOL — Red Notices",
+      "issuer": "INTERPOL",
+      "url": "https://www.interpol.int/How-we-work/Notices/Red-Notices",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "INTERPOL_ABOUT",
+      "title": "What is INTERPOL",
+      "issuer": "INTERPOL",
+      "url": "https://www.interpol.int/Who-we-are/What-is-INTERPOL",
+      "documentActionDate": null,
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "VCDR_1961",
+      "title": "Vienna Convention on Diplomatic Relations, 1961",
+      "issuer": "United Nations International Law Commission",
+      "url": "https://legal.un.org/ilc/texts/instruments/english/conventions/9_1_1961.pdf",
+      "documentActionDate": "1961-04-18",
+      "publicationDate": null,
+      "effectiveDate": "1964-04-24",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "SPECIAL_MISSIONS_1969",
+      "title": "Convention on Special Missions",
+      "issuer": "United Nations International Law Commission",
+      "url": "https://legal.un.org/ilc/texts/instruments/english/conventions/9_3_1969.pdf",
+      "documentActionDate": "1969-12-08",
+      "publicationDate": null,
+      "effectiveDate": "1985-06-21",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "SPECIAL_MISSIONS_AVL",
+      "title": "Convention on Special Missions — Historic Archives",
+      "issuer": "United Nations Audiovisual Library of International Law",
+      "url": "https://legal.un.org/avl/ha/csm/csm.html",
+      "documentActionDate": "1969-12-08",
+      "publicationDate": null,
+      "effectiveDate": "1985-06-21",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "ICJ_CASE_121_JUDGMENT",
+      "title": "Arrest Warrant of 11 April 2000 — Judgment",
+      "issuer": "International Court of Justice",
+      "url": "https://www.icj-cij.org/node/103177",
+      "documentActionDate": "2002-02-14",
+      "publicationDate": "2002-02-14",
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "ICJ_CASE_121_OVERVIEW",
+      "title": "Arrest Warrant of 11 April 2000 — case overview",
+      "issuer": "International Court of Justice",
+      "url": "https://www.icj-cij.org/case/121",
+      "documentActionDate": "2002-02-14",
+      "publicationDate": null,
+      "effectiveDate": null,
+      "accessedDate": "2026-12-26"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "UN",
+      "name": "Организация Объединённых Наций",
+      "researchedFacts": [
+        "Устав подписан 1945-06-26 и вступил в силу 1945-10-24.",
+        "Статьи 10 и 14 предусматривают обсуждение и рекомендации Генеральной Ассамблеи, а не уголовную юрисдикцию над индивидуумами.",
+        "Статьи 7, 24–25, 27, 39, 41–43 и 51 распределяют полномочия органов и регулируют мир, безопасность и самооборону.",
+        "ООН насчитывает 193 государства-члена; все восемь стартовых стран являются членами.",
+        "ООН не является уголовным судом и не выдаёт международные ордера на арест."
+      ],
+      "sourceIds": ["UN_CHARTER", "UN_MEMBER_STATES"],
+      "countries": {
+        "RUS": { "status": "member" },
+        "USA": { "status": "member" },
+        "CHN": { "status": "member" },
+        "IND": { "status": "member" },
+        "DEU": { "status": "member" },
+        "FRA": { "status": "member" },
+        "BRA": { "status": "member" },
+        "JPN": { "status": "member" }
+      },
+      "gameHooks": [
+        "Резолюции и мандаты влияют на дипломатию и доступ к переговорам, но не создают кнопку ареста.",
+        "Санкционный или миротворческий сценарий требует отдельного мандата и не заменяет национальную уголовную процедуру."
+      ]
+    },
+    {
+      "id": "UNSC",
+      "name": "Совет Безопасности ООН",
+      "researchedFacts": [
+        "Постоянные члены: Китай, Франция, Россия, Великобритания и США.",
+        "На 2026-12-26 IND, DEU, BRA и JPN не входят в текущий состав СБ.",
+        "Denmark, Greece, Pakistan, Panama и Somalia избраны до конца 2026; Bahrain, Colombia, Democratic Republic of the Congo, Latvia и Liberia — до конца 2027.",
+        "Санкции и запреты на поездки СБ относятся к иной категории, чем уголовный ордер.",
+        "Статья 43 Устава не создаёт автоматически постоянную полицию СБ."
+      ],
+      "sourceIds": ["UN_CHARTER", "UNSC_CURRENT", "UNSC_ELECTED", "UNSC_PRESIDENCY"],
+      "countries": {
+        "RUS": { "status": "permanent", "asOf": "2026-12-26" },
+        "USA": { "status": "permanent", "asOf": "2026-12-26" },
+        "CHN": { "status": "permanent", "asOf": "2026-12-26" },
+        "IND": { "status": "not_current_member", "asOf": "2026-12-26" },
+        "DEU": { "status": "not_current_member", "asOf": "2026-12-26" },
+        "FRA": { "status": "permanent", "asOf": "2026-12-26" },
+        "BRA": { "status": "not_current_member", "asOf": "2026-12-26" },
+        "JPN": { "status": "not_current_member", "asOf": "2026-12-26" }
+      },
+      "gameHooks": [
+        "Вето, голосование и председательство относятся к политическому слою и не генерируют уголовный ордер.",
+        "Запрет на поездку моделируется только как отдельное правило конкретного санкционного режима."
+      ]
+    },
+    {
+      "id": "ICC",
+      "name": "Международный уголовный суд",
+      "researchedFacts": [
+        "Римский статут принят 1998-07-17 и вступил в силу 2002-07-01; депозитарий указывает 125 участников.",
+        "МУС не является главным органом ООН и не имеет собственной полиции.",
+        "Статьи 5, 11–13 и 17 ограничивают предметную юрисдикцию, временные и иные основания и допустимость по принципу дополнительности.",
+        "Досудебная палата выдаёт ордер по статье 58; статья 59 регулирует национальные действия и судебный контроль после задержания.",
+        "Статьи 86–89 и 91–98 регулируют сотрудничество и передачу; статья 102 отличает surrender от extradition.",
+        "Статья 27 не отменяет анализ статей 86, 89 и 98; статья 98 не является универсальным иммунитетом глав государств или свободным политическим правом отказа.",
+        "Для неучастника договорные обязанности государств-участников автоматически не возникают, но конкретная юрисдикция требует отдельного анализа статей 12–13."
+      ],
+      "sourceIds": ["ICC_ROME_STATUTE", "UN_TREATY_XVIII_10", "UN_MONTHLY_2002_07", "ASP_JAPAN_ACCESSION", "ASP_JAPAN_PROFILE"],
+      "countries": {
+        "RUS": {
+          "status": "not_state_party",
+          "signatureDate": "2000-09-13",
+          "statusActionDate": "2016-11-30",
+          "statusAction": "Получено сообщение о намерении не становиться участником.",
+          "effectiveForCountry": null
+        },
+        "USA": {
+          "status": "not_state_party",
+          "signatureDate": "2000-12-31",
+          "statusActionDate": "2002-05-06",
+          "statusAction": "Получено сообщение об отсутствии намерения стать участником и об отсутствии обязательств, вытекающих из подписи.",
+          "effectiveForCountry": null
+        },
+        "CHN": {
+          "status": "not_state_party",
+          "signatureDate": null,
+          "effectiveForCountry": null
+        },
+        "IND": {
+          "status": "not_state_party",
+          "signatureDate": null,
+          "effectiveForCountry": null
+        },
+        "DEU": {
+          "status": "state_party",
+          "ratificationDate": null,
+          "effectiveForCountry": "2002-07-01"
+        },
+        "FRA": {
+          "status": "state_party",
+          "ratificationDate": null,
+          "effectiveForCountry": "2002-07-01"
+        },
+        "BRA": {
+          "status": "state_party",
+          "ratificationDate": "2002-06-20",
+          "effectiveForCountry": "2002-09-01"
+        },
+        "JPN": {
+          "status": "state_party",
+          "accessionDate": "2007-07-17",
+          "effectiveForCountry": "2007-10-01"
+        }
+      },
+      "gameHooks": [
+        "Последовательность: основание юрисдикции, досудебная палата, запрос сотрудничества, национальное задержание, судебная проверка, передача или правовой спор.",
+        "Невыполнение запроса создаёт процессуальные и дипломатические последствия, а не автоматический рейд полиции МУС.",
+        "Для неучастника нельзя автоматически копировать договорные обязанности участника."
+      ]
+    },
+    {
+      "id": "G20",
+      "name": "G20",
+      "researchedFacts": [
+        "G20 включает 19 стран, Европейский союз и Африканский союз; все восемь стартовых стран входят в группу.",
+        "Постоянного секретариата нет; председательство ротируется.",
+        "G20 является форумом координации, а не судом, и не выдаёт уголовные ордера."
+      ],
+      "sourceIds": ["G20_ABOUT"],
+      "countries": {
+        "RUS": { "status": "member" },
+        "USA": { "status": "member" },
+        "CHN": { "status": "member" },
+        "IND": { "status": "member" },
+        "DEU": { "status": "member" },
+        "FRA": { "status": "member" },
+        "BRA": { "status": "member" },
+        "JPN": { "status": "member" }
+      },
+      "gameHooks": [
+        "Саммит создаёт политические обязательства и координационные бонусы без юридической силы ордера.",
+        "Ротационное председательство меняет повестку, но не даёт уголовной юрисдикции."
+      ]
+    },
+    {
+      "id": "IMF",
+      "name": "Международный валютный фонд",
+      "researchedFacts": [
+        "Статьи соглашения приняты 1944-07-22; последняя указанная поправка принята 2010-12-15 и действует с 2016-01-26.",
+        "Функции включают надзор, мониторинг, финансирование, техническую помощь и СДР.",
+        "Программная условность не является уголовным судопроизводством.",
+        "Официальные страницы указывают 191 члена; все восемь стартовых стран являются членами."
+      ],
+      "sourceIds": ["IMF_MEMBER_DATES", "IMF_AT_A_GLANCE", "IMF_ARTICLES", "IMF_CONDITIONALITY"],
+      "countries": {
+        "RUS": { "status": "member", "membershipDate": "1992-06-01" },
+        "USA": { "status": "member", "membershipDate": "1945-12-27" },
+        "CHN": { "status": "member", "membershipDate": "1945-12-27" },
+        "IND": { "status": "member", "membershipDate": "1945-12-27" },
+        "DEU": { "status": "member", "membershipDate": "1952-08-14" },
+        "FRA": { "status": "member", "membershipDate": "1945-12-27" },
+        "BRA": { "status": "member", "membershipDate": "1946-01-14" },
+        "JPN": { "status": "member", "membershipDate": "1952-08-13" }
+      },
+      "gameHooks": [
+        "Транши, условность и резервы влияют на макроэкономическую стабильность.",
+        "Нарушение программы влияет на финансирование и доверие, но не вызывает арест."
+      ]
+    },
+    {
+      "id": "WORLD_BANK_IBRD",
+      "name": "Группа Всемирного банка / IBRD",
+      "researchedFacts": [
+        "Группа включает IBRD, IDA, IFC, MIGA и ICSID; их реестры и функции различаются.",
+        "Раздел IBRD официального списка обновлён 2026-07-22 и содержит 189 стран; все восемь стартовых стран являются членами именно IBRD.",
+        "Членство в IBRD не доказывает членство в IDA, IFC, MIGA или ICSID и право на финансирование IDA.",
+        "Административный debarment связан с проектами и не является уголовным процессом или ордером на арест."
+      ],
+      "sourceIds": ["WB_MEMBERS", "IBRD_ARTICLES", "WB_DEBARMENT"],
+      "countries": {
+        "RUS": { "status": "member", "institution": "IBRD", "membershipDate": "1992-06-16" },
+        "USA": { "status": "member", "institution": "IBRD", "membershipDate": "1945-12-27" },
+        "CHN": { "status": "member", "institution": "IBRD", "membershipDate": "1945-12-27" },
+        "IND": { "status": "member", "institution": "IBRD", "membershipDate": "1945-12-27" },
+        "DEU": { "status": "member", "institution": "IBRD", "membershipDate": "1952-08-14" },
+        "FRA": { "status": "member", "institution": "IBRD", "membershipDate": "1945-12-27" },
+        "BRA": { "status": "member", "institution": "IBRD", "membershipDate": "1946-01-14" },
+        "JPN": { "status": "member", "institution": "IBRD", "membershipDate": "1952-08-13" }
+      },
+      "gameHooks": [
+        "Проектное финансирование, аудит и отстранение компании от торгов образуют административную ветку.",
+        "Решение по проекту не изменяет уголовный статус персонажа."
+      ]
+    },
+    {
+      "id": "WTO",
+      "name": "Всемирная торговая организация",
+      "researchedFacts": [
+        "Официальная страница указывает 166 членов с 2024-08-30; все восемь стартовых стран являются членами.",
+        "DSB создаёт панели, принимает доклады, следит за исполнением и может разрешить приостановление уступок.",
+        "Контрмеры применяют государства, а не собственная полиция ВТО.",
+        "Апелляционный орган не может рассматривать апелляции из-за вакансий."
+      ],
+      "sourceIds": ["WTO_MEMBERS", "WTO_DSU", "WTO_APPELLATE"],
+      "countries": {
+        "RUS": { "status": "member", "membershipDate": "2012-08-22" },
+        "USA": { "status": "member", "membershipDate": "1995-01-01" },
+        "CHN": { "status": "member", "membershipDate": "2001-12-11" },
+        "IND": { "status": "member", "membershipDate": "1995-01-01" },
+        "DEU": { "status": "member", "membershipDate": "1995-01-01" },
+        "FRA": { "status": "member", "membershipDate": "1995-01-01" },
+        "BRA": { "status": "member", "membershipDate": "1995-01-01" },
+        "JPN": { "status": "member", "membershipDate": "1995-01-01" }
+      },
+      "gameHooks": [
+        "Спор проходит через панель, доклад, исполнение и возможные уполномоченные контрмеры.",
+        "Экономические последствия не конвертируются в уголовный ордер."
+      ]
+    },
+    {
+      "id": "G7",
+      "name": "G7",
+      "researchedFacts": [
+        "Члены: Canada, France, Germany, Italy, Japan, United Kingdom и United States; ЕС участвует, но не входит в семёрку.",
+        "Постоянной административной структуры нет; председательство ротируется, секретариат временный.",
+        "G7 не является судом и не выдаёт уголовные ордера."
+      ],
+      "sourceIds": ["G7_ABOUT"],
+      "countries": {
+        "RUS": { "status": "not_member" },
+        "USA": { "status": "member" },
+        "CHN": { "status": "not_member" },
+        "IND": { "status": "not_member" },
+        "DEU": { "status": "member" },
+        "FRA": { "status": "member" },
+        "BRA": { "status": "not_member" },
+        "JPN": { "status": "member" }
+      },
+      "gameHooks": [
+        "Скоординированные заявления требуют отдельных национальных решений для правового исполнения.",
+        "Саммит не создаёт наднациональную исполнительную полицию."
+      ]
+    },
+    {
+      "id": "BRICS",
+      "name": "БРИКС",
+      "researchedFacts": [
+        "На дату среза указаны 11 членов: Brazil, Russia, India, China, South Africa, Saudi Arabia, Egypt, United Arab Emirates, Ethiopia, Iran и Indonesia.",
+        "Индонезия объявлена полным членом 2025-01-06.",
+        "Категория партнёра не равна членству; решения членов принимаются консенсусом.",
+        "БРИКС не выдаёт уголовные ордера."
+      ],
+      "sourceIds": ["BRICS_INDONESIA", "BRICS_SUMMIT", "BRICS_2026_ABOUT"],
+      "countries": {
+        "RUS": { "status": "member" },
+        "USA": { "status": "not_member" },
+        "CHN": { "status": "member" },
+        "IND": { "status": "member" },
+        "DEU": { "status": "not_member" },
+        "FRA": { "status": "not_member" },
+        "BRA": { "status": "member" },
+        "JPN": { "status": "not_member" }
+      },
+      "gameHooks": [
+        "Консенсус ограничивает скорость принятия совместной позиции.",
+        "Партнёрский статус не даёт членских прав голоса по умолчанию."
+      ]
+    },
+    {
+      "id": "EU",
+      "name": "Европейский союз",
+      "researchedFacts": [
+        "В ЕС 27 членов; из стартовой восьмёрки членами являются DEU и FRA.",
+        "Статья 288 TFEU различает регламенты, директивы, решения, рекомендации и заключения.",
+        "Европейский ордер на арест выдаёт национальный судебный орган государства-члена, а не Еврокомиссия или ЕС как единый орган.",
+        "Рамочное решение 2002/584/JHA принято 2002-06-13 и опубликовано 2002-07-18; вступление в силу — на двадцатый день после публикации.",
+        "Исполнение ЕАО национальное и предусматривает основания отказа."
+      ],
+      "sourceIds": ["EU_COUNTRY_PROFILES", "TFEU_288", "EU_EAW"],
+      "countries": {
+        "RUS": { "status": "not_member" },
+        "USA": { "status": "not_member" },
+        "CHN": { "status": "not_member" },
+        "IND": { "status": "not_member" },
+        "DEU": { "status": "member" },
+        "FRA": { "status": "member" },
+        "BRA": { "status": "not_member" },
+        "JPN": { "status": "not_member" }
+      },
+      "gameHooks": [
+        "ЕАО является особым каналом между государствами-членами и требует национального судебного исполнения.",
+        "Вид акта ЕС и национальная имплементация определяют игровые обязательства."
+      ]
+    },
+    {
+      "id": "NATO",
+      "name": "НАТО",
+      "researchedFacts": [
+        "Североатлантический договор подписан 1949-04-04 и вступил в силу 1949-08-24.",
+        "В НАТО 32 члена; из стартовой восьмёрки членами являются USA, DEU и FRA.",
+        "Статья 5 не требует автоматической одинаковой военной реакции каждого союзника.",
+        "НАТО не обладает общей уголовной юрисдикцией над главами государств."
+      ],
+      "sourceIds": ["NATO_TREATY", "NATO_MEMBERS", "NATO_ARTICLE_5"],
+      "countries": {
+        "RUS": { "status": "not_member" },
+        "USA": { "status": "member" },
+        "CHN": { "status": "not_member" },
+        "IND": { "status": "not_member" },
+        "DEU": { "status": "member" },
+        "FRA": { "status": "member" },
+        "BRA": { "status": "not_member" },
+        "JPN": { "status": "not_member" }
+      },
+      "gameHooks": [
+        "Военная консультация и национальное решение о мерах являются разными этапами.",
+        "Союзнические обязательства не создают механику ареста по решению НАТО."
+      ]
+    },
+    {
+      "id": "ASEAN",
+      "name": "АСЕАН",
+      "researchedFacts": [
+        "Хартия действует с 2008-12-15.",
+        "Десять членов: Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand и Viet Nam.",
+        "Ни одна стартовая страна не является членом; диалоговое партнёрство не означает членство.",
+        "Статьи 2, 20 и 41 касаются принципов, консультативного принятия решений и внешних отношений; общего уголовного ордера АСЕАН нет."
+      ],
+      "sourceIds": ["ASEAN_CHARTER", "ASEAN_ABOUT"],
+      "countries": {
+        "RUS": { "status": "not_member" },
+        "USA": { "status": "not_member" },
+        "CHN": { "status": "not_member" },
+        "IND": { "status": "not_member" },
+        "DEU": { "status": "not_member" },
+        "FRA": { "status": "not_member" },
+        "BRA": { "status": "not_member" },
+        "JPN": { "status": "not_member" }
+      },
+      "gameHooks": [
+        "Консенсус и консультации ограничивают коллективные решения.",
+        "Диалоговый партнёр получает переговорный канал без членских полномочий."
+      ]
+    },
+    {
+      "id": "AFRICAN_UNION",
+      "name": "Африканский союз",
+      "researchedFacts": [
+        "Учредительный акт принят 2000-07-11 и вступил в силу 2001-05-26.",
+        "В союзе 55 членов; ни одна стартовая страна не входит.",
+        "Статья 4(h) предусматривает право вмешательства по решению Ассамблеи при war crimes, genocide и crimes against humanity.",
+        "Статья 4(h) не создаёт полицейский или судебный ордер и универсальную уголовную юрисдикцию; Африканский союз и МУС являются разными институтами."
+      ],
+      "sourceIds": ["AU_ACT_PAGE", "AU_ACT_TEXT"],
+      "countries": {
+        "RUS": { "status": "not_member" },
+        "USA": { "status": "not_member" },
+        "CHN": { "status": "not_member" },
+        "IND": { "status": "not_member" },
+        "DEU": { "status": "not_member" },
+        "FRA": { "status": "not_member" },
+        "BRA": { "status": "not_member" },
+        "JPN": { "status": "not_member" }
+      },
+      "gameHooks": [
+        "Решение Ассамблеи может открыть отдельный военно-политический сценарий с собственным мандатом.",
+        "Осуждение преступления не создаёт автоматически индивидуальный ордер."
+      ]
+    },
+    {
+      "id": "OPEC_OPEC_PLUS",
+      "name": "ОПЕК и ОПЕК+",
+      "researchedFacts": [
+        "ОПЕК имеет 12 членов: Algeria, Congo, Equatorial Guinea, Gabon, Iran, Iraq, Kuwait, Libya, Nigeria, Saudi Arabia, United Arab Emirates и Venezuela.",
+        "Ни одна из восьми стартовых стран не является членом ОПЕК.",
+        "Декларация о сотрудничестве объединяет ОПЕК и участвующих производителей вне ОПЕК.",
+        "Россия не член ОПЕК, но её участие в DoC в 2026 подтверждено официальным сообщением от 2026-10-04.",
+        "Для остальных семи стартовых стран участие в DoC собранными источниками не подтверждено; null не означает доказанное неучастие."
+      ],
+      "sourceIds": ["OPEC_MEMBERS", "OPEC_DOC", "OPEC_2026_10_04"],
+      "countries": {
+        "RUS": { "opecStatus": "not_member", "docStatus": "participant", "docEvidenceDate": "2026-10-04" },
+        "USA": { "opecStatus": "not_member", "docStatus": null },
+        "CHN": { "opecStatus": "not_member", "docStatus": null },
+        "IND": { "opecStatus": "not_member", "docStatus": null },
+        "DEU": { "opecStatus": "not_member", "docStatus": null },
+        "FRA": { "opecStatus": "not_member", "docStatus": null },
+        "BRA": { "opecStatus": "not_member", "docStatus": null },
+        "JPN": { "opecStatus": "not_member", "docStatus": null }
+      },
+      "gameHooks": [
+        "Членство в ОПЕК и участие в DoC являются разными переменными.",
+        "Нарушение договорённости ведёт к рыночным и переговорным последствиям, не к уголовному ордеру организации."
+      ]
+    },
+    {
+      "id": "INTERPOL",
+      "name": "Интерпол",
+      "researchedFacts": [
+        "Интерпол — межправительственная организация с 196 членами и сетью национальных центральных бюро; это не орган ООН и не наднациональная полиция.",
+        "Все восемь стартовых стран включены в полный список членов официального Annual Report 2023.",
+        "Red Notice — запрос о розыске и временном аресте до экстрадиции, передачи или аналогичного судебного действия, основанный на национальном ордере или судебном решении.",
+        "Red Notice не является международным ордером на арест; каждая страна применяет собственное право, и Интерпол не может принудить к аресту.",
+        "Публикация уведомления проверяется на соответствие Уставу и правилам Интерпола."
+      ],
+      "sourceIds": ["INTERPOL_REPORT_2023", "INTERPOL_MEMBERS", "INTERPOL_RED_NOTICES", "INTERPOL_ABOUT"],
+      "countries": {
+        "RUS": { "status": "member", "registry": "INTERPOL Annual Report 2023" },
+        "USA": { "status": "member", "registry": "INTERPOL Annual Report 2023" },
+        "CHN": { "status": "member", "registry": "INTERPOL Annual Report 2023" },
+        "IND": { "status": "member", "registry": "INTERPOL Annual Report 2023" },
+        "DEU": { "status": "member", "registry": "INTERPOL Annual Report 2023" },
+        "FRA": { "status": "member", "registry": "INTERPOL Annual Report 2023" },
+        "BRA": { "status": "member", "registry": "INTERPOL Annual Report 2023" },
+        "JPN": { "status": "member", "registry": "INTERPOL Annual Report 2023" }
+      },
+      "gameHooks": [
+        "Red Notice открывает информационное предупреждение и национальную проверку, но не гарантирует арест.",
+        "Решение о задержании принимает компетентный национальный орган; обжалование и проверка допустимости уведомления являются отдельными событиями."
+      ]
+    }
+  ],
+  "travelAndArrest": {
+    "researchedFacts": {
+      "iccProcedure": [
+        "Сначала проверяются юрисдикция и допустимость по статьям 5, 11–13 и 17 Римского статута.",
+        "Ордер выдаёт досудебная палата по статье 58, а не ООН, G7, G20, БРИКС или Интерпол.",
+        "После задержания применяются национальные процедуры и судебный контроль по статье 59; собственной полиции у МУС нет.",
+        "Передача в МУС является surrender и отличается от extradition по статье 102.",
+        "Статьи 97–98 требуют консультаций и специального анализа ограничений; невыполнение обязанства не равно автоматическому физическому принуждению судом."
+      ],
+      "interpolProcedure": [
+        "Red Notice не заменяет национальный ордер и не принуждает принимающее государство к аресту.",
+        "Национальные органы применяют собственное право при розыске, задержании, экстрадиции или передаче."
+      ],
+      "diplomaticImmunity": [
+        "Венская конвенция совершена 1961-04-18 и действует с 1964-04-24.",
+        "Статья 9 регулирует persona non grata; статья 29 — личную неприкосновенность дипломатического агента и запрет ареста или задержания.",
+        "Статья 31 предусматривает иммунитет от уголовной юрисдикции и отдельные гражданские или административные исключения.",
+        "Статья 32 требует явного отказа отправляющего государства от иммунитета; статьи 39 и 40 регулируют длительность, сохранение функционального иммунитета и транзит.",
+        "Статус дипломатического агента не распространяется автоматически на любого главу государства или члена делегации."
+      ],
+      "specialMissions": [
+        "Конвенция о специальных миссиях принята 1969-12-08 и действует с 1985-06-21.",
+        "Статьи 1–3 требуют учитывать временный характер миссии и согласие принимающего государства.",
+        "Статья 21 специально учитывает главу государства, возглавляющего специальную миссию, и высоких должностных лиц.",
+        "Статьи 29, 31 и 41–43 касаются неприкосновенности, юрисдикции, отказа от иммунитета, транзита и продолжительности привилегий.",
+        "Договорный режим применяется между участниками и не является автоматически универсальным правилом для всех государств и поездок."
+      ],
+      "icjCase121": [
+        "Решение от 2002-02-14 касается иммунитета действующего министра иностранных дел перед иностранными национальными судами.",
+        "Суд различает юрисдикцию, иммунитет и безнаказанность и оговаривает возможные процессы перед некоторыми международными уголовными судами.",
+        "Решение не является универсальным правилом для всех глав государств и всех судов."
+      ]
+    },
+    "sourceIds": ["ICC_ROME_STATUTE", "INTERPOL_RED_NOTICES", "VCDR_1961", "SPECIAL_MISSIONS_1969", "SPECIAL_MISSIONS_AVL", "ICJ_CASE_121_JUDGMENT", "ICJ_CASE_121_OVERVIEW"],
+    "gameWorkflow": [
+      {
+        "step": 1,
+        "check": "Тип визита",
+        "values": ["official", "special_mission", "diplomatic_accreditation", "transit", "private"],
+        "rule": "Не присваивать дипломатический статус только по должности персонажа."
+      },
+      {
+        "step": 2,
+        "check": "Принимающее и транзитные государства",
+        "rule": "Проверить договорные статусы и национальное право каждого соответствующего государства."
+      },
+      {
+        "step": 3,
+        "check": "Правовое основание",
+        "values": ["national_warrant", "icc_request", "european_arrest_warrant", "red_notice_only", "travel_ban_only", "none"],
+        "rule": "Не смешивать уголовный ордер, Red Notice и санкционный запрет на поездку."
+      },
+      {
+        "step": 4,
+        "check": "Иммунитет",
+        "flags": ["personal", "diplomatic", "functional", "special_mission", "valid_waiver"],
+        "rule": "Отдельно учитывать должность, тип визита, согласие на миссию и действительный отказ от иммунитета."
+      },
+      {
+        "step": 5,
+        "check": "Юрисдикция и национальная судебная проверка",
+        "rule": "Политическое решение или пересечение границы не заменяет судебную стадию."
+      },
+      {
+        "step": 6,
+        "check": "Решение",
+        "values": ["execute", "refuse_with_legal_basis", "consult", "persona_non_grata_if_applicable", "entry_restriction", "cancel_or_reroute_trip"],
+        "rule": "Red Notice сам по себе не приводит к execute."
+      },
+      {
+        "step": 7,
+        "check": "Последствия",
+        "rule": "Отдельно рассчитать правовые, процессуальные и дипломатические последствия исполнения или невыполнения обязательства."
+      }
+    ],
+    "gameHooks": [
+      "Интерфейс показывает причинные правовые флаги вместо случайного процента ареста.",
+      "Сюжетный арест требует заранее построенной цепочки оснований и национального исполнения.",
+      "Игра не выдаёт автоматический прогноз реального правового исхода и не заменяет юридическую консультацию."
+    ]
+  },
+  "researchGaps": [
+    "Для CHN и IND не извлечён из официальной статусной таблицы точный статус подписи Римского статута; signatureDate оставлено null. Их статус неучастников указан отдельно.",
+    "Точные даты ратификации Римского статута для DEU и FRA в использованных доступных результатах не зафиксированы; подтверждено участие с 2002-07-01.",
+    "Текущая HTML-страница Интерпола не отдала машиночитаемые карточки всех стран; восьмёрка подтверждена официальным полным списком Annual Report 2023, а общее число 196 — текущей страницей.",
+    "Участие USA, CHN, IND, DEU, FRA, BRA и JPN в DoC ОПЕК+ не подтверждено собранными официальными источниками; null не означает доказанное неучастие.",
+    "Для ряда официальных справочных страниц дата публикации не указана; publicationDate оставлено null.",
+    "Для Monthly Statement ООН известен месяц 2002-07, но не точный день; использована точность month.",
+    "Точная календарная дата вступления в силу рамочного решения ЕАО не вычислялась; сохранено официальное правило о двадцатом дне после публикации.",
+    "Национальные законы об исполнении ордеров, экстрадиции, иммунитетах и сотрудничестве с МУС для восьми стран не исследовались; страновой юридический результат не должен генерироваться автоматически.",
+    "Действующие ордера, красные уведомления, санкционные персональные списки и статусы реальных лиц намеренно не собирались и не перечисляются."
+  ]
+}

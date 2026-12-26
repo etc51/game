@@ -1,0 +1,416 @@
+{
+  "country": "Japan",
+  "countryRu": "Япония",
+  "iso3": "JPN",
+  "asOf": "2026-12-26",
+  "methodology": {
+    "cutoffRule": "Включены только сведения, опубликованные или доступные не позднее 2026-12-26. Более поздние релизы не используются как известные факты.",
+    "statusDefinitions": {
+      "actual": "Наблюдаемый факт или официальная статистика; предварительные статистические выпуски дополнительно помечены releaseStage.",
+      "authorized": "Утверждённый бюджет, закупка или иное разрешённое ассигнование, а не доказательство исполнения.",
+      "authorizedStrength": "Установленная штатная численность, а не фактическое количество служащих.",
+      "planned": "План, цель или будущее организационное изменение, а не достигнутый результат.",
+      "estimate": "Прогноз, предварительная либо внешняя оценка; не наблюдаемый окончательный факт."
+    },
+    "parliamentSeatBasis": "Места указаны по официальным парламентским группам на даты срезов, а не по исходному распределению мандатов на выборах.",
+    "scenarioRule": "Все scenarioHooks являются вымышленными игровыми ветвями и не являются прогнозами или сообщениями о реальных событиях."
+  },
+  "sources": [
+    {"id":"S01","title":"Profile of the Prime Minister: TAKAICHI Sanae","publisher":"Prime Minister's Office of Japan","url":"https://japan.kantei.go.jp/105/meibo/daijin/takaichi_sanae.html","publicationDate":"n.d. (current profile)","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S02","title":"Second Takaichi Cabinet","publisher":"Prime Minister's Office of Japan","url":"https://japan.kantei.go.jp/105/actions/202602/18takaichinaikaku2.html","publicationDate":"2026-02-18","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S03","title":"Official activity of Prime Minister Takaichi, Palau","publisher":"Prime Minister's Office of Japan","url":"https://japan.kantei.go.jp/105/actions/202612/22palau.html","publicationDate":"2026-12-22","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S04","title":"List of Ministers, inaugurated 17 September 2026","publisher":"Prime Minister's Office of Japan","url":"https://japan.kantei.go.jp/105/meibo/daijin/index.html","publicationDate":"2026-11-02","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S05","title":"Coalition agreement between the Liberal Democratic Party and Nippon Ishin","publisher":"Liberal Democratic Party","url":"https://www.jimin.jp/news/press/211624.html","publicationDate":"2025-10-20","accessedDate":"2026-12-26","sourceType":"partyOfficial"},
+    {"id":"S06","title":"Strength of political groups in the House of Representatives","publisher":"House of Representatives of Japan","url":"https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/english/strength.htm","publicationDate":"2026-09-24","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S07","title":"Strength of political groups in the House of Councillors","publisher":"House of Councillors of Japan","url":"https://www.sangiin.go.jp/japanese/joho1/kousei/eng/strength/index.htm","publicationDate":"2026-12-24","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S08","title":"51st General Election of Members of the House of Representatives","publisher":"Ministry of Internal Affairs and Communications","url":"https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin51/index.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S09","title":"Age-group voter turnout, 51st House of Representatives election","publisher":"Ministry of Internal Affairs and Communications","url":"https://www.soumu.go.jp/senkyo/senkyo_s/news/sonota/nendaibetu/index.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"officialStatistics"},
+    {"id":"S10","title":"Centrist Reform Alliance official website","publisher":"Centrist Reform Alliance","url":"https://craj.jp/","publicationDate":"n.d. (current website)","accessedDate":"2026-12-26","sourceType":"partyOfficial"},
+    {"id":"S11","title":"Senate of Japan: English website","publisher":"Senate of Japan","url":"https://www.sangiin.go.jp/eng/","publicationDate":"2026-08","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S12","title":"Keen Sword 27 and Japan Joint Operations Command activity","publisher":"Ministry of Defense / Japan Joint Operations Command","url":"https://www.mod.go.jp/jjoc/activity/overseas/KS.html","publicationDate":"2026-10-19","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S13","title":"Defense of Japan 2026: cyber personnel development","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/j/press/wp/wp2026/html/ns084000.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S14","title":"Defense of Japan 2025: SDF Maritime Transport Group","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/j/press/wp/wp2025/html/nc015000.html","publicationDate":"2025","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S15","title":"JGSDF press conference, transport vessel introduction","publisher":"Ground Self-Defense Force","url":"https://www.mod.go.jp/gsdf/news/press-conference/2025/1009/","publicationDate":"2025-10-09","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S16","title":"Second medium-sized transport vessel delivery plan","publisher":"Ground Self-Defense Force","url":"https://www.mod.go.jp/gsdf/assets/pdf/news/press/2026/20261208.pdf","publicationDate":"2026-12-08","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S17","title":"Press Conference by Defense Minister Koizumi, 6 March 2026","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/en/article/2026/03/6dec9651908b73f79aad98462b323fbdf7e40b60.html","publicationDate":"2026-03-06","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S18","title":"Space Operations Wing organization","publisher":"Air Self-Defense Force","url":"https://www.mod.go.jp/asdf/ssa/about/org/","publicationDate":"n.d. (current organization)","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S19","title":"Act to reorganize the ASDF as the Aerospace Self-Defense Force","publisher":"Air Self-Defense Force","url":"https://www.mod.go.jp/asdf/news/20260630e.pdf","publicationDate":"2026-06-30","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S20","title":"Japan Air Self-Defense Force official English website","publisher":"Air Self-Defense Force","url":"https://www.mod.go.jp/asdf/en/","publicationDate":"n.d. (current website)","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S21","title":"Ground Component Command headquarters","publisher":"Ground Self-Defense Force","url":"https://sec.mod.go.jp/gsdf/gcc/hq/","publicationDate":"n.d. (current organization)","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S22","title":"JGSDF regional armies and stations","publisher":"Ground Self-Defense Force","url":"https://www.mod.go.jp/gsdf/station/","publicationDate":"n.d. (current organization)","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S23","title":"Amphibious Rapid Deployment Brigade","publisher":"Ground Self-Defense Force","url":"https://www.mod.go.jp/gsdf/gcc/ardb/","publicationDate":"n.d. (current organization)","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S24","title":"15th Brigade official page","publisher":"Ground Self-Defense Force","url":"https://www.mod.go.jp/gsdf/wae/15b/15b/","publicationDate":"2026-12-18","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S25","title":"FY2024 defense programs: 2nd Artillery Brigade and 7th Surface-to-Ship Missile Regiment","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/en/d_act/d_budget/pdf/20241126a.pdf","publicationDate":"2024-11-26","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S26","title":"JGSDF press releases, including Type 25 SSM development completion","publisher":"Ground Self-Defense Force","url":"https://www.mod.go.jp/gsdf/news/press/","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S27","title":"Western Army official website","publisher":"Ground Self-Defense Force","url":"https://www.mod.go.jp/gsdf/wae/","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S28","title":"JMSDF reorganization: Fleet Surface Force and Information Warfare/Operations Command","publisher":"Maritime Self-Defense Force","url":"https://www.mod.go.jp/msdf/kisha/pdf/202603/20260324.pdf","publicationDate":"2026-03-24","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S29","title":"Fleet Surface Force","publisher":"Maritime Self-Defense Force","url":"https://www.mod.go.jp/msdf/suf/","publicationDate":"n.d. (current organization)","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S30","title":"JMSDF organization","publisher":"Maritime Self-Defense Force","url":"https://www.mod.go.jp/msdf/about/org/","publicationDate":"n.d. (current organization)","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S31","title":"FY2026 Defense Buildup Program budget","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/en/d_act/d_budget/pdf/fy2026_20260302a.pdf","publicationDate":"2026-03-02","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S32","title":"FY2026 space-related defense budget","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/en/d_act/d_budget/pdf/fy2026_20251226a.pdf","publicationDate":"2025-12-26","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S33","title":"SHIELD and defense capability transformation","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/en/d_policy/defense-capability-transformation/images/6th_19-mar-2026a.pdf","publicationDate":"2026-03-19","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S34","title":"Defense of Japan 2026","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/en/publ/w_paper/index.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S35","title":"Defense of Japan 2026: SDF recruitment and personnel base","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/j/press/wp/wp2026/html/ns080000.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S36","title":"Defense of Japan 2026, Reference 7: major ground equipment","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/j/press/wp/wp2026/html/ns007000.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S37","title":"Defense of Japan 2026, Reference 8: commissioned vessels","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/j/press/wp/wp2026/html/ns008000.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S38","title":"Defense of Japan 2026, Reference 9: aircraft inventory and specifications","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/j/press/wp/wp2026/html/ns009000.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S39","title":"Japan Coast Guard Report 2026: missions and structure","publisher":"Japan Coast Guard","url":"https://www.kaiho.mlit.go.jp/info/books/report2026/html/ninmu/ninmu26_01.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S40","title":"FY2027 Japan Coast Guard budget decision summary","publisher":"Japan Coast Guard","url":"https://www.kaiho.mlit.go.jp/soubi-yosan/nyusatsu/koukoku/201502/shiyousyo/R9yosanketteigaiyou.pdf","publicationDate":"2026-12-25","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S41","title":"Japan Coast Guard and Article 80 of the Self-Defense Forces Act","publisher":"Japan Coast Guard","url":"https://www.kaiho.mlit.go.jp/info/books/report2024/html/topics/topics24_05.html","publicationDate":"2024","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S42","title":"Japan Coast Guard–MOD/SDF joint tabletop exercise","publisher":"Japan Coast Guard","url":"https://www.kaiho.mlit.go.jp/info/kouhou/post-1369.html","publicationDate":"2026-12-04","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S43","title":"Statement on Monetary Policy, 18 December 2026","publisher":"Bank of Japan","url":"https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf","publicationDate":"2026-12-18","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S44","title":"Outlook for Economic Activity and Prices, October 2026","publisher":"Bank of Japan","url":"https://www.boj.or.jp/en/mopo/outlook/gor2610a.pdf","publicationDate":"2026-10-30","accessedDate":"2026-12-26","sourceType":"officialStatistics"},
+    {"id":"S45","title":"Consumer Price Index, November 2026","publisher":"Statistics Bureau of Japan","url":"https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/zenkoku.pdf","publicationDate":"2026-12-18","accessedDate":"2026-12-26","sourceType":"officialStatistics"},
+    {"id":"S46","title":"Consumer Price Index release schedule","publisher":"Statistics Bureau of Japan","url":"https://www.stat.go.jp/english/data/cpi/1582.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S47","title":"Indices of Industrial Production, October 2026 revised report","publisher":"Ministry of Economy, Trade and Industry","url":"https://www.meti.go.jp/english/statistics/tyo/iip/index.html","publicationDate":"2026-12-14","accessedDate":"2026-12-26","sourceType":"officialStatistics"},
+    {"id":"S48","title":"METI statistics release schedule","publisher":"Ministry of Economy, Trade and Industry","url":"https://www.meti.go.jp/english/statistics/kohyo.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S49","title":"Quarterly Estimates of GDP for July–September 2026, Second Preliminary Estimates","publisher":"Economic and Social Research Institute, Cabinet Office","url":"https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/qe263_2/pdf/gaiyou2632_e.pdf","publicationDate":"2026-12-08","accessedDate":"2026-12-26","sourceType":"officialStatistics"},
+    {"id":"S50","title":"Basic Complete Tabulation of the 2025 Population Census","publisher":"Statistics Bureau of Japan","url":"https://www.stat.go.jp/english/info/news/20261130.html","publicationDate":"2026-11-30","accessedDate":"2026-12-26","sourceType":"officialStatistics"},
+    {"id":"S51","title":"2025 Vital Statistics, final figures","publisher":"Ministry of Health, Labour and Welfare","url":"https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/06_gaikyoR07.pdf","publicationDate":"2026-11-27","accessedDate":"2026-12-26","sourceType":"officialStatistics"},
+    {"id":"S52","title":"Outline and release method of Population Estimates","publisher":"Statistics Bureau of Japan","url":"https://www.stat.go.jp/english/data/jinsui/1.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S53","title":"Japan's energy self-sufficiency and import dependence","publisher":"Agency for Natural Resources and Energy","url":"https://www.enecho.meti.go.jp/about/special/johoteikyo/energyissue2025_1.html","publicationDate":"2025","accessedDate":"2026-12-26","sourceType":"officialStatistics"},
+    {"id":"S54","title":"Energy 2025: Japan's energy supply structure","publisher":"Agency for Natural Resources and Energy","url":"https://www.enecho.meti.go.jp/about/pamphlet/energy2025/02.html","publicationDate":"2026-04-10","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S55","title":"Statistical Handbook of Japan 2026","publisher":"Statistics Bureau of Japan","url":"https://www.stat.go.jp/english/data/handbook/pdf/2026all.pdf","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"officialStatistics"},
+    {"id":"S56","title":"The Seventh Strategic Energy Plan","publisher":"Agency for Natural Resources and Energy","url":"https://www.enecho.meti.go.jp/en/category/special/article/detail_211.html","publicationDate":"2025","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S57","title":"Status of nuclear power plants as of 30 September 2026","publisher":"Agency for Natural Resources and Energy","url":"https://www.enecho.meti.go.jp/category/electricity_and_gas/nuclear/001/pdf/001_02_001.pdf","publicationDate":"2026-09-30","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S58","title":"Energy White Paper 2026 index","publisher":"Agency for Natural Resources and Energy","url":"https://www.enecho.meti.go.jp/about/whitepaper/","publicationDate":"2026-10-23","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S59","title":"JAXA legal status as a National Research and Development Agency","publisher":"Japan Aerospace Exploration Agency","url":"https://global.jaxa.jp/press/2020/06/20200612-1-2_e.html","publicationDate":"2020-06-12","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S60","title":"JAXA press release index","publisher":"Japan Aerospace Exploration Agency","url":"https://global.jaxa.jp/press/","publicationDate":"2026 (current index)","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S61","title":"JAXA launch records","publisher":"Japan Aerospace Exploration Agency","url":"https://global.jaxa.jp/projects/result.html","publicationDate":"2026 (current index)","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S62","title":"Defense of Japan 2026: MOD–JAXA cooperation and space domain","publisher":"Ministry of Defense","url":"https://www.mod.go.jp/j/press/wp/wp2026/html/ns003000.html","publicationDate":"2026","accessedDate":"2026-12-26","sourceType":"official"},
+    {"id":"S63","title":"Trends in World Military Expenditure, 2025","publisher":"Stockholm International Peace Research Institute","url":"https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025","publicationDate":"2026-04-27","accessedDate":"2026-12-26","sourceType":"externalEstimate"}
+  ],
+  "government": {
+    "primeMinister": {"name":"Sanae Takaichi","nameRu":"Санаэ Такаити","ordinal":{"value":105,"unit":"cabinet ordinal","status":"actual","asOf":"2026-12-26","sourceIds":["S01","S03"]},"partyId":"ldp","status":"actual"},
+    "cabinet": {"name":"Second Takaichi Cabinet","formedDate":"2026-02-18","currentMinisterListInaugurated":"2026-09-17","ministerListAsOf":"2026-11-02","status":"actual","sourceIds":["S02","S04"]},
+    "coalition": {"partyIds":["ldp","nippon_ishin"],"agreementDate":"2025-10-20","initialArrangement":"Nippon Ishin joined the coalition without initially supplying cabinet ministers.","status":"actual","sourceIds":["S05"]},
+    "keyMinisters": [
+      {"portfolio":"Foreign Affairs","name":"Toshimitsu Motegi","asOf":"2026-11-02","status":"actual","sourceIds":["S04"]},
+      {"portfolio":"Finance and Financial Services","name":"Satsuki Katayama","asOf":"2026-11-02","status":"actual","sourceIds":["S04"]},
+      {"portfolio":"Defense","name":"Shinjiro Koizumi","asOf":"2026-11-02","status":"actual","sourceIds":["S04"]},
+      {"portfolio":"Economy, Trade and Industry","name":"Ryosei Akazawa","asOf":"2026-11-02","status":"actual","sourceIds":["S04"]},
+      {"portfolio":"Land, Infrastructure, Transport and Tourism","name":"Tatsunori Ibayashi","asOf":"2026-11-02","status":"actual","sourceIds":["S04"]},
+      {"portfolio":"Chief Cabinet Secretary","name":"Minoru Kihara","asOf":"2026-11-02","status":"actual","sourceIds":["S04"]},
+      {"portfolio":"Digital Transformation and Cybersecurity","name":"Toshiharu Furukawa","asOf":"2026-11-02","status":"actual","sourceIds":["S04"]},
+      {"portfolio":"Economic Security","name":"Kimi Onoda","asOf":"2026-11-02","status":"actual","sourceIds":["S04"]}
+    ]
+  },
+  "parliament": {
+    "lowerHouse": {
+      "name":"House of Representatives",
+      "nameRu":"Палата представителей",
+      "strengthAsOf":"2026-09-24",
+      "totalSeats":{"value":465,"unit":"seats","status":"actual","asOf":"2026-09-24","sourceIds":["S06"]},
+      "activeMembers":{"value":464,"unit":"members","status":"actual","asOf":"2026-09-24","sourceIds":["S06"]},
+      "vacancies":{"value":1,"unit":"seat","status":"actual","asOf":"2026-09-24","sourceIds":["S06"]},
+      "latestGeneralElection":{"date":"2026-02-08","ordinal":{"value":51,"unit":"election ordinal","status":"actual","asOf":"2026-02-08","sourceIds":["S08"]},"sampledTurnout":{"value":56.26,"unit":"percent","status":"estimate","asOf":"2026-02-08","sourceIds":["S09"],"note":"MIC sample-based estimate, not a full census of voters."},"age18to19Turnout":{"value":43.45,"unit":"percent","status":"estimate","asOf":"2026-02-08","sourceIds":["S09"]},"age20sTurnout":{"value":39.01,"unit":"percent","status":"estimate","asOf":"2026-02-08","sourceIds":["S09"]},"age30sTurnout":{"value":50.89,"unit":"percent","status":"estimate","asOf":"2026-02-08","sourceIds":["S09"]}}
+    },
+    "upperHouse": {
+      "name":"House of Councillors (English site branding: Senate since August 2026)",
+      "nameRu":"Палата советников / Senate",
+      "strengthAsOf":"2026-12-24",
+      "totalSeats":{"value":248,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]},
+      "activeMembers":{"value":247,"unit":"members","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]},
+      "vacancies":{"value":1,"unit":"seat","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]},
+      "currentlyConfirming":{"value":5,"unit":"members","status":"actual","asOf":"2026-12-24","sourceIds":["S07"],"note":"Official affiliation-confirmation category; not assigned to Reiwa Shinsengumi or any other party."}
+    },
+    "sourceIds":["S06","S07","S11"]
+  },
+  "parties": [
+    {"id":"ldp","name":"Liberal Democratic Party","nameRu":"Либерально-демократическая партия","governmentRole":"lead coalition party","lowerHouse":{"groupName":"LDP","seats":{"value":315,"unit":"seats","status":"actual","asOf":"2026-09-24","sourceIds":["S06"]}},"upperHouse":{"groupName":"LDP and Group of Independents","seats":{"value":101,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}},
+    {"id":"centrists","name":"Centrist Reform Alliance / Centrists","nameRu":"Центристский реформистский альянс","governmentRole":"opposition","note":"Lower-house alliance formed by CDP and Komeito members; CDP and Komeito retain separate upper-house groups.","lowerHouse":{"groupName":"Centrists","seats":{"value":47,"unit":"seats","status":"actual","asOf":"2026-09-24","sourceIds":["S06"]}},"sourceIds":["S10"]},
+    {"id":"nippon_ishin","name":"Nippon Ishin","nameRu":"Ниппон Исин","governmentRole":"coalition partner","lowerHouse":{"groupName":"Nippon Ishin","seats":{"value":36,"unit":"seats","status":"actual","asOf":"2026-09-24","sourceIds":["S06"]}},"upperHouse":{"groupName":"Nippon Ishin","seats":{"value":19,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}},
+    {"id":"dpfp","name":"Democratic Party For the People","nameRu":"Демократическая партия для народа","governmentRole":"opposition","lowerHouse":{"groupName":"DPFP","seats":{"value":28,"unit":"seats","status":"actual","asOf":"2026-09-24","sourceIds":["S06"]}},"upperHouse":{"groupName":"DPFP and Shin-Ryokufukai","seats":{"value":25,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}},
+    {"id":"sanseito","name":"SANSEITO","nameRu":"Сансэйто","governmentRole":"opposition","lowerHouse":{"groupName":"SANSEITO","seats":{"value":15,"unit":"seats","status":"actual","asOf":"2026-09-24","sourceIds":["S06"]}},"upperHouse":{"groupName":"SANSEITO","seats":{"value":15,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}},
+    {"id":"team_mirai","name":"Team Mirai","nameRu":"Команда Мирай","governmentRole":"opposition","lowerHouse":{"groupName":"Team Mirai","seats":{"value":11,"unit":"seats","status":"actual","asOf":"2026-09-24","sourceIds":["S06"]}},"upperHouse":{"groupName":"Team Mirai and Independent","seats":{"value":2,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}},
+    {"id":"jcp","name":"Japanese Communist Party","nameRu":"Коммунистическая партия Японии","governmentRole":"opposition","lowerHouse":{"groupName":"JCP","seats":{"value":4,"unit":"seats","status":"actual","asOf":"2026-09-24","sourceIds":["S06"]}},"upperHouse":{"groupName":"JCP","seats":{"value":7,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}},
+    {"id":"cdp","name":"Constitutional Democratic Party of Japan","nameRu":"Конституционно-демократическая партия","governmentRole":"opposition","note":"No separate lower-house group in the cited strength table; lower-house members are represented through Centrists.","upperHouse":{"groupName":"CDP and Independent","seats":{"value":39,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}},
+    {"id":"komeito","name":"Komeito","nameRu":"Комэйто","governmentRole":"opposition","note":"No separate lower-house group in the cited strength table; lower-house members are represented through Centrists.","upperHouse":{"groupName":"Komeito","seats":{"value":21,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}},
+    {"id":"cpj","name":"Conservative Party of Japan","nameRu":"Консервативная партия Японии","governmentRole":"opposition","upperHouse":{"groupName":"Conservative Party of Japan","seats":{"value":2,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}},
+    {"id":"okinawa_whirlwind","name":"Okinawa Whirlwind","nameRu":"Окинавский вихрь","governmentRole":"regional group","upperHouse":{"groupName":"Okinawa Whirlwind","seats":{"value":2,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}},
+    {"id":"sdp","name":"Social Democratic Party","nameRu":"Социал-демократическая партия","governmentRole":"opposition","upperHouse":{"groupName":"SDP","seats":{"value":2,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}},
+    {"id":"independents","name":"Independents","nameRu":"Независимые","governmentRole":"not applicable","lowerHouse":{"groupName":"Independents","seats":{"value":8,"unit":"seats","status":"actual","asOf":"2026-09-24","sourceIds":["S06"]}},"upperHouse":{"groupName":"Independents","seats":{"value":7,"unit":"seats","status":"actual","asOf":"2026-12-24","sourceIds":["S07"]}}}
+  ],
+  "military": {
+    "name":"Japan Self-Defense Forces",
+    "nameRu":"Силы самообороны Японии",
+    "branchCount":{"value":3,"unit":"services","status":"actual","asOf":"2026-12-26","sourceIds":["S21","S22","S30","S20"]},
+    "branches": [
+      {"id":"jgsdf","name":"Japan Ground Self-Defense Force","nameRu":"Сухопутные силы самообороны","status":"actual","asOf":"2026-12-26","organization":["Ground Component Command","Northern Army","North Eastern Army","Eastern Army","Central Army","Western Army","Amphibious Rapid Deployment Brigade under Ground Component Command"],"sourceIds":["S21","S22","S23"]},
+      {"id":"jmsdf","name":"Japan Maritime Self-Defense Force","nameRu":"Морские силы самообороны","status":"actual","asOf":"2026-12-26","organization":["Fleet Surface Force established 2026-03-23","Information Warfare/Operations Command established 2026-03-23"],"note":"Fleet Surface Force combines surface, mine warfare, amphibious and support components; Mine Warfare Force is not treated as a separate fourth service.","sourceIds":["S17","S28","S29","S30"]},
+      {"id":"asdf","name":"Japan Air Self-Defense Force","nameRu":"Воздушные силы самообороны","status":"actual","asOf":"2026-12-26","organization":["Space Operations Wing under ASDF"],"renaming":{"newName":"Japan Aerospace Self-Defense Force","lawPassedDate":"2026-06-26","announcedTiming":"later in FY2026","effectiveDate":null,"status":"planned","sourceIds":["S19","S20"],"note":"The official December website still uses Japan Air Self-Defense Force; the new name is not asserted as already effective."},"sourceIds":["S17","S18","S19","S20"]}
+    ],
+    "jointAndCrossDomainStructures": [
+      {"id":"jjoc","name":"Japan Joint Operations Command","nameRu":"Объединённое оперативное командование","status":"actual","asOf":"2026-12-26","sourceIds":["S12"],"exerciseScaleOnly":{"name":"Keen Sword 27","startDate":"2026-10-19","endDate":"2026-10-29","japaneseParticipants":{"value":45000,"unit":"participants (approx.)","status":"actual","asOf":"2026-10-19","sourceIds":["S12"]},"vessels":{"value":40,"unit":"vessels","status":"actual","asOf":"2026-10-19","sourceIds":["S12"]},"aircraft":{"value":260,"unit":"aircraft","status":"actual","asOf":"2026-10-19","sourceIds":["S12"]},"note":"Exercise participation, not standing force strength."}},
+      {"id":"cyber_command","name":"SDF Cyber Defense Command","nameRu":"Командование киберобороны ССО","status":"actual","asOf":"2026-12-26","sourceIds":["S12","S13"],"fy2027Plan":{"cyberUnitPersonnel":{"value":4000,"unit":"personnel (approx.)","status":"planned","asOf":"FY2027 target","sourceIds":["S13"]},"allModSdfCyberPersonnel":{"value":20000,"unit":"personnel (approx.)","status":"planned","asOf":"FY2027 target","sourceIds":["S13"]}}},
+      {"id":"maritime_transport_group","name":"SDF Maritime Transport Group","nameRu":"Группа морского транспорта ССО","status":"actual","establishedDate":"2025-03-24","location":"Kure","composition":"joint unit of the three services","sourceIds":["S14","S15"],"confirmedVessels":{"value":2,"unit":"vessels (one small and one medium)","status":"actual","asOf":"2025-10-09","sourceIds":["S15"]},"currentTotalVessels":null,"endFY2025Plan":{"value":4,"unit":"vessels (three small and one medium)","status":"planned","asOf":"end FY2025 target","sourceIds":["S15"]},"secondMediumVesselDelivery":{"value":"FY2027","unit":"fiscal year","status":"planned","asOf":"2026-12-08 announcement","sourceIds":["S16"]}},
+      {"id":"space_operations_wing","name":"Space Operations Wing","nameRu":"Крыло космических операций","parentBranchId":"asdf","status":"actual","establishedDate":"2026-03-23","personnelAfterExpansion":{"value":670,"unit":"personnel (approx.)","status":"actual","asOf":"2026-03-23","sourceIds":["S17","S18"]},"personnelBeforeExpansion":{"value":310,"unit":"personnel (approx.)","status":"actual","asOf":"before 2026-03-23 expansion","sourceIds":["S17"]},"sourceIds":["S17","S18"]},
+      {"id":"15th_brigade","name":"15th Brigade","nameRu":"15-я бригада","parentBranchId":"jgsdf","status":"actual","asOf":"2026-12-18","sourceIds":["S24"],"plannedConversion":{"to":"15th Division","completionDate":null,"status":"planned","sourceIds":["S17","S19"]}},
+      {"id":"artillery_structures","name":"2nd Artillery Brigade and 7th Surface-to-Ship Missile Regiment","parentBranchId":"jgsdf","status":"actual","establishedDate":"2024-03","sourceIds":["S25"]},
+      {"id":"type25_program","name":"Type 25 surface-to-ship missile","parentBranchId":"jgsdf","developmentCompletionDate":"2026-03-31","developmentStatus":"actual","fieldingStatus":"planned","currentInventory":null,"sourceIds":["S26","S27"]},
+      {"id":"shield","name":"SHIELD","status":"planned","targetEstablishment":"FY2027","fy2026Funding":{"value":100.1,"unit":"JPY billion (approx.)","status":"authorized","asOf":"FY2026","sourceIds":["S33"]},"sourceIds":["S33"]}
+    ],
+    "personnel": {
+      "actualTotal":null,
+      "authorizedTotal":null,
+      "asOf":"2026-12-26",
+      "historicalBenchmark":{"fiscalYear":"FY2023","recruitmentPlan":{"value":20000,"unit":"recruits","status":"planned","asOf":"FY2023","sourceIds":["S35"]},"actualRecruitment":{"value":10000,"unit":"recruits (approx.)","status":"actual","asOf":"FY2023","sourceIds":["S35"]},"staffingRate":{"value":90,"unit":"percent (approx.)","status":"actual","asOf":"2024-12-20 document benchmark","sourceIds":["S35"]},"note":"Historical benchmark only; not a 2026 strength figure."}
+    },
+    "budget": {
+      "fy2026Expenditure":{"value":8809,"unit":"JPY billion","status":"authorized","asOf":"FY2026","sourceIds":["S31"]},
+      "fy2026ContractBasis":{"value":8261,"unit":"JPY billion","status":"authorized","asOf":"FY2026","sourceIds":["S31"]},
+      "fy2025ReportedDefenseRelatedSpendingShareGdp":{"value":2.0,"unit":"percent of GDP","status":"actual","asOf":"FY2025","sourceIds":["S31"],"note":"Government statement uses initial plus supplementary budgets and a broader defense-related basis; it is not the MOD-only budget divided by GDP."},
+      "fy2026SpaceBudget":{"value":174,"unit":"JPY billion (approx.)","status":"authorized","asOf":"FY2026","sourceIds":["S32"]},
+      "satelliteInterferenceDetection":{"value":1.1,"unit":"JPY billion","status":"authorized","asOf":"FY2026","sourceIds":["S32"]},
+      "nextMilitaryCommunicationsSatellite":{"value":88.2,"unit":"JPY billion","status":"authorized","asOf":"FY2026","sourceIds":["S32"]}
+    },
+    "externalExpenditureEstimate": {
+      "publisher":"SIPRI",
+      "expenditure":{"value":62.2,"unit":"USD billion, current 2025 prices and exchange rates","status":"estimate","asOf":"calendar year 2025","sourceIds":["S63"]},
+      "realChangeFrom2024":{"value":9.7,"unit":"percent, constant 2024 USD","status":"estimate","asOf":"calendar year 2025","sourceIds":["S63"]},
+      "shareOfGdp":{"value":1.4,"unit":"percent of GDP","status":"estimate","asOf":"calendar year 2025","sourceIds":["S63"]},
+      "methodologyNote":"SIPRI uses an open-source, calendar-year military-expenditure methodology. These figures are not interchangeable with Japan's FY2026 MOD/Defense Buildup Program budget."
+    },
+    "equipment": [
+      {"id":"ground_armor","branchId":"jgsdf","category":"Armored and amphibious vehicles","types":["Type 10 tank","Type 90 tank","Type 16 maneuver combat vehicle","AAV7 amphibious vehicle"],"quantity":null,"unit":"units by type","status":"actual","asOf":"2026-12-26","sourceIds":["S34","S36"]},
+      {"id":"ground_ssm","branchId":"jgsdf","category":"Surface-to-ship missiles","types":["Type 12 SSM","upgraded Type 12 SSM"],"quantity":null,"unit":"launchers and missiles by type","status":"actual","asOf":"2026-12-26","sourceIds":["S25","S34","S36"]},
+      {"id":"type25_equipment","branchId":"jgsdf","category":"Surface-to-ship missile","types":["Type 25 SSM"],"quantity":null,"unit":"launchers and missiles","status":"planned","asOf":"2026-12-26","sourceIds":["S26","S27"],"note":"Development completion does not establish delivered inventory or deployment."},
+      {"id":"ground_air_defense","branchId":"jgsdf","category":"Ground-based air defense","types":["Type 03 Chu-SAM","Type 11 short-range SAM","Type 81 short-range SAM"],"quantity":null,"unit":"systems by type","status":"actual","asOf":"2026-12-26","sourceIds":["S34","S36"]},
+      {"id":"air_defense_pac3","branchId":"asdf","category":"Ballistic missile defense","types":["Patriot PAC-3","Patriot PAC-3 MSE"],"quantity":null,"unit":"systems and interceptors by type","status":"actual","asOf":"2026-12-26","sourceIds":["S34","S36"]},
+      {"id":"ground_aviation","branchId":"jgsdf","category":"Army aviation and tiltrotor","types":["AH-64D","AH-1S","UH-60JA","CH-47JA","V-22"],"quantity":null,"unit":"aircraft by type","status":"actual","asOf":"2026-12-26","sourceIds":["S34","S38"]},
+      {"id":"surface_combatants","branchId":"jmsdf","category":"Destroyers and frigates","types":["Maya class","Atago class","Kongo class","Mogami class / FFM"],"quantity":null,"unit":"vessels by class","status":"actual","asOf":"2026-12-26","sourceIds":["S34","S37"]},
+      {"id":"submarines","branchId":"jmsdf","category":"Submarines","types":["Taigei class","Soryu class"],"quantity":null,"unit":"submarines by class","status":"actual","asOf":"2026-12-26","sourceIds":["S34","S37"]},
+      {"id":"aviation_amphibious_ships","branchId":"jmsdf","category":"Aviation-capable and amphibious ships","types":["Izumo class (Izumo and Kaga)","Osumi class"],"quantity":null,"unit":"vessels by class","status":"actual","asOf":"2026-12-26","sourceIds":["S34","S37"]},
+      {"id":"maritime_aviation","branchId":"jmsdf","category":"Maritime patrol and naval helicopters","types":["P-1","P-3C","SH-60K/L","MCH-101"],"quantity":null,"unit":"aircraft by type","status":"actual","asOf":"2026-12-26","sourceIds":["S34","S38"]},
+      {"id":"combat_aircraft","branchId":"asdf","category":"Combat aircraft","types":["F-35A","F-35B","F-15J","F-2"],"quantity":null,"unit":"aircraft by type","status":"actual","asOf":"2026-12-26","sourceIds":["S34","S38"]},
+      {"id":"aew","branchId":"asdf","category":"Airborne early warning","types":["E-2C","E-2D","E-767"],"quantity":null,"unit":"aircraft by type","status":"actual","asOf":"2026-12-26","sourceIds":["S34","S38"]},
+      {"id":"transport_tanker","branchId":"asdf","category":"Transport, tanker and rotary-wing aircraft","types":["C-2","C-130H","KC-767","KC-46A","CH-47J"],"quantity":null,"unit":"aircraft by type","status":"actual","asOf":"2026-12-26","sourceIds":["S34","S38"]},
+      {"id":"tomahawk","branchId":"jmsdf","category":"Long-range cruise missile","types":["Tomahawk"],"orderedOrContracted":{"value":true,"unit":"procurement authorization exists","status":"authorized","asOf":"FY2026 budget basis","sourceIds":["S31","S34"]},"delivered":null,"deployed":null,"status":"authorized","asOf":"2026-12-26","sourceIds":["S31","S34"],"note":"Authorization/order is not evidence of delivery, inventory or operational deployment."}
+    ]
+  },
+  "coastGuard": {
+    "name":"Japan Coast Guard",
+    "nameRu":"Береговая охрана Японии",
+    "legalStatus":"External bureau of the Ministry of Land, Infrastructure, Transport and Tourism; not part of MOD or the Self-Defense Forces.",
+    "isFourthSdfService":false,
+    "regionalHeadquarters":{"value":11,"unit":"regional headquarters","status":"actual","asOf":"2026","sourceIds":["S39"]},
+    "centralDepartments":["General Affairs","Equipment and Technology","Guard and Rescue","Hydrographic and Oceanographic","Maritime Traffic"],
+    "authorizedStrength":{"value":14889,"unit":"personnel","status":"authorizedStrength","asOf":"2026-03-31","sourceIds":["S39"]},
+    "regionalAuthorizedStrength":{"value":12497,"unit":"personnel","status":"authorizedStrength","asOf":"2026-03-31","sourceIds":["S39"]},
+    "vesselAndAircraftAssignedPersonnel":{"value":7261,"unit":"personnel","status":"actual","asOf":"2026-03-31","sourceIds":["S39"]},
+    "actualTotalPersonnel":null,
+    "fy2026Increase":{"value":222,"unit":"personnel","status":"authorized","asOf":"FY2026","sourceIds":["S39"],"note":"Authorized increase; 15,111 is not asserted as actual on-board strength."},
+    "vessels":{"value":475,"unit":"vessels and craft","status":"actual","asOf":"2026-03-31","sourceIds":["S39"]},
+    "aircraft":{"value":99,"unit":"aircraft","status":"actual","asOf":"2026-03-31","sourceIds":["S39"]},
+    "classLevelQuantities":null,
+    "vesselTypes":["PLH","PL 3500-ton","PL 2000-ton","PL 1000-ton","PM 500-ton","PM 350-ton","PS 180-ton","PC 35-m","PC 30-m","PC 23-m","CL 20-m","CL 18-m","HL hydrographic","LS lighthouse service"],
+    "aircraftTypes":["Gulf V","Falcon 2000","Bombardier 300","Saab 340","Beech 350","Cessna 172","SeaGuardian","Super Puma 225","Super Puma 332","AW139","Sikorsky S-76C","Sikorsky S-76D","Bell 412","Bell 505"],
+    "fy2026Budget":{"total":{"value":297.1,"unit":"JPY billion","status":"authorized","asOf":"FY2026","sourceIds":["S39"]},"personnel":{"value":120.0,"unit":"JPY billion","status":"authorized","asOf":"FY2026","sourceIds":["S39"]},"equipment":{"value":48.8,"unit":"JPY billion","status":"authorized","asOf":"FY2026","sourceIds":["S39"]},"operations":{"value":57.4,"unit":"JPY billion","status":"authorized","asOf":"FY2026","sourceIds":["S39"]}},
+    "fy2025SupplementaryBudget":{"value":79.3,"unit":"JPY billion","status":"authorized","asOf":"FY2025 supplementary budget","sourceIds":["S39"]},
+    "fy2027BudgetDecision":{"total":{"value":412.0,"unit":"JPY billion","status":"authorized","asOf":"2026-12-25 decision for FY2027","sourceIds":["S40"]},"personnel":{"value":130.0,"unit":"JPY billion","status":"authorized","asOf":"2026-12-25 decision for FY2027","sourceIds":["S40"]},"facilitiesAndEquipment":{"value":282.1,"unit":"JPY billion","status":"authorized","asOf":"2026-12-25 decision for FY2027","sourceIds":["S40"]}},
+    "defenseControlProvision":{"basis":"Article 80 of the Self-Defense Forces Act","condition":"Special control by the Minister of Defense is possible under an armed-attack situation; the Coast Guard retains its non-military legal character.","status":"actual","sourceIds":["S41"]},
+    "latestJointTabletopExercise":{"date":"2026-12-04","participants":"Japan Coast Guard and MOD/SDF","status":"actual","sourceIds":["S42"]}
+  },
+  "economy": {
+    "gdp": {
+      "latestQuarter":"2026 Q3 (July–September)",
+      "releaseStage":"second preliminary",
+      "publicationDate":"2026-12-08",
+      "realQoqSa":{"value":-0.2,"unit":"percent quarter-on-quarter, seasonally adjusted","status":"actual","asOf":"2026 Q3 second preliminary","sourceIds":["S49"]},
+      "realAnnualizedQoqSa":{"value":-0.8,"unit":"percent annualized","status":"actual","asOf":"2026 Q3 second preliminary","sourceIds":["S49"]},
+      "nominalQoqSa":{"value":0.3,"unit":"percent quarter-on-quarter, seasonally adjusted","status":"actual","asOf":"2026 Q3 second preliminary","sourceIds":["S49"]},
+      "realYoyOriginal":{"value":1.1,"unit":"percent year-on-year, original series","status":"actual","asOf":"2026 Q3 second preliminary","sourceIds":["S49"]},
+      "fy2025RealGrowth":{"value":1.2,"unit":"percent year-on-year","status":"actual","asOf":"FY2025 second preliminary estimate","sourceIds":["S49"]},
+      "fy2025NominalGrowth":{"value":4.6,"unit":"percent year-on-year","status":"actual","asOf":"FY2025 second preliminary estimate","sourceIds":["S49"]},
+      "q4_2026":null
+    },
+    "monetaryPolicy": {
+      "decisionDate":"2026-12-18",
+      "uncollateralizedOvernightCallRate":{"value":1.5,"unit":"percent (approx. target level)","status":"actual","asOf":"2026-12-18","sourceIds":["S43"]},
+      "complementaryDepositFacilityRate":{"value":1.5,"unit":"percent","status":"actual","asOf":"2026-12-18","sourceIds":["S43"]},
+      "basicLoanRate":{"value":1.75,"unit":"percent","status":"actual","asOf":"2026-12-18","sourceIds":["S43"]},
+      "vote":"7–2",
+      "sourceIds":["S43"]
+    },
+    "cpiNovember2026": {
+      "baseYear":"2025=100",
+      "allItems":{"index":{"value":103.6,"unit":"index points","status":"actual","asOf":"2026-11","sourceIds":["S45"]},"yoy":{"value":2.5,"unit":"percent","status":"actual","asOf":"2026-11","sourceIds":["S45"]},"momSa":{"value":0.4,"unit":"percent","status":"actual","asOf":"2026-11","sourceIds":["S45"]}},
+      "lessFreshFood":{"index":{"value":103.7,"unit":"index points","status":"actual","asOf":"2026-11","sourceIds":["S45"]},"yoy":{"value":2.6,"unit":"percent","status":"actual","asOf":"2026-11","sourceIds":["S45"]},"momSa":{"value":0.7,"unit":"percent","status":"actual","asOf":"2026-11","sourceIds":["S45"]}},
+      "lessFreshFoodAndEnergy":{"index":{"value":103.4,"unit":"index points","status":"actual","asOf":"2026-11","sourceIds":["S45"]},"yoy":{"value":2.2,"unit":"percent","status":"actual","asOf":"2026-11","sourceIds":["S45"]},"momSa":{"value":0.2,"unit":"percent","status":"actual","asOf":"2026-11","sourceIds":["S45"]}},
+      "decemberNationalReleaseDate":"2027-01-22",
+      "releaseScheduleSourceIds":["S46"]
+    },
+    "industrialProductionOctober2026": {
+      "releaseStage":"revised",
+      "publicationDate":"2026-12-14",
+      "baseYear":"2020=100",
+      "production":{"saIndex":{"value":102.4,"unit":"index points","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"momSa":{"value":-1.4,"unit":"percent","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"originalIndex":{"value":106.3,"unit":"index points","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"yoyOriginal":{"value":-0.9,"unit":"percent","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]}},
+      "shipments":{"saIndex":{"value":101.4,"unit":"index points","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"momSa":{"value":0.5,"unit":"percent","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"originalIndex":{"value":104.5,"unit":"index points","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"yoyOriginal":{"value":-0.9,"unit":"percent","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]}},
+      "inventories":{"saIndex":{"value":98.6,"unit":"index points","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"momSa":{"value":-1.6,"unit":"percent","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"originalIndex":{"value":99.5,"unit":"index points","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"yoyOriginal":{"value":-1.3,"unit":"percent","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]}},
+      "inventoryRatio":{"saIndex":{"value":105.2,"unit":"index points","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"momSa":{"value":-3.4,"unit":"percent","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"originalIndex":{"value":101.7,"unit":"index points","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]},"yoyOriginal":{"value":1.9,"unit":"percent","status":"actual","asOf":"2026-10 revised","sourceIds":["S47"]}},
+      "nextPreliminaryRelease":{"referenceMonth":"2026-11","date":"2026-12-28","status":"planned","sourceIds":["S48"]}
+    },
+    "bojOutlookOctober2026": {
+      "publicationDate":"2026-10-30",
+      "basis":"Medians and ranges of the majority of Policy Board members; forecasts, not actual outcomes.",
+      "forecasts":[
+        {"fiscalYear":"FY2026","realGdp":{"median":0.7,"range":[0.7,0.8],"unit":"percent year-on-year","status":"estimate","asOf":"2026-10-30 forecast","sourceIds":["S44"]},"cpiLessFreshFood":{"median":2.5,"range":[2.4,2.6],"unit":"percent year-on-year","status":"estimate","asOf":"2026-10-30 forecast","sourceIds":["S44"]},"cpiLessFreshFoodAndEnergy":{"median":2.4,"range":[2.4,2.5],"unit":"percent year-on-year","status":"estimate","asOf":"2026-10-30 forecast","sourceIds":["S44"]}},
+        {"fiscalYear":"FY2027","realGdp":{"median":0.7,"range":[0.6,0.8],"unit":"percent year-on-year","status":"estimate","asOf":"2026-10-30 forecast","sourceIds":["S44"]},"cpiLessFreshFood":{"median":2.6,"range":[2.4,2.7],"unit":"percent year-on-year","status":"estimate","asOf":"2026-10-30 forecast","sourceIds":["S44"]},"cpiLessFreshFoodAndEnergy":{"median":2.7,"range":[2.4,2.7],"unit":"percent year-on-year","status":"estimate","asOf":"2026-10-30 forecast","sourceIds":["S44"]}},
+        {"fiscalYear":"FY2028","realGdp":{"median":0.8,"range":[0.7,0.9],"unit":"percent year-on-year","status":"estimate","asOf":"2026-10-30 forecast","sourceIds":["S44"]},"cpiLessFreshFood":{"median":2.0,"range":[2.0,2.1],"unit":"percent year-on-year","status":"estimate","asOf":"2026-10-30 forecast","sourceIds":["S44"]},"cpiLessFreshFoodAndEnergy":{"median":2.3,"range":[2.2,2.4],"unit":"percent year-on-year","status":"estimate","asOf":"2026-10-30 forecast","sourceIds":["S44"]}}
+      ],
+      "limitations":["The forecast did not incorporate the temporary food consumption-tax reduction then under discussion.","The 18 December 2026 rate decision occurred after this report."]
+    }
+  },
+  "demographics": {
+    "census2025": {
+      "referenceDate":"2025-10-01",
+      "tabulation":"Basic Complete Tabulation",
+      "releaseDate":"2026-09-29",
+      "totalPopulation":{"value":122.973,"unit":"million persons","status":"actual","asOf":"2025-10-01","sourceIds":["S50"]},
+      "under15":{"population":{"value":13.349,"unit":"million persons","status":"actual","asOf":"2025-10-01","sourceIds":["S50"]},"share":{"value":10.9,"unit":"percent","status":"actual","asOf":"2025-10-01","sourceIds":["S50"]}},
+      "age15to64":{"population":{"value":73.481,"unit":"million persons","status":"actual","asOf":"2025-10-01","sourceIds":["S50"]},"share":{"value":59.8,"unit":"percent","status":"actual","asOf":"2025-10-01","sourceIds":["S50"]}},
+      "age65Plus":{"population":{"value":36.142,"unit":"million persons","status":"actual","asOf":"2025-10-01","sourceIds":["S50"]},"share":{"value":29.4,"unit":"percent","status":"actual","asOf":"2025-10-01","sourceIds":["S50"]}},
+      "japaneseCitizens":{"value":119.132,"unit":"million persons","status":"actual","asOf":"2025-10-01","sourceIds":["S50"]},
+      "foreignResidents":{"value":3.840,"unit":"million persons","status":"actual","asOf":"2025-10-01","sourceIds":["S50"]},
+      "households":{"value":57.325,"unit":"million households","status":"actual","asOf":"2025-10-01","sourceIds":["S50"]},
+      "note":"Age and citizenship figures use the census imputation procedure described by the Statistics Bureau."
+    },
+    "monthlyPopulation2026_12_01":null,
+    "vitalStatistics2025": {
+      "scope":"Events among Japanese nationals in Japan; final MHLW figures, not Statistics Bureau census counts.",
+      "initialReleaseDate":"2026-09-30",
+      "fullReleaseDate":"2026-11-27",
+      "births":{"value":671270,"unit":"births","status":"actual","asOf":"calendar year 2025","sourceIds":["S51"]},
+      "deaths":{"value":1589533,"unit":"deaths","status":"actual","asOf":"calendar year 2025","sourceIds":["S51"]},
+      "naturalChange":{"value":-918263,"unit":"persons","status":"actual","asOf":"calendar year 2025","sourceIds":["S51"]},
+      "totalFertilityRate":{"value":1.14,"unit":"children per woman","status":"actual","asOf":"calendar year 2025","sourceIds":["S51"]}
+    }
+  },
+  "energy": {
+    "selfSufficiency":{"value":16.4,"unit":"percent of primary energy supply","status":"estimate","asOf":"FY2024 preliminary Comprehensive Energy Statistics","sourceIds":["S53","S54"]},
+    "fossilFuelShareApprox":{"value":80,"unit":"percent of primary energy (approx.)","status":"estimate","asOf":"FY2024","sourceIds":["S53"]},
+    "middleEastShareOfCrudeOilImports":{"value":95.1,"unit":"percent","status":"actual","asOf":"calendar year 2024","sourceIds":["S53"]},
+    "primaryEnergySupply":{"value":17461,"unit":"petajoules","status":"estimate","asOf":"FY2024","sourceIds":["S55"],"yoy":{"value":-0.5,"unit":"percent","status":"estimate","asOf":"FY2024","sourceIds":["S55"]}},
+    "primaryEnergyMix":[
+      {"source":"Oil","share":{"value":34.5,"unit":"percent","status":"estimate","asOf":"FY2024","sourceIds":["S55"]}},
+      {"source":"Coal","share":{"value":24.6,"unit":"percent","status":"estimate","asOf":"FY2024","sourceIds":["S55"]}},
+      {"source":"Natural gas and city gas","share":{"value":21.0,"unit":"percent","status":"estimate","asOf":"FY2024","sourceIds":["S55"]}},
+      {"source":"Renewables excluding hydro","share":{"value":8.5,"unit":"percent","status":"estimate","asOf":"FY2024","sourceIds":["S55"]}},
+      {"source":"Nuclear","share":{"value":4.5,"unit":"percent","status":"estimate","asOf":"FY2024","sourceIds":["S55"]}},
+      {"source":"Hydro","share":{"value":3.6,"unit":"percent","status":"estimate","asOf":"FY2024","sourceIds":["S55"]}}
+    ],
+    "mixNote":"Listed categories are not forced to total 100 because of other categories and rounding.",
+    "nuclear": {
+      "reactorsRestartedUnderNewStandards":{"value":15,"unit":"reactors","status":"actual","asOf":"2026-09-30","sourceIds":["S57"]},
+      "operatingOnCutoff":null,
+      "note":"Cumulative restarts do not prove simultaneous operation on 2026-12-26."
+    },
+    "fy2040StrategicEnergyPlanTargets": {
+      "status":"planned",
+      "asOf":"FY2040 target",
+      "renewablesShare":{"range":[40,50],"unit":"percent of generation","status":"planned","asOf":"FY2040 target","sourceIds":["S56"]},
+      "nuclearShare":{"value":20,"unit":"percent of generation","status":"planned","asOf":"FY2040 target","sourceIds":["S56"]},
+      "thermalShare":{"range":[30,40],"unit":"percent of generation","status":"planned","asOf":"FY2040 target","sourceIds":["S56"]},
+      "selfSufficiency":{"range":[30,40],"unit":"percent","status":"planned","asOf":"FY2040 target","sourceIds":["S56"]},
+      "generation":{"range":[1100,1200],"unit":"TWh","status":"planned","asOf":"FY2040 target","sourceIds":["S56"]}
+    },
+    "structuralConstraint":"Dependence on imported oil, LNG and coal and on maritime supply routes is an observed structural vulnerability, not a fictional scenario fact.",
+    "sourceIds":["S53","S54","S55","S56","S57","S58"]
+  },
+  "spaceAndCivilAgencies": {
+    "jaxa": {
+      "name":"Japan Aerospace Exploration Agency",
+      "legalStatus":"National Research and Development Agency; civil research and development institution, not a military branch.",
+      "isMilitaryBranch":false,
+      "status":"actual",
+      "sourceIds":["S59","S62"],
+      "confirmedEvents":[
+        {"date":"2026-06-12","event":"H3 F6 launch carrying the 30-configuration test vehicle","status":"actual","sourceIds":["S60","S61"]},
+        {"date":"2026-08-11","event":"H3 F9 launch of QZS-7 / Michibiki No. 7","status":"actual","sourceIds":["S60","S61"],"dateNote":"The launch record 11/8/2026 means 11 August in this source."}
+      ],
+      "announcedFutureLaunches":[
+        {"announcementDate":"2026-12-22","event":"SDA satellite on H3 F12","status":"planned","sourceIds":["S60"],"note":"Launch schedule announcement, not a completed launch."},
+        {"announcementDate":"2026-12-01","event":"Epsilon-7","status":"planned","sourceIds":["S60"],"note":"Launch schedule announcement, not proof of Epsilon S operational capability."}
+      ],
+      "qzsRole":"QZS/Michibiki is a civil positioning, navigation and timing system; it is not conflated with MOD Kirameki communications or military SDA satellites.",
+      "modCooperation":"MOD–JAXA cooperation is officially documented, but does not change JAXA's civil legal status."
+    }
+  },
+  "scenarioHooks": [
+    {
+      "id":"pacific_typhoon_logistics",
+      "title":"Тихоокеанский тайфун и перегрузка логистики",
+      "trigger":"Вымышленный тайфун одновременно повреждает порты, аэродромы и дороги на нескольких островах.",
+      "institutionsAndCapabilities":["Cabinet disaster-management authorities","JGSDF regional armies","SDF Maritime Transport Group","JMSDF Fleet Surface Force","Japan Coast Guard"],
+      "gameplayFork":"Игрок выбирает между приоритетом гуманитарной эвакуации, восстановлением коммерческих портов и сохранением военной мобильности.",
+      "constraintOrUncertainty":"Число доступных транспортных кораблей и их текущая готовность не подтверждены на дату среза; игровые параметры требуют отдельного допущения.",
+      "status":"fictional",
+      "notAForecast":true
+    },
+    {
+      "id":"satellite_interference",
+      "title":"Длительный кризис спутниковых помех",
+      "trigger":"Вымышленная серия помех нарушает спутниковую связь, навигацию и разведывательный обмен без физического уничтожения спутников.",
+      "institutionsAndCapabilities":["Space Operations Wing","Japan Joint Operations Command","MOD space programs","JAXA civil PNT infrastructure"],
+      "gameplayFork":"Игрок распределяет резерв между военной связью, гражданской навигацией, наземными резервными каналами и дипломатической деэскалацией.",
+      "constraintOrUncertainty":"Реальная устойчивость сетей и доступный резерв не раскрыты; бюджет FY2026 не равен операционной готовности.",
+      "status":"fictional",
+      "notAForecast":true
+    },
+    {
+      "id":"grid_cyberattack",
+      "title":"Кибератака на энергосистему",
+      "trigger":"Вымышленная координированная кибератака выводит из строя диспетчерские и распределительные узлы в нескольких регионах.",
+      "institutionsAndCapabilities":["Digital Agency and cybersecurity authorities","METI and ANRE","SDF Cyber Defense Command","local governments","Japan Coast Guard communications network"],
+      "gameplayFork":"Игрок выбирает между восстановлением больниц и транспорта, поддержкой оборонных объектов и сохранением работы промышленности.",
+      "constraintOrUncertainty":"Цель по киберперсоналу относится к FY2027 и не описывает фактическую численность или эффективность на 2026-12-26.",
+      "status":"fictional",
+      "notAForecast":true
+    },
+    {
+      "id":"lng_terminal_blockade",
+      "title":"Блокада СПГ-терминалов",
+      "trigger":"Вымышленная комбинация минной угрозы, страхового отказа и перебоев навигации прерывает подход газовозов к ключевым терминалам.",
+      "institutionsAndCapabilities":["METI and ANRE","JMSDF mine-warfare components within Fleet Surface Force","Japan Coast Guard","energy utilities","diplomatic service"],
+      "gameplayFork":"Игрок распределяет ограниченные запасы между электрогенерацией, промышленностью и домохозяйствами, одновременно выбирая темп расчистки морских путей.",
+      "constraintOrUncertainty":"Запасы по терминалам, доступные суда и фактическая готовность минно-тральных сил не установлены этим исследованием.",
+      "status":"fictional",
+      "notAForecast":true
+    },
+    {
+      "id":"okinawa_evacuation_coalition",
+      "title":"Окинавская эвакуация и коалиционный раскол",
+      "trigger":"Вымышленный региональный кризис требует массовой эвакуации с Окинавы и соседних островов, а правящие партии расходятся по масштабу и срокам операции.",
+      "institutionsAndCapabilities":["Prime Minister and Cabinet","LDP–Nippon Ishin coalition","local authorities","JGSDF Western Army and 15th Brigade","SDF Maritime Transport Group","Japan Coast Guard"],
+      "gameplayFork":"Игрок балансирует скорость эвакуации, гражданский контроль, парламентскую поддержку и продолжение сдерживания.",
+      "constraintOrUncertainty":"15th Brigade остаётся бригадой; срок преобразования в дивизию и текущий транспортный парк неизвестны. Политический раскол является игровой предпосылкой.",
+      "status":"fictional",
+      "notAForecast":true
+    },
+    {
+      "id":"sdf_demographic_shock",
+      "title":"Демографический кадровый шок SDF",
+      "trigger":"Вымышленное сочетание низкого набора, выхода специалистов и конкуренции частного сектора резко сокращает доступность технических экипажей.",
+      "institutionsAndCapabilities":["MOD personnel authorities","JGSDF","JMSDF","ASDF","MHLW demographic policy institutions"],
+      "gameplayFork":"Игрок выбирает между сокращением числа боеготовых экипажей, автоматизацией, переподготовкой резервистов и перераспределением бюджета на удержание персонала.",
+      "constraintOrUncertainty":"Фактическая численность SDF на 2026-12-26 не установлена; FY2023 recruitment benchmark нельзя экстраполировать как текущий показатель.",
+      "status":"fictional",
+      "notAForecast":true
+    }
+  ],
+  "researchGaps": [
+    {"id":"G01","topic":"Official equipment quantities","affectedFields":["military.equipment[*].quantity"],"reason":"The 2026 white-paper equipment pages expose the relevant tables as images; type/class quantities were not reliably extracted. No quantities are guessed.","sourceIds":["S36","S37","S38"]},
+    {"id":"G02","topic":"Tomahawk delivery and deployment","affectedFields":["military.equipment[id=tomahawk].delivered","military.equipment[id=tomahawk].deployed"],"reason":"Procurement authorization/order is documented, but delivered missiles and operational deployment on 2026-12-26 were not verified.","sourceIds":["S31","S34"]},
+    {"id":"G03","topic":"Type 25 inventory and fielding","affectedFields":["military.jointAndCrossDomainStructures[id=type25_program].currentInventory","military.equipment[id=type25_equipment].quantity"],"reason":"Development completion on 2026-03-31 does not establish inventory, launcher count or deployment.","sourceIds":["S26","S27"]},
+    {"id":"G04","topic":"Current SDF personnel strength","affectedFields":["military.personnel.actualTotal","military.personnel.authorizedTotal"],"reason":"No current official total was verified for 2026-12-26. FY2023 recruitment and approximately 90% staffing are historical context only.","sourceIds":["S35"]},
+    {"id":"G05","topic":"Aerospace SDF renaming effective date","affectedFields":["military.branches[id=asdf].renaming.effectiveDate"],"reason":"The law passed on 2026-06-26 and official material said later in FY2026, but the December website still used Japan Air Self-Defense Force. No completed renaming date is asserted.","sourceIds":["S19","S20"]},
+    {"id":"G06","topic":"15th Division conversion","affectedFields":["military.jointAndCrossDomainStructures[id=15th_brigade].plannedConversion.completionDate"],"reason":"Conversion is planned; an official December page still identifies the formation as the 15th Brigade.","sourceIds":["S17","S24"]},
+    {"id":"G07","topic":"Current Maritime Transport Group inventory","affectedFields":["military.jointAndCrossDomainStructures[id=maritime_transport_group].currentTotalVessels"],"reason":"Two vessels were confirmed on 2025-10-09 and four were a target for end-FY2025, but completion of that target and the 2026-12-26 total were not verified.","sourceIds":["S15","S16"]},
+    {"id":"G08","topic":"Nuclear reactors operating on the cutoff date","affectedFields":["energy.nuclear.operatingOnCutoff"],"reason":"Fifteen cumulative restarts were reported on 2026-09-30; this does not identify how many reactors were simultaneously operating on 2026-12-26.","sourceIds":["S57"]},
+    {"id":"G09","topic":"Monthly population and current age shares","affectedFields":["demographics.monthlyPopulation2026_12_01"],"reason":"A specific official monthly release supporting a 2026-12-01 total was not verified. The census is used instead; the 2026 annual age report was not yet available.","sourceIds":["S50","S52"]},
+    {"id":"G10","topic":"Q4 2026 GDP","affectedFields":["economy.gdp.q4_2026"],"reason":"The quarter had not ended and its first preliminary release was due only on 2027-02-15. Q3 second preliminary is therefore the latest official quarter at the cutoff.","sourceIds":["S49"]},
+    {"id":"G11","topic":"External expenditure and force-estimate methodology","affectedFields":["military.externalExpenditureEstimate"],"reason":"SIPRI is an attributed external estimate with a calendar-year, open-source methodology and is not interchangeable with MOD budgets. IISS Military Balance 2026 was not used because no licensed table was verified.","sourceIds":["S63"]},
+    {"id":"G12","topic":"Coast Guard actual staffing, class-level inventory and ambiguous FY2027 figures","affectedFields":["coastGuard.actualTotalPersonnel","coastGuard.classLevelQuantities"],"reason":"The 14,889 figure is authorized strength, not verified actual personnel on 2026-12-26. Class-level quantities were not extracted. The FY2027 decision's 366 patrol vessels/craft and 104 aircraft are not used as the 2026-12-26 inventory because their reference date and category scope are ambiguous.","sourceIds":["S39","S40"]},
+    {"id":"G13","topic":"Latest electricity mix and FY2025 energy balance","affectedFields":["energy.primaryEnergyMix"],"reason":"FY2024 is the latest verified complete primary-energy mix used here. A separate electricity-output mix and FY2025 balance were not substituted without a directly verified table.","sourceIds":["S53","S55","S58"]}
+  ]
+}

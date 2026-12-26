@@ -1,0 +1,1695 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "title": "SOVEREIGN VECTOR: EARTH 2026",
+    "document_role": "Нормативная машинно-читаемая модель военной и космической систем",
+    "language": "ru",
+    "genre": "Пошаговая стратегия о суверенитете, сдерживании и научном престиже",
+    "player_fantasy": "Сохранить самостоятельность государства и создать космическое наследие, распределяя ограниченные директивы между безопасностью, дипломатией и наукой.",
+    "realism_policy": {
+      "military_abstraction": true,
+      "real_weapon_operational_instructions": false,
+      "real_weapon_vulnerabilities": false,
+      "tactical_weapon_control": false,
+      "civilian_targets": false,
+      "weapons_of_mass_destruction": false,
+      "visuals_are_results_not_simulation_inputs": true,
+      "research_values_directly_consumed_by_formulas": false
+    },
+    "companion_document": "design/war-space.md"
+  },
+  "design_pillars": [
+    "Готовность и снабжение важнее номинальной мощи.",
+    "Каждая операция имеет дипломатическую и экономическую цену.",
+    "Дипломатия является самостоятельной жизнеспособной стратегией.",
+    "Космическая надёжность покупается исследованиями, испытаниями и временем.",
+    "Неудача создаёт наследие и новый выбор, а не только потерю ресурсов.",
+    "Одинаковые входы и seed дают одинаковый результат до визуализации."
+  ],
+  "research_basis": {
+    "usage_rule": "Источники обосновывают качественные зависимости. Все CU, RP, вероятности, веса, износ, сроки и графические лимиты являются игровыми коэффициентами из game_balance и режимов.",
+    "sources": [
+      {
+        "id": "S1",
+        "publisher": "U.S. Government Accountability Office",
+        "title": "Military Readiness",
+        "url": "https://www.gao.gov/military-readiness",
+        "qualitative_use": [
+          "Mission-capable rate описывает доступность для выполнения задач.",
+          "Запасные части, квалифицированное обслуживание, усталость и задержки ремонта влияют на готовность."
+        ],
+        "not_inferred": "Никакие реальные показатели конкретных платформ не переносятся в вероятности игры."
+      },
+      {
+        "id": "S2",
+        "publisher": "United Nations",
+        "title": "Charter, Chapter VI, Article 33",
+        "url": "https://www.un.org/en/about-us/un-charter/chapter-6",
+        "qualitative_use": [
+          "Переговоры, посредничество, арбитраж и иные мирные средства являются содержательными дипломатическими действиями."
+        ],
+        "not_inferred": "Модель не выдаёт юридических заключений по реальным конфликтам."
+      },
+      {
+        "id": "S3",
+        "publisher": "NASA",
+        "title": "Systems Engineering Handbook, Rev 2",
+        "url": "https://www.nasa.gov/wp-content/uploads/2018/09/nasa_systems_engineering_handbook_0.pdf",
+        "qualitative_use": [
+          "Стоимость, сроки, риск и характеристики образуют взаимосвязанный компромисс.",
+          "Зрелость технологий, проверка и анализ надёжности влияют на успех миссии."
+        ],
+        "not_inferred": "Формулы надёжности игры не являются инженерной оценкой NASA."
+      },
+      {
+        "id": "S4",
+        "publisher": "NASA",
+        "title": "Moon Facts",
+        "url": "https://science.nasa.gov/moon/facts/",
+        "reference_facts": [
+          "Среднее расстояние от Земли: 384400 км.",
+          "Слабая атмосфера, экстремальные температуры и полярный водяной лёд создают разные задачи исследования среды."
+        ],
+        "qualitative_use": "Луна подходит для обучения игрока испытаниям, запускам и повторяемости."
+      },
+      {
+        "id": "S5",
+        "publisher": "NASA",
+        "title": "Mars Facts",
+        "url": "https://science.nasa.gov/mars/facts/",
+        "reference_facts": [
+          "Среднее расстояние от Солнца: 1,5 астрономической единицы.",
+          "Разреженная атмосфера, низкие температуры и длительные пылевые бури влияют на профиль миссии."
+        ],
+        "qualitative_use": "Марс повышает значение автономии, прибытия и долгосрочного планирования."
+      },
+      {
+        "id": "S6",
+        "publisher": "NASA",
+        "title": "Titan",
+        "url": "https://science.nasa.gov/saturn/moons/titan/",
+        "reference_facts": [
+          "Титан имеет плотную атмосферу и известный цикл жидких углеводородов на поверхности."
+        ],
+        "qualitative_use": "Титан получает отдельный научный и средовой профиль без моделирования реальной конструкции аппарата."
+      },
+      {
+        "id": "S7",
+        "publisher": "NASA",
+        "title": "Europa",
+        "url": "https://science.nasa.gov/jupiter/moons/europa/",
+        "reference_facts": [
+          "Существуют убедительные доказательства солёного подлёдного океана и научный интерес к потенциально пригодным для жизни средам."
+        ],
+        "qualitative_use": "Европа является финальной научной целью с высокими требованиями к защите и надёжности."
+      },
+      {
+        "id": "S8",
+        "publisher": "NASA",
+        "title": "Moon to Mars Architecture White Papers",
+        "url": "https://www.nasa.gov/wp-content/uploads/2024/01/acr23-white-papers-compiled-v10.pdf",
+        "qualitative_use": [
+          "Задержки и перерывы связи при дальних миссиях повышают потребность в автономии."
+        ],
+        "not_inferred": "Игровые тики перелёта не представляют реальные траектории или календарные сроки."
+      }
+    ]
+  },
+  "modes": {
+    "prototype": {
+      "ticks": 24,
+      "target_seconds_per_tick": 300,
+      "target_minutes_total": 120,
+      "factions": 2,
+      "terrestrial_theaters": 2,
+      "directives_per_faction_per_tick": 3,
+      "destination_sequence": [
+        "moon"
+      ],
+      "objective": "Завершить лунную науку и сохранить устойчивое государство."
+    },
+    "campaign": {
+      "ticks": 120,
+      "latest_final_arrival_tick": 134,
+      "factions": 2,
+      "directives_per_faction_per_tick": 3,
+      "destination_sequence": [
+        "moon",
+        "mars",
+        "titan",
+        "europa"
+      ],
+      "strict_destination_order": true,
+      "objective": "Последовательно завершить четыре научные программы и достичь достаточного наследия."
+    }
+  },
+  "state_schema": {
+    "game_state": {
+      "tick": "integer, 1..mode_ticks",
+      "seed": "integer",
+      "phase": "review|planning|locked|resolution|report|completed",
+      "active_event_id": "string|null",
+      "rng_cursor": "integer",
+      "outcome_log": "array<event_record>"
+    },
+    "faction_state": {
+      "treasury_cu": "number, старт 60",
+      "directives_remaining": "integer, 0..3",
+      "stability": "number, 0..1",
+      "legitimacy": "number, 0..1",
+      "sovereignty": "number, 0..1",
+      "escalation": "number, 0..100, общий кризисный трек копируется в пару отношений",
+      "relations": "number, -100..100",
+      "negotiation_progress": "number, 0..100",
+      "intelligence": "number, 0..1",
+      "science": "number, >=0",
+      "prestige": "number, 0..1",
+      "logistics_stock": "number, 0..60",
+      "logistics_capacity": "number, >=0",
+      "negative_treasury_streak": "integer, >=0",
+      "critical_escalation_streak": "integer, >=0",
+      "emergency_funding_acts_used": "array<integer>",
+      "force_packages": "array<force_package>",
+      "space_programs": "array<space_program>",
+      "launch_vehicle_inventory": "integer, 0..2"
+    },
+    "force_package": {
+      "id": "land|air|naval|space|cyber",
+      "base_capability": "number, >=0",
+      "capability_multiplier": "number, 1..1.2 в прототипе",
+      "readiness": "number, 0..1",
+      "supply_satisfaction": "number, 0..1",
+      "committed_theater": "continental|maritime|null",
+      "temporary_readiness_penalty": "number, 0..0.08",
+      "penalty_ticks_remaining": "integer, >=0",
+      "enhanced_operation_cooldown": "integer, >=0"
+    },
+    "space_program": {
+      "id": "string",
+      "destination": "moon|mars|titan|europa",
+      "phase": "concept|development|testing|vehicle_ready|launched|transit|arrival|science_complete|failed",
+      "development_rp": "number, >=0",
+      "development_required_rp": "number, >0",
+      "tests": "integer, 0..3",
+      "heritage": "integer, 0..3",
+      "rush": "integer, 0|1",
+      "vehicle_build_fraction": "number, 0..1",
+      "launch_tick": "integer|null",
+      "arrival_tick": "integer|null",
+      "failed_phase": "launch|transit|arrival|null",
+      "science_awarded": "number, >=0"
+    },
+    "research_tracks": {
+      "propulsion": "RP number, уровень вычисляется по порогам",
+      "reliability": "RP number",
+      "autonomy": "RP number",
+      "science_instruments": "RP number",
+      "environmental_protection": "RP number"
+    },
+    "event_record": {
+      "tick": "integer",
+      "phase": "string",
+      "inputs": "object",
+      "action_ids": "array<string>",
+      "rng_values": "array<number>",
+      "result": "object",
+      "primary_causes": "array<string>, максимум 3 для UI"
+    }
+  },
+  "initial_state": {
+    "faction": {
+      "treasury_cu": 60,
+      "directives_remaining": 3,
+      "stability": 0.7,
+      "legitimacy": 0.65,
+      "sovereignty": 0.7,
+      "relations": -10,
+      "negotiation_progress": 0,
+      "intelligence": 0.35,
+      "science": 0,
+      "prestige": 0,
+      "logistics_stock": 24,
+      "logistics_capacity": 10,
+      "launch_vehicle_inventory": 0,
+      "research_tracks_rp": {
+        "propulsion": 0,
+        "reliability": 0,
+        "autonomy": 20,
+        "science_instruments": 0,
+        "environmental_protection": 0
+      }
+    },
+    "shared_escalation": 25,
+    "force_packages": [
+      {
+        "id": "land",
+        "base_capability": 36,
+        "readiness": 0.7
+      },
+      {
+        "id": "air",
+        "base_capability": 28,
+        "readiness": 0.68
+      },
+      {
+        "id": "naval",
+        "base_capability": 26,
+        "readiness": 0.65
+      },
+      {
+        "id": "space",
+        "base_capability": 18,
+        "readiness": 0.72
+      },
+      {
+        "id": "cyber",
+        "base_capability": 16,
+        "readiness": 0.7
+      }
+    ],
+    "ai_uses_identical_initial_values": true
+  },
+  "force_classes": [
+    {
+      "id": "land",
+      "domain": "land",
+      "abstract_capabilities": [
+        "maneuver",
+        "protection",
+        "territorial_resilience"
+      ],
+      "role_weights": {
+        "continental": 1,
+        "maritime": 0.25
+      },
+      "visual_representatives": [
+        "abstract_armored_vehicle"
+      ]
+    },
+    {
+      "id": "air",
+      "domain": "air",
+      "abstract_capabilities": [
+        "multipurpose_aviation",
+        "air_defense"
+      ],
+      "role_weights": {
+        "continental": 0.6,
+        "maritime": 0.8
+      },
+      "visual_representatives": [
+        "abstract_aircraft"
+      ]
+    },
+    {
+      "id": "naval",
+      "domain": "naval",
+      "abstract_capabilities": [
+        "surface_capability",
+        "undersea_capability",
+        "maritime_logistics"
+      ],
+      "role_weights": {
+        "continental": 0.1,
+        "maritime": 1
+      },
+      "visual_representatives": [
+        "abstract_ship"
+      ]
+    },
+    {
+      "id": "space",
+      "domain": "space",
+      "abstract_capabilities": [
+        "sensing",
+        "communications",
+        "navigation_services"
+      ],
+      "role_weights": {
+        "continental": 0,
+        "maritime": 0
+      },
+      "support_only": true
+    },
+    {
+      "id": "cyber",
+      "domain": "cyber",
+      "abstract_capabilities": [
+        "network_resilience",
+        "data_protection",
+        "abstract_counteraction"
+      ],
+      "role_weights": {
+        "continental": 0,
+        "maritime": 0
+      },
+      "support_only": true,
+      "prohibited_detail": "Никаких методов, эксплойтов, целей или последовательностей реального кибервоздействия."
+    }
+  ],
+  "game_balance": {
+    "economy": {
+      "income_per_tick_cu": 10,
+      "base_upkeep_per_tick_cu": 7,
+      "negative_treasury_stability_penalty": 0.03,
+      "negative_treasury_defeat_ticks": 3,
+      "emergency_funding": {
+        "amount_cu": 12,
+        "directive_cost": 0,
+        "stability_delta": -0.04,
+        "legitimacy_delta": -0.02,
+        "uses_allowed": "one_per_act"
+      },
+      "prototype_reference": {
+        "space_path_actions": {
+          "development": 4,
+          "research": 4,
+          "tests": 2,
+          "vehicle_production": 2,
+          "launch": 1
+        },
+        "space_path_cost_cu": 58,
+        "base_available_before_actions_cu": 132,
+        "remaining_for_security_and_diplomacy_cu": 74
+      }
+    },
+    "readiness": {
+      "recovery_action_gain": 0.1,
+      "uncommitted_rest_gain": 0.02,
+      "automatic_recovery_cap": 0.9,
+      "shortage_penalty_multiplier": 0.05,
+      "event_disruption_max_per_tick": 0.08,
+      "replenishment_temporary_penalty": 0.08,
+      "replenishment_penalty_ticks": 2
+    },
+    "logistics": {
+      "stock_cap": 60,
+      "base_demand_per_tick": 6,
+      "operation_demand": 8,
+      "enhanced_operation_additional_demand": 4,
+      "minimum_effective_supply_multiplier": 0.15,
+      "reserve_action_stock_gain": 12,
+      "reserve_action_capacity_bonus": 2,
+      "reserve_capacity_duration_ticks": 2
+    },
+    "intelligence": {
+      "start": 0.35,
+      "minimum": 0.2,
+      "maximum_from_action": 0.85,
+      "analysis_gain": 0.15,
+      "decay_per_tick": 0.03,
+      "effective_power_base_multiplier": 0.8,
+      "effective_power_intelligence_weight": 0.2
+    },
+    "operations": {
+      "allowed_escalation_min": 60,
+      "allowed_escalation_max_exclusive": 80,
+      "max_primary_packages": 2,
+      "operation_cost_cu": 6,
+      "enhanced_posture_bonus": 0.1,
+      "enhanced_additional_escalation": 2,
+      "posture_delta_min": -0.2,
+      "posture_delta_max": 0.2,
+      "power_difference_scale": 30,
+      "intelligence_difference_weight": 0.5,
+      "margin_scale": 50,
+      "uniform_noise_min": -12,
+      "uniform_noise_max": 12,
+      "objective_defense_bonus_min": 0,
+      "objective_defense_bonus_max": 8,
+      "support_multiplier_cap": 0.25,
+      "space_readiness_support_weight": 0.1,
+      "cyber_readiness_support_weight": 0.1,
+      "intelligence_support_weight": 0.05,
+      "replenishment_base_capability_gain": 0.05,
+      "replenishment_base_capability_cap": 1.2,
+      "replenishment_cost_cu": 8,
+      "replenishment_stability_delta": -0.04,
+      "replenishment_escalation_delta": 6,
+      "objective_progress_range": [
+        -100,
+        100
+      ],
+      "outcomes": [
+        {
+          "id": "clear_success",
+          "margin_min_inclusive": 25,
+          "margin_max_exclusive": null,
+          "objective_delta": 20,
+          "own_readiness_wear": 0.04,
+          "opposing_readiness_wear": 0.14,
+          "escalation_delta": 8
+        },
+        {
+          "id": "success",
+          "margin_min_inclusive": 8,
+          "margin_max_exclusive": 25,
+          "objective_delta": 12,
+          "own_readiness_wear": 0.06,
+          "opposing_readiness_wear": 0.1,
+          "escalation_delta": 7
+        },
+        {
+          "id": "contested",
+          "margin_min_inclusive": -8,
+          "margin_max_exclusive": 8,
+          "objective_delta": 2,
+          "own_readiness_wear": 0.07,
+          "opposing_readiness_wear": 0.07,
+          "escalation_delta": 5
+        },
+        {
+          "id": "setback",
+          "margin_min_inclusive": -25,
+          "margin_max_exclusive": -8,
+          "objective_delta": -10,
+          "own_readiness_wear": 0.11,
+          "opposing_readiness_wear": 0.05,
+          "escalation_delta": 6
+        },
+        {
+          "id": "clear_setback",
+          "margin_min_inclusive": null,
+          "margin_max_exclusive": -25,
+          "objective_delta": -20,
+          "own_readiness_wear": 0.15,
+          "opposing_readiness_wear": 0.04,
+          "escalation_delta": 8
+        }
+      ]
+    },
+    "diplomacy": {
+      "bands": [
+        {
+          "id": "cooperation",
+          "min": 0,
+          "max_inclusive": 19,
+          "joint_science_cost_multiplier": 0.9
+        },
+        {
+          "id": "rivalry",
+          "min": 20,
+          "max_inclusive": 39
+        },
+        {
+          "id": "crisis",
+          "min": 40,
+          "max_inclusive": 59
+        },
+        {
+          "id": "limited_conflict",
+          "min": 60,
+          "max_inclusive": 79
+        },
+        {
+          "id": "uncontrolled_escalation",
+          "min": 80,
+          "max_inclusive": 94,
+          "stability_delta_per_tick": -0.04,
+          "legitimacy_delta_per_tick": -0.03,
+          "research_output_multiplier": 0.75,
+          "new_offensive_operations_allowed": false
+        },
+        {
+          "id": "strategic_collapse",
+          "min": 95,
+          "max_inclusive": 100,
+          "defeat_after_consecutive_ticks": 2
+        }
+      ],
+      "diplomatic_channel": {
+        "cost_cu": 2,
+        "relations_delta": 6,
+        "negotiation_progress_delta": 10,
+        "base_relief": 12,
+        "legitimacy_floor_weight": 0.5,
+        "legitimacy_variable_weight": 0.5
+      },
+      "mediation": {
+        "cost_cu": 4,
+        "cooldown_ticks": 4,
+        "negotiation_progress_delta": 8,
+        "relief_if_relations_nonnegative": 16,
+        "relief_otherwise": 8
+      },
+      "limited_agreement": {
+        "required_negotiation_progress": 20,
+        "escalation_relief": 20,
+        "operations_blocked_ticks": 3
+      },
+      "strategic_demonstration": {
+        "cost_cu": 4,
+        "allowed_escalation_min": 20,
+        "allowed_escalation_max_inclusive": 59,
+        "escalation_delta": 4,
+        "legitimacy_delta": -0.01
+      }
+    },
+    "space": {
+      "development_rp_per_action": 12,
+      "research_rp_per_action": 12,
+      "vehicle_build_fraction_per_action": 0.5,
+      "launch_vehicle_inventory_cap": 2,
+      "launch_slots_per_tick": 1,
+      "research_level_thresholds_rp": [
+        0,
+        20,
+        45,
+        75,
+        110
+      ],
+      "max_research_level": 4,
+      "max_tests_per_program": 3,
+      "max_heritage": 3,
+      "rush_development_steps_skipped": 1,
+      "rush_current_development_cost_multiplier": 1.25,
+      "launch": {
+        "base": 0.82,
+        "reliability_weight": 0.035,
+        "test_weight": 0.025,
+        "complexity_weight": -0.025,
+        "rush_weight": -0.08,
+        "min": 0.1,
+        "max": 0.98
+      },
+      "transit": {
+        "base": 0.92,
+        "complexity_weight": -0.035,
+        "autonomy_weight": 0.025,
+        "heritage_weight": 0.015,
+        "min": 0.1,
+        "max": 0.98
+      },
+      "arrival": {
+        "base": 0.68,
+        "reliability_weight": 0.045,
+        "test_weight": 0.04,
+        "complexity_weight": -0.045,
+        "environmental_protection_weight": 0.02,
+        "heritage_weight": 0.02,
+        "rush_weight": -0.1,
+        "min": 0.05,
+        "max": 0.97
+      },
+      "failure_rewards": {
+        "launch_failure_science_fraction": 0,
+        "transit_failure_science_fraction": 0.25,
+        "arrival_failure_science_fraction": 0.4,
+        "heritage_gain": 1
+      },
+      "science_instrument_gain_per_level": 0.1,
+      "prestige_gain_cap_per_mission": 0.25,
+      "prestige_science_divisor": 100,
+      "successful_science_legitimacy_gain": 0.03,
+      "prestige_legitimacy_multipliers": {
+        "escalation_below_60": 1,
+        "escalation_60_to_79": 0.6,
+        "escalation_80_plus": 0.25
+      },
+      "joint_mission": {
+        "cost_multiplier": 0.9,
+        "player_prestige_share": 0.7,
+        "partner_prestige_share": 0.3,
+        "required_escalation_max_inclusive": 19
+      },
+      "reference_probabilities": {
+        "calculation_status": "Аналитически проверено; это не статистика playtest и не реальная надёжность.",
+        "moon_balanced": {
+          "inputs": {
+            "reliability": 2,
+            "autonomy": 1,
+            "environmental_protection": 0,
+            "tests": 2,
+            "heritage": 0,
+            "complexity": 1,
+            "rush": 0
+          },
+          "launch": 0.915,
+          "transit": 0.91,
+          "arrival": 0.805,
+          "mission": 0.6703
+        },
+        "moon_assured": {
+          "inputs": {
+            "reliability": 2,
+            "autonomy": 1,
+            "environmental_protection": 0,
+            "tests": 3,
+            "heritage": 0,
+            "complexity": 1,
+            "rush": 0
+          },
+          "launch": 0.94,
+          "transit": 0.91,
+          "arrival": 0.845,
+          "mission": 0.7228
+        },
+        "mars_reference": {
+          "mission": 0.7903
+        },
+        "titan_reference": {
+          "mission": 0.7658
+        },
+        "europa_reference": {
+          "mission": 0.7249
+        }
+      }
+    },
+    "victory": {
+      "legacy_weights": {
+        "sovereignty": 0.3,
+        "stability": 0.2,
+        "legitimacy": 0.2,
+        "prestige": 0.3
+      },
+      "legacy_escalation_penalty": 0.15,
+      "immediate_defeat": {
+        "sovereignty_max": 0.05,
+        "stability_max": 0.05,
+        "legitimacy_max": 0.05,
+        "critical_escalation_min": 95,
+        "critical_escalation_ticks": 2,
+        "negative_treasury_ticks": 3
+      },
+      "prototype": {
+        "required_science_complete_destination": "moon",
+        "sovereignty_min": 0.35,
+        "stability_min": 0.3,
+        "escalation_max_exclusive": 80,
+        "legacy_score_min": 50,
+        "scientific_sovereignty_rating_min": 75,
+        "sustainable_course_rating_min": 50
+      },
+      "campaign": {
+        "required_destination_sequence": [
+          "moon",
+          "mars",
+          "titan",
+          "europa"
+        ],
+        "sovereignty_min": 0.4,
+        "stability_min": 0.3,
+        "escalation_max_exclusive": 80,
+        "legacy_score_min": 70,
+        "normal_evaluation_tick": 120,
+        "latest_final_arrival_tick": 134
+      }
+    }
+  },
+  "actions": [
+    {
+      "id": "recover_readiness",
+      "category": "military",
+      "directive_cost": 1,
+      "cu_cost": 4,
+      "target": "force_package",
+      "effects": {
+        "readiness_delta": 0.1
+      }
+    },
+    {
+      "id": "logistics_reserve",
+      "category": "logistics",
+      "directive_cost": 1,
+      "cu_cost": 5,
+      "effects": {
+        "logistics_stock_delta": 12,
+        "temporary_capacity_delta": 2,
+        "temporary_capacity_duration_ticks": 2
+      }
+    },
+    {
+      "id": "intelligence_analysis",
+      "category": "intelligence",
+      "directive_cost": 1,
+      "cu_cost": 2,
+      "effects": {
+        "intelligence_delta": 0.15,
+        "intelligence_cap": 0.85
+      }
+    },
+    {
+      "id": "force_replenishment",
+      "category": "military",
+      "directive_cost": 1,
+      "cu_cost": 8,
+      "target": "force_package",
+      "effects": {
+        "base_capability_delta_fraction": 0.05,
+        "capability_multiplier_cap": 1.2,
+        "stability_delta": -0.04,
+        "escalation_delta": 6,
+        "temporary_readiness_delta": -0.08,
+        "temporary_readiness_duration_ticks": 2
+      }
+    },
+    {
+      "id": "diplomatic_channel",
+      "category": "diplomacy",
+      "directive_cost": 1,
+      "cu_cost": 2,
+      "effects": {
+        "relations_delta": 6,
+        "negotiation_progress_delta": 10,
+        "escalation_relief_formula": "12 * (0.5 + 0.5 * legitimacy)"
+      }
+    },
+    {
+      "id": "mediation",
+      "category": "diplomacy",
+      "directive_cost": 1,
+      "cu_cost": 4,
+      "cooldown_ticks": 4,
+      "effects": {
+        "negotiation_progress_delta": 8,
+        "escalation_relief": "relations >= 0 ? 16 : 8"
+      }
+    },
+    {
+      "id": "limited_agreement",
+      "category": "diplomacy",
+      "directive_cost": 1,
+      "cu_cost": 0,
+      "requirements": {
+        "negotiation_progress_min": 20
+      },
+      "effects": {
+        "escalation_delta": -20,
+        "operations_blocked_ticks": 3,
+        "negotiation_progress_reset": 0
+      }
+    },
+    {
+      "id": "strategic_demonstration",
+      "category": "diplomacy_military",
+      "directive_cost": 1,
+      "cu_cost": 4,
+      "requirements": {
+        "escalation_min": 20,
+        "escalation_max_inclusive": 59
+      },
+      "effects": {
+        "escalation_delta": 4,
+        "legitimacy_delta": -0.01,
+        "deterrence_signal": true
+      }
+    },
+    {
+      "id": "limited_operation",
+      "category": "military",
+      "directive_cost": 1,
+      "cu_cost": 6,
+      "requirements": {
+        "escalation_min": 60,
+        "escalation_max_exclusive": 80,
+        "mandate_or_self_defense": true,
+        "operations_not_blocked": true,
+        "primary_packages_min": 1,
+        "primary_packages_max": 2
+      },
+      "target": "abstract_theater_objective",
+      "objective_types": [
+        "hold",
+        "restore_access",
+        "limit_pressure"
+      ],
+      "intensities": [
+        "restrained",
+        "enhanced"
+      ],
+      "prohibited_targets": [
+        "population",
+        "civilian_infrastructure",
+        "real_platform_vulnerability",
+        "weapons_of_mass_destruction"
+      ]
+    },
+    {
+      "id": "develop_program",
+      "category": "space",
+      "directive_cost": 1,
+      "cu_cost": 4,
+      "effects": {
+        "development_rp_delta": 12
+      },
+      "optional_rush": {
+        "development_steps_skipped": 1,
+        "current_cost_multiplier": 1.25,
+        "sets_program_rush": 1
+      }
+    },
+    {
+      "id": "research_track",
+      "category": "space",
+      "directive_cost": 1,
+      "cu_cost": 3,
+      "effects": {
+        "track_rp_delta": 12,
+        "uncontrolled_escalation_multiplier": 0.75
+      }
+    },
+    {
+      "id": "independent_test",
+      "category": "space",
+      "directive_cost": 1,
+      "cu_cost": 4,
+      "requirements": {
+        "program_tests_max_exclusive": 3
+      },
+      "effects": {
+        "program_tests_delta": 1
+      }
+    },
+    {
+      "id": "produce_launch_vehicle",
+      "category": "space",
+      "directive_cost": 1,
+      "cu_cost": 5,
+      "requirements": {
+        "launch_vehicle_inventory_max_exclusive": 2
+      },
+      "effects": {
+        "vehicle_build_fraction_delta": 0.5,
+        "completed_vehicle_at_fraction": 1
+      }
+    },
+    {
+      "id": "launch_mission",
+      "category": "space",
+      "directive_cost": 1,
+      "cu_cost": "destination.launch_cost_cu",
+      "requirements": {
+        "development_complete": true,
+        "launch_vehicle_inventory_min": 1,
+        "launch_window_open": true,
+        "launch_slot_available": true,
+        "destination_unlocked": true
+      },
+      "effects": {
+        "launch_vehicle_inventory_delta": -1,
+        "set_arrival_tick": "tick + destination.transit_ticks"
+      }
+    },
+    {
+      "id": "emergency_funding",
+      "category": "economy",
+      "directive_cost": 0,
+      "cu_cost": 0,
+      "requirements": {
+        "not_used_in_current_act": true
+      },
+      "effects": {
+        "treasury_cu_delta": 12,
+        "stability_delta": -0.04,
+        "legitimacy_delta": -0.02
+      }
+    }
+  ],
+  "formulas": {
+    "readiness_next": {
+      "expression": "clamp(readiness + recovery + rest - operation_wear - 0.05 * (1 - supply_satisfaction) - disruption, 0, 1)",
+      "automatic_recovery_cap": 0.9
+    },
+    "logistics_demand": {
+      "expression": "base_demand + sum(committed_operation_demand)"
+    },
+    "logistics_supply_satisfaction": {
+      "expression": "demand == 0 ? 1 : clamp((stock + capacity) / demand, 0, 1)"
+    },
+    "logistics_stock_next": {
+      "expression": "max(0, stock + capacity - demand)"
+    },
+    "effective_package_power": {
+      "expression": "base_capability * capability_multiplier * readiness * max(0.15, supply_satisfaction) * (0.80 + 0.20 * intelligence)"
+    },
+    "global_support_multiplier": {
+      "expression": "1 + min(0.25, 0.10 * space_readiness + 0.10 * cyber_readiness + 0.05 * intelligence)"
+    },
+    "operation_aggregate_power": {
+      "attack": "sum(effective_package_power * role_weight) * attacker_global_support_multiplier",
+      "defense": "sum(effective_package_power * role_weight) * defender_global_support_multiplier + objective_defense_bonus"
+    },
+    "operation_margin": {
+      "z": "(attack - defense) / 30 + 0.5 * (attacker_intelligence - defender_intelligence) + posture_delta",
+      "margin": "50 * tanh(z) + uniform_seeded(-12, 12)",
+      "forecast_policy": "Показывать low|contested|high по z до ролла; не выдавать ложную точную вероятность."
+    },
+    "escalation_next": {
+      "expression": "clamp(escalation + rival_pressure + operation_delta + incident_delta - diplomatic_relief - agreement_relief, 0, 100)"
+    },
+    "diplomatic_relief": {
+      "expression": "12 * (0.5 + 0.5 * legitimacy)"
+    },
+    "launch_probability": {
+      "expression": "clamp(0.82 + 0.035 * reliability_level + 0.025 * tests - 0.025 * complexity - 0.08 * rush, 0.10, 0.98)"
+    },
+    "transit_probability": {
+      "expression": "clamp(0.92 - 0.035 * complexity + 0.025 * autonomy_level + 0.015 * heritage, 0.10, 0.98)"
+    },
+    "arrival_probability": {
+      "expression": "clamp(0.68 + 0.045 * reliability_level + 0.04 * tests - 0.045 * complexity + 0.02 * environmental_level + 0.02 * heritage - 0.10 * rush, 0.05, 0.97)"
+    },
+    "mission_probability": {
+      "expression": "launch_probability * transit_probability * arrival_probability",
+      "roll_policy": "Отдельный seeded-ролл каждой фазы в фиксированном порядке."
+    },
+    "science_gain": {
+      "expression": "destination_base_science * (1 + 0.10 * science_instrument_level) * outcome_fraction"
+    },
+    "prestige_gain": {
+      "expression": "min(0.25, science_gain / 100) * legitimacy_multiplier"
+    },
+    "legacy_score": {
+      "expression": "100 * (0.30 * sovereignty + 0.20 * stability + 0.20 * legitimacy + 0.30 * prestige) - 0.15 * escalation"
+    },
+    "ai_utility": {
+      "expression": "goal_fit + risk_tolerance * expected_gain - escalation_aversion * escalation_delta - cost_pressure * cost"
+    }
+  },
+  "tick_pipeline": [
+    {
+      "order": 1,
+      "phase": "review",
+      "target_seconds": 30,
+      "operations": [
+        "Показать предупреждения, разведданные, обязательные расходы и окна запуска."
+      ]
+    },
+    {
+      "order": 2,
+      "phase": "planning",
+      "target_seconds": 150,
+      "operations": [
+        "Назначить до трёх директив.",
+        "Проверить требования и показать прогнозы."
+      ]
+    },
+    {
+      "order": 3,
+      "phase": "locked",
+      "target_seconds": 10,
+      "operations": [
+        "Одновременно зафиксировать действия ИИ.",
+        "Сохранить snapshot, seed и порядок действий."
+      ]
+    },
+    {
+      "order": 4,
+      "phase": "resolution",
+      "target_seconds": 45,
+      "ordered_steps": [
+        "income_and_upkeep",
+        "diplomacy",
+        "logistics",
+        "limited_operations",
+        "readiness_and_intelligence_decay",
+        "research_and_development",
+        "vehicle_production",
+        "launch",
+        "transit_and_arrival",
+        "single_major_event",
+        "normalized_state_clamps"
+      ]
+    },
+    {
+      "order": 5,
+      "phase": "report",
+      "target_seconds": 45,
+      "operations": [
+        "Проиграть пропускаемую визуализацию уже рассчитанных исходов.",
+        "Показать не более трёх главных причин."
+      ]
+    },
+    {
+      "order": 6,
+      "phase": "transition",
+      "target_seconds": 20,
+      "operations": [
+        "Проверить немедленное поражение.",
+        "На тике 24 или 120/134 проверить победу после arrival.",
+        "Сбросить директивы и подготовить следующий прогноз."
+      ]
+    }
+  ],
+  "space_destinations": [
+    {
+      "id": "moon",
+      "name_ru": "Луна",
+      "available_initially": true,
+      "requirements": {},
+      "complexity": 1,
+      "development_required_rp": 48,
+      "transit_ticks": 2,
+      "window_period_ticks": 4,
+      "prototype_windows": [
+        6,
+        10,
+        14,
+        18,
+        22
+      ],
+      "launch_cost_cu": 12,
+      "base_science": 25,
+      "research_source_ids": [
+        "S3",
+        "S4"
+      ],
+      "design_lesson": "Испытания, производство и повторяемость."
+    },
+    {
+      "id": "mars",
+      "name_ru": "Марс",
+      "requirements": {
+        "completed_destination": "moon",
+        "propulsion_level_min": 2,
+        "autonomy_level_min": 2
+      },
+      "complexity": 2,
+      "development_required_rp": 84,
+      "transit_ticks": 6,
+      "window_period_ticks": 8,
+      "launch_cost_cu": 22,
+      "base_science": 40,
+      "research_source_ids": [
+        "S3",
+        "S5",
+        "S8"
+      ],
+      "design_lesson": "Окна, автономия и длинное планирование."
+    },
+    {
+      "id": "titan",
+      "name_ru": "Титан",
+      "requirements": {
+        "completed_destination": "mars",
+        "propulsion_level_min": 3,
+        "autonomy_level_min": 3,
+        "science_instruments_level_min": 2
+      },
+      "complexity": 4,
+      "development_required_rp": 108,
+      "transit_ticks": 12,
+      "window_period_ticks": 12,
+      "launch_cost_cu": 34,
+      "base_science": 60,
+      "research_source_ids": [
+        "S3",
+        "S6"
+      ],
+      "design_lesson": "Дальняя автономная наука и особая среда."
+    },
+    {
+      "id": "europa",
+      "name_ru": "Европа",
+      "requirements": {
+        "completed_destination": "titan",
+        "reliability_level_min": 4,
+        "autonomy_level_min": 4,
+        "environmental_protection_level_min": 4
+      },
+      "complexity": 5,
+      "development_required_rp": 132,
+      "transit_ticks": 14,
+      "window_period_ticks": 12,
+      "launch_cost_cu": 42,
+      "base_science": 80,
+      "research_source_ids": [
+        "S3",
+        "S7",
+        "S8"
+      ],
+      "design_lesson": "Надёжность, защита и финальное наследие."
+    }
+  ],
+  "prototype_schedule": {
+    "acts": [
+      {
+        "id": 1,
+        "name": "Резерв",
+        "ticks": [
+          1,
+          6
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Трение",
+        "ticks": [
+          7,
+          12
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Цена",
+        "ticks": [
+          13,
+          18
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Наследие",
+        "ticks": [
+          19,
+          24
+        ]
+      }
+    ],
+    "major_crisis_ticks": [
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "major_crisis_warning_ticks_before": 1,
+    "max_major_events_per_tick": 1,
+    "timeline": [
+      {
+        "tick": 1,
+        "focus": "Ориентация, бюджет и начало лунной разработки."
+      },
+      {
+        "tick": 2,
+        "focus": "Готовность против исследований."
+      },
+      {
+        "tick": 3,
+        "focus": "Логистический резерв и выбор технологического направления."
+      },
+      {
+        "tick": 4,
+        "focus": "Первый инцидент и испытание программы.",
+        "major_crisis": true
+      },
+      {
+        "tick": 5,
+        "focus": "Производство или дополнительный национальный резерв."
+      },
+      {
+        "tick": 6,
+        "focus": "Первый рискованный запуск или спокойное усиление.",
+        "moon_window": true
+      },
+      {
+        "tick": 7,
+        "focus": "Снабжение после реакции соперника."
+      },
+      {
+        "tick": 8,
+        "focus": "Решение об ограниченной операции и второй кризис.",
+        "arrival_for_launch_tick": 6,
+        "major_crisis": true
+      },
+      {
+        "tick": 9,
+        "focus": "Восстановление против ускорения миссии."
+      },
+      {
+        "tick": 10,
+        "focus": "Вторая попытка или накопление бюджета.",
+        "moon_window": true
+      },
+      {
+        "tick": 11,
+        "focus": "Посредничество и подготовка следующего аппарата."
+      },
+      {
+        "tick": 12,
+        "focus": "Промежуточный курс и третий кризис.",
+        "arrival_for_launch_tick": 10,
+        "major_crisis": true
+      },
+      {
+        "tick": 13,
+        "focus": "Истощение и использование технологического наследия."
+      },
+      {
+        "tick": 14,
+        "focus": "Наука как ресурс переговоров.",
+        "moon_window": true
+      },
+      {
+        "tick": 15,
+        "focus": "Ограниченное соглашение или продолжение давления."
+      },
+      {
+        "tick": 16,
+        "focus": "Информационный сбой и четвёртый кризис.",
+        "arrival_for_launch_tick": 14,
+        "major_crisis": true
+      },
+      {
+        "tick": 17,
+        "focus": "Последнее большое восстановление и финальные испытания."
+      },
+      {
+        "tick": 18,
+        "focus": "Риск ради науки или сохранение ресурсов.",
+        "moon_window": true
+      },
+      {
+        "tick": 19,
+        "focus": "Перемирие и подготовка последней миссии."
+      },
+      {
+        "tick": 20,
+        "focus": "Бюджетный trade-off и пятый кризис.",
+        "arrival_for_launch_tick": 18,
+        "major_crisis": true
+      },
+      {
+        "tick": 21,
+        "focus": "Последняя уязвимость государства и проверка миссии."
+      },
+      {
+        "tick": 22,
+        "focus": "Последнее лунное окно.",
+        "moon_window": true
+      },
+      {
+        "tick": 23,
+        "focus": "Снижение эскалации и финальный перелёт."
+      },
+      {
+        "tick": 24,
+        "focus": "Прибытие последней миссии и итоговый подсчёт.",
+        "arrival_for_launch_tick": 22,
+        "evaluate_victory_after_arrival": true
+      }
+    ]
+  },
+  "event_deck": [
+    {
+      "id": "component_shortage",
+      "warning_ticks": 1,
+      "effect": "Выбранное производство носителя или восстановление группы дорожает на 2 CU.",
+      "counterplay": [
+        "logistics_reserve",
+        "delay_launch",
+        "diplomatic_exchange"
+      ]
+    },
+    {
+      "id": "fatigue_overload",
+      "warning_ticks": 1,
+      "effect": "Группы с готовностью ниже 0.45 не получают rest_gain в этом тике.",
+      "counterplay": [
+        "recover_readiness",
+        "reduce_activity"
+      ]
+    },
+    {
+      "id": "information_outage",
+      "warning_ticks": 1,
+      "effect": {
+        "intelligence_delta": -0.12,
+        "cyber_readiness_delta": -0.05,
+        "duration_ticks": 1
+      },
+      "counterplay": [
+        "intelligence_analysis",
+        "cyber_resilience"
+      ]
+    },
+    {
+      "id": "international_mission",
+      "warning_ticks": 2,
+      "effect": "Совместный запуск доступен при escalation <= 19; стоимость * 0.9, престиж 70/30.",
+      "counterplay": [
+        "diplomatic_channel",
+        "joint_mission"
+      ]
+    },
+    {
+      "id": "budget_debate",
+      "warning_ticks": 1,
+      "effect": "Выбор: treasury +8 CU и legitimacy -0.04 либо без изменений.",
+      "counterplay": [
+        "explicit_political_choice"
+      ]
+    },
+    {
+      "id": "theater_incident",
+      "warning_ticks": 1,
+      "effect": "Эскалация +6..+10, если не назначен diplomatic_channel.",
+      "counterplay": [
+        "diplomatic_channel",
+        "strategic_demonstration",
+        "accept_risk"
+      ]
+    }
+  ],
+  "ai_and_randomness": {
+    "ai": {
+      "same_actions_and_costs": true,
+      "same_information_rules": true,
+      "hidden_stat_bonuses": false,
+      "goals": [
+        "preserve_sovereignty",
+        "maintain_preferred_escalation_band",
+        "advance_space_program"
+      ],
+      "difficulty_changes": [
+        "quality_of_utility_estimates",
+        "risk_tolerance"
+      ]
+    },
+    "randomness": {
+      "seeded": true,
+      "operation_noise": "uniform(-12, 12)",
+      "space_roll_order": [
+        "launch",
+        "transit",
+        "arrival"
+      ],
+      "visual_frame_rate_affects_rng": false,
+      "animation_skip_affects_rng": false,
+      "language_affects_rng": false,
+      "save_record": [
+        "initial_snapshot",
+        "player_actions",
+        "ai_actions",
+        "seed",
+        "rng_cursor",
+        "formula_inputs",
+        "pre_visual_result",
+        "final_snapshot"
+      ]
+    }
+  },
+  "victory_and_defeat": {
+    "prototype_victory_all": [
+      "moon.science_complete == true",
+      "sovereignty >= 0.35",
+      "stability >= 0.30",
+      "escalation < 80",
+      "legacy_score >= 50"
+    ],
+    "campaign_victory_all": [
+      "moon.science_complete == true",
+      "mars.science_complete == true",
+      "titan.science_complete == true",
+      "europa.science_complete == true",
+      "sovereignty >= 0.40",
+      "stability >= 0.30",
+      "escalation < 80",
+      "legacy_score >= 70"
+    ],
+    "immediate_defeat_any": [
+      "sovereignty <= 0.05",
+      "stability <= 0.05",
+      "legitimacy <= 0.05",
+      "escalation >= 95 for 2 consecutive ticks",
+      "treasury < 0 after upkeep for 3 consecutive ticks"
+    ],
+    "time_defeat": {
+      "prototype": "Любое обязательное условие не выполнено после arrival тика 24.",
+      "campaign": "Европа не завершена к тику 134 либо другое обязательное условие не выполнено."
+    },
+    "rating_is_not_a_victory_substitute": true,
+    "military_dominance_replaces_space_objective": false
+  },
+  "visualization": {
+    "principle": "Показать уже рассчитанный результат; не давать тактического управления.",
+    "skippable": true,
+    "max_unskippable_seconds": 0,
+    "default_max_seconds_per_vignette": 3,
+    "event_actor_cap": 12,
+    "allowed_visuals": [
+      "abstract_aircraft",
+      "abstract_armored_vehicle",
+      "abstract_ship",
+      "abstract_rocket",
+      "sprite_explosion",
+      "orbit_or_landing_icon",
+      "telemetry_card"
+    ],
+    "forbidden_gameplay": [
+      "manual_weapon_aiming",
+      "real_trajectory_control",
+      "ballistics",
+      "armor_or_damage_models",
+      "destructible_environment",
+      "debris_gameplay_physics",
+      "real_cyber_attack_sequence"
+    ],
+    "accessibility": {
+      "color_redundant_with_shape_and_text": true,
+      "disable_flashes": true,
+      "disable_camera_shake": true,
+      "particle_intensity_setting": true,
+      "skip_all_vignettes": true
+    }
+  },
+  "graphics_budget": {
+    "reference_device": "Intel UHD 620 или сопоставимая встроенная графика",
+    "reference_system_ram_gb": 8,
+    "resolution": {
+      "width": 1280,
+      "height": 720
+    },
+    "target_fps": 30,
+    "preset": "low",
+    "guarantee_for_all_uhd_devices": false,
+    "frame_time_ms": {
+      "total_p95_max": 33.3,
+      "working_budget_max": 28,
+      "cpu_main_p95_max": 8,
+      "gpu_p95_max": 20
+    },
+    "draw_calls": {
+      "map_max": 250,
+      "event_max": 300
+    },
+    "visible_triangles": {
+      "map_max": 40000,
+      "event_max": 120000
+    },
+    "particles": {
+      "billboard_max": 256,
+      "typical_transparent_layers_max": 2
+    },
+    "loaded_texture_memory_mb_max": 256,
+    "process_memory_gb_max": 1.5,
+    "texture_atlas_sizes": [
+      1024,
+      2048
+    ],
+    "lighting": {
+      "directional_lights_max": 1,
+      "ambient": true,
+      "optional_shadow_map_size": 1024,
+      "realtime_point_shadows": false
+    },
+    "postprocessing": {
+      "fxaa_optional": true,
+      "ssao": false,
+      "ssr": false,
+      "volumetric_fog": false,
+      "motion_blur": false,
+      "mandatory_bloom": false
+    },
+    "gameplay_physics": false,
+    "skeletal_animation": false,
+    "loaded_event_scenes_max": 1,
+    "pool_event_objects": true,
+    "fallback_order": [
+      "disable_shadows",
+      "halve_particles",
+      "render_scale_to_0.7"
+    ],
+    "ui_text_native_resolution_under_dynamic_scaling": true,
+    "soak_acceptance": "10 минут, карта и не менее 20 событий; p95 <= 33.3 ms; память не растёт после повторов."
+  },
+  "telemetry": {
+    "metrics": [
+      "directives_by_category",
+      "first_launch_tick",
+      "retry_count",
+      "ticks_at_escalation_60_plus",
+      "ticks_at_escalation_80_plus",
+      "ticks_at_escalation_95_plus",
+      "victories_without_offensive_operations",
+      "victories_with_one_to_three_operations",
+      "unused_directives",
+      "defeat_causes",
+      "player_reported_understanding_of_defeat",
+      "frame_time_p95",
+      "process_memory_after_event_repeats"
+    ],
+    "initial_playtest_targets": {
+      "normal_difficulty_victory_rate": [
+        0.4,
+        0.65
+      ],
+      "unclear_economic_softlock_defeat_rate_max": 0.1,
+      "space_ignored_until_last_four_ticks_rate_max": 0.15,
+      "tick_minutes_target_median": 5,
+      "tick_minutes_acceptable_band": [
+        3,
+        7
+      ]
+    },
+    "status": "Проектные критерии; playtest ещё не проводился."
+  },
+  "acceptance_tests": {
+    "status": "not_run_design_acceptance",
+    "tests": [
+      {
+        "id": "M01",
+        "name": "Симметрия операций",
+        "procedure": "10000 seeded-пар равных сил и позиций.",
+        "pass": "Средний margin = 0±0.5; доли success или clear_success сторон различаются не более чем на 2 п.п.; contested составляет 55–75%."
+      },
+      {
+        "id": "M02",
+        "name": "Нулевая готовность",
+        "procedure": "Установить readiness = 0.",
+        "pass": "Эффективная мощь группы равна 0."
+      },
+      {
+        "id": "M03",
+        "name": "Нулевой спрос",
+        "procedure": "Установить logistics demand = 0.",
+        "pass": "supply_satisfaction = 1; нет NaN."
+      },
+      {
+        "id": "M04",
+        "name": "Дефицит логистики",
+        "procedure": "Снизить supply_satisfaction при прочих равных.",
+        "pass": "Мощь и следующая готовность не возрастают."
+      },
+      {
+        "id": "M05",
+        "name": "Границы состояния",
+        "procedure": "100 тиков экстремальных легальных действий.",
+        "pass": "Нет NaN, Infinity, отрицательных запасов и выхода нормализованных показателей за диапазоны."
+      },
+      {
+        "id": "S01",
+        "name": "Эталонная лунная надёжность",
+        "procedure": "Подставить moon_balanced и moon_assured.",
+        "pass": "P миссии соответственно 0.670±0.001 и 0.723±0.001."
+      },
+      {
+        "id": "S02",
+        "name": "Монотонность космических вложений",
+        "procedure": "По одному повышать reliability, tests, heritage, autonomy и environmental_protection.",
+        "pass": "Связанная вероятность фазы не уменьшается; полная вероятность не превышает минимум фаз."
+      },
+      {
+        "id": "S03",
+        "name": "Цена ускорения",
+        "procedure": "Сравнить rush 0 и 1.",
+        "pass": "Запуск и прибытие не улучшаются; стоимость ускоренной разработки выше."
+      },
+      {
+        "id": "S04",
+        "name": "Повтор после неудачи",
+        "procedure": "Отказ запуска на тике 6, достаточный бюджет, два производства.",
+        "pass": "Можно повторить не позднее окна 14; heritage увеличивается ровно на 1 и ограничен 3."
+      },
+      {
+        "id": "S05",
+        "name": "Последнее лунное окно",
+        "procedure": "Запустить на 22.",
+        "pass": "Arrival разрешается на 24 до victory evaluation."
+      },
+      {
+        "id": "E01",
+        "name": "Экономическая эталонная линия",
+        "procedure": "Суммировать 4 development, 4 research, 2 tests, 2 production, 1 moon launch.",
+        "pass": "58 CU; базовый бюджет 132 CU; остаётся 74 CU."
+      },
+      {
+        "id": "E02",
+        "name": "Мирная победа",
+        "procedure": "Сценарий без наступательных операций с достаточными космическими вложениями.",
+        "pass": "Существует легальная последовательность победы; обязательного боя нет."
+      },
+      {
+        "id": "E03",
+        "name": "Отсутствие soft-lock",
+        "procedure": "Нулевая казна и нулевая готовность.",
+        "pass": "Есть легальный ход, пропуск или emergency_funding; нет обязательного недоступного действия."
+      },
+      {
+        "id": "V01",
+        "name": "Обязательные условия победы",
+        "procedure": "Отдельно нарушить лунную науку, эскалацию и legacy_score.",
+        "pass": "Каждое нарушение исключает победу."
+      },
+      {
+        "id": "V02",
+        "name": "Два тика стратегического срыва",
+        "procedure": "Удержать escalation >=95 один тик, затем второй.",
+        "pass": "После первого поражения нет; после второго оно наступает."
+      },
+      {
+        "id": "C01",
+        "name": "Порядок кампании",
+        "procedure": "Пытаться открыть Mars, Titan и Europa без предшественников.",
+        "pass": "Все три программы заблокированы до соответствующей завершённой науки."
+      },
+      {
+        "id": "R01",
+        "name": "Детерминизм",
+        "procedure": "Повторить одинаковые snapshot, действия и seed с разными анимациями и fps.",
+        "pass": "Игровые журналы совпадают, исключая временные метки UI."
+      },
+      {
+        "id": "U01",
+        "name": "Понятность первого решения",
+        "procedure": "Новый игрок без внешней инструкции.",
+        "pass": "Первая директива назначена за 30 секунд; прогноз показывает цену и риск."
+      },
+      {
+        "id": "G01",
+        "name": "Intel UHD soak",
+        "procedure": "10 минут на референсе, не менее 20 событий, низкий пресет 720p.",
+        "pass": "p95 кадра <=33.3 ms, память не растёт после повторов, UI читаем."
+      }
+    ]
+  },
+  "production_scope": {
+    "greybox_first": [
+      "state_and_three_directives",
+      "logistics_and_one_operation",
+      "moon_mission",
+      "victory_defeat_restart",
+      "24_tick_loop"
+    ],
+    "second_pass": [
+      "equal_rules_ai",
+      "seed_and_reason_log",
+      "five_crisis_slots",
+      "limited_agreements",
+      "research_thresholds"
+    ],
+    "after_core_loop_proof": [
+      "event_vignettes",
+      "audio",
+      "accessibility",
+      "graphics_fallback"
+    ],
+    "after_two_hour_playtest": [
+      "120_tick_campaign",
+      "mars_titan_europa"
+    ],
+    "cut_or_deferred": [
+      "multiplayer",
+      "free_unit_maneuvering",
+      "city_building",
+      "real_countries_and_current_conflicts",
+      "weapons_of_mass_destruction",
+      "crewed_missions",
+      "detailed_orbital_mechanics",
+      "component_level_manufacturing",
+      "tactical_ai",
+      "human_casualty_simulation"
+    ],
+    "expansion_gate": "В greybox достижимы мирная и военная лунные победы, а каждое поражение объяснимо по журналу."
+  }
+}

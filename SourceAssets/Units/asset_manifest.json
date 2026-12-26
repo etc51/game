@@ -1,0 +1,88 @@
+{
+  "project": "SOVEREIGN VECTOR",
+  "art_direction": "Cold Steel / original generic game-class markers",
+  "third_party_pixels_in_final": false,
+  "max_png_dimension": 1024,
+  "files": [
+    {
+      "file": "jet.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        35,
+        16,
+        227,
+        239
+      ],
+      "bytes": 30634,
+      "sha256": "1a2ef23bd3b7ba0891772c8ca1ebe26ed0e34fad565ff64070dca71f8cc864e1"
+    },
+    {
+      "file": "tank.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        45,
+        12,
+        218,
+        228
+      ],
+      "bytes": 19168,
+      "sha256": "de4dee13cd4abb46e6bbac2b8a12420b99190ed408bd2a9f6e4ec09745d6e825"
+    },
+    {
+      "file": "ship.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        79,
+        14,
+        184,
+        242
+      ],
+      "bytes": 25253,
+      "sha256": "0271302bcd05a2d7223c0a5d6e3f5ea1425b7fe40271561f84112c5d88efbf10"
+    },
+    {
+      "file": "missile.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        89,
+        15,
+        175,
+        239
+      ],
+      "bytes": 14601,
+      "sha256": "c388c62d5336a914e17e716a0eec532931aa12d05f994974c09843d076c19e4b"
+    },
+    {
+      "file": "units_contact_sheet.png",
+      "size": [
+        1024,
+        720
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        720
+      ],
+      "bytes": 116968,
+      "sha256": "02191203ffdc3690aa04435eb1d930554ac4495dfd4fcc8eebe619230cf8d2f4"
+    }
+  ]
+}

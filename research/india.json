@@ -1,0 +1,1562 @@
+{
+  "country": "Индия",
+  "iso3": "IND",
+  "asOf": "2026-12-26",
+  "project": "SOVEREIGN VECTOR: EARTH 2026",
+  "methodology": {
+    "language": "ru",
+    "cutoffRule": "Учтены события и публикации не позднее 2026-12-26. Более поздние прогнозы отделены от состояния на дату среза.",
+    "evidenceClasses": [
+      "official",
+      "official_release_about_equipment",
+      "open_estimate",
+      "forecast",
+      "fictional",
+      "media_report"
+    ],
+    "quantityNullMeaning": "Нет проверяемого публичного количественного значения на дату среза; это не ноль.",
+    "inventoryRule": "Заказ, AoN, испытание, производство и фактическое наличие на вооружении не суммируются и не подменяют друг друга.",
+    "partyInclusionRule": "Все национальные партии по ECI; региональные партии — не менее 5 мест в Lok Sabha-2024 или руководство правительством штата/союзной территории на дату среза.",
+    "airEstimateBaseDate": "2025-10-01",
+    "knownLimitation": "Открытый инвентарь FlightGlobal/Cirium — независимая оценка, а не официальная ведомость ВС Индии."
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "publisher": "Ministry of Defence, Government of India",
+      "title": "Annual Reports",
+      "url": "https://www.mod.gov.in/annual-report",
+      "published": "2025-03-21",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S02",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Year End Review 2024: Ministry of Defence — Year of Reforms",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2089184",
+      "published": "2025-01-01",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S03",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Synergy of Armed Forces",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=154490&NoteId=154490&ModuleId=3",
+      "published": "2025-05-18",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S04",
+      "publisher": "Press Information Bureau, Government of India",
+      "title": "Cabinet approval to create the post of Chief of Defence Staff and Department of Military Affairs",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1597427",
+      "published": "2019-12-24",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S05",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Headquarters Integrated Defence Staff and tri-service organisations",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=1586838",
+      "published": "2019-10-01",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S06",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Defence Cyber Agency fully functional",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1742322",
+      "published": "2021-08-04",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S07",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Andaman and Nicobar Command",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2267569",
+      "published": "2026-06-01",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S08",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Land Warfare Doctrine",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2327474",
+      "published": "2026-10-23",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S09",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Defence Decade: capability and technology milestones",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273854",
+      "published": "2026-06-17",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S10",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Year End Review 2025: Ministry of Defence",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210154",
+      "published": "2025-12-31",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S11",
+      "publisher": "National Institute of Open Schooling, Government of India",
+      "title": "Indian Armed Forces: Army commands",
+      "url": "https://digital.nios.ac.in/content/374en/4.pdf",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S12",
+      "publisher": "Indian Navy",
+      "title": "Contact Us — Naval Commands",
+      "url": "https://indiannavy.gov.in/content/contact-us",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S13",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Indian Air Force commands",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2275812",
+      "published": "2026-06-20",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S14",
+      "publisher": "Indian Space Research Organisation / Department of Space",
+      "title": "Annual Report 2025–26",
+      "url": "https://www.isro.gov.in/media_isro/pdf/AnnualReport/Annual_Report_2025_26_Eng_29042026_Rev.pdf",
+      "published": "2026-04-29",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S15",
+      "publisher": "Indian Space Research Organisation / Department of Space",
+      "title": "Achievements of Department of Space 2026",
+      "url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S16",
+      "publisher": "Indian Space Research Organisation",
+      "title": "Spacecraft Missions",
+      "url": "https://www.isro.gov.in/SpacecraftMissions.html",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S17",
+      "publisher": "Indian Space Research Organisation",
+      "title": "Indian Space Situational Awareness Report 2025",
+      "url": "https://www.isro.gov.in/Indian_Space_Situational_Awareness_Report_2025.html",
+      "published": "2026-04-16",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S18",
+      "publisher": "Department of Space, Government of India",
+      "title": "Achievements during FY 2025–2026",
+      "url": "https://www.isro.gov.in/media_isro/pdf/Annexure_Achievements_during_FY_2025_2026.pdf",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S19",
+      "publisher": "FlightGlobal",
+      "title": "2026 World Air Forces directory",
+      "url": "https://www.flightglobal.com/defence/2025/11/2026-world-air-forces-directory/",
+      "published": "2025-11-13",
+      "accessed": "2026-12-26",
+      "sourceClass": "open_estimate"
+    },
+    {
+      "id": "S20",
+      "publisher": "Air Museums UK",
+      "title": "Air Forces of the World — open transcription of FlightGlobal 2026 data",
+      "url": "https://airmuseums.co.uk/numbers/air-forces-of-the-world",
+      "published": "2026-10-02",
+      "accessed": "2026-12-26",
+      "sourceClass": "open_estimate"
+    },
+    {
+      "id": "S21",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Final operational sortie and retirement ceremony of the MiG-21",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2171701",
+      "published": "2025-09-26",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_release_about_equipment"
+    },
+    {
+      "id": "S22",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Rafale in the Indian Air Force — official overview",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=154353&ModuleId=3&reg=3&lang=1",
+      "published": "2025-04-29",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_release_about_equipment"
+    },
+    {
+      "id": "S23",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Contract for 26 Rafale-M aircraft for the Indian Navy",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2124851&reg=48&lang=2",
+      "published": "2025-04-28",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_release_about_equipment"
+    },
+    {
+      "id": "S24",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Induction of K9 Vajra-T and M777 howitzers",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1552309",
+      "published": "2018-11-09",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_release_about_equipment"
+    },
+    {
+      "id": "S25",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Additional contract for K9 Vajra-T",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086514",
+      "published": "2024-12-20",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_release_about_equipment"
+    },
+    {
+      "id": "S26",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "DAC Acceptance of Necessity including additional S-400 systems",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246125&reg=3&lang=2",
+      "published": "2026-03-27",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_release_about_equipment"
+    },
+    {
+      "id": "S27",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Commissioning of INS Mahendragiri and Project 17A status",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283586",
+      "published": "2026-07-11",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_release_about_equipment"
+    },
+    {
+      "id": "S28",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Project 17A and INS Vindhyagiri construction status",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=159190&ModuleId=3&reg=48&lang=2",
+      "published": "2026-07-13",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_release_about_equipment"
+    },
+    {
+      "id": "S29",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Indian Navy destroyer and frigate classes and shipbuilding overview",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=156310&NoteId=156310&ModuleId=3&reg=3&lang=1",
+      "published": "2025-12-03",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_release_about_equipment"
+    },
+    {
+      "id": "S30",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "Commissioning of INS Arighaat",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2049870",
+      "published": "2024-08-29",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_release_about_equipment"
+    },
+    {
+      "id": "S31",
+      "publisher": "The Indian Express",
+      "title": "India inducts nuclear-powered ballistic missile submarine INS Aridhaman",
+      "url": "https://indianexpress.com/article/india/india-inducts-nuclear-powered-ballistic-missile-submarine-ins-aridhaman-10616916/",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "media_report"
+    },
+    {
+      "id": "S32",
+      "publisher": "Hindustan Times",
+      "title": "Indian Navy additions: INS Aridhaman and INS Taragiri",
+      "url": "https://www.hindustantimes.com/india-news/indian-navy-gets-two-big-additions-nuclear-ready-submarine-aridhaman-warship-taragiri-all-about-them-101775228605262.html",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "media_report"
+    },
+    {
+      "id": "S33",
+      "publisher": "Press Information Bureau, Ministry of Defence",
+      "title": "INS Vikrant and its air wing",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2182277&reg=48&lang=2",
+      "published": "2025-10-24",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_release_about_equipment"
+    },
+    {
+      "id": "S34",
+      "publisher": "Bulletin of the Atomic Scientists / Federation of American Scientists",
+      "title": "Indian nuclear weapons, 2026",
+      "url": "https://thebulletin.org/premium/2026-09/indian-nuclear-weapons-2026/",
+      "published": "2026-09-09",
+      "accessed": "2026-12-26",
+      "sourceClass": "open_estimate",
+      "doi": "https://doi.org/10.1080/00963402.2026.2718785"
+    },
+    {
+      "id": "S35",
+      "publisher": "Ministry of Statistics and Programme Implementation",
+      "title": "GDP Estimates for Q4 2025–26 and Provisional Estimates FY 2025–26",
+      "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1780655857536_5ac01869-ca4a-422d-b7a7-57b81da60932_Press_Note_on_GDP_Estimates_for_Q4_2025-26_and_PE_FY_2025-26_F.pdf",
+      "published": "2026-06-05",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S36",
+      "publisher": "Ministry of Statistics and Programme Implementation",
+      "title": "GDP Estimates for Q2 FY 2026–27",
+      "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf",
+      "published": "2026-11-30",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S37",
+      "publisher": "Reserve Bank of India",
+      "title": "Monetary Policy Statement, 4 December 2026",
+      "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
+      "published": "2026-12-04",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S38",
+      "publisher": "MoSPI eSankhyiki",
+      "title": "Consumer Price Index macro indicators",
+      "url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S39",
+      "publisher": "MoSPI / Technical Group on Population Projections",
+      "title": "Population projections and demographic indicators",
+      "url": "https://mospi.gov.in/sites/default/files/publication_reports/women-men22/PopulationStatistics22.pdf",
+      "published": "2020",
+      "accessed": "2026-12-26",
+      "sourceClass": "official_projection"
+    },
+    {
+      "id": "S40",
+      "publisher": "Ministry of Power, Government of India",
+      "title": "Weekly Power Bulletin, week ending 28 November 2026",
+      "url": "https://www.powermin.gov.in/static/uploads/2026/12/6684da86f52a7fda3e8ead61a91f1f2a.pdf",
+      "published": "2026-11-28",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S41",
+      "publisher": "Press Information Bureau, Department of Atomic Energy",
+      "title": "Nuclear power installed capacity and projects under implementation",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223250",
+      "published": "2026-02-04",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S42",
+      "publisher": "Petroleum Planning & Analysis Cell",
+      "title": "Monthly Report, March 2026",
+      "url": "https://ppac.gov.in/download.php?file=menu/1777520872_Final_202603_Monthly_Report_WebVersion.pdf",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S43",
+      "publisher": "Election Commission of India",
+      "title": "List of Political Parties",
+      "url": "https://www.eci.gov.in/list-of-political-parties",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S44",
+      "publisher": "Election Commission of India",
+      "title": "General Election to Lok Sabha 2024 — Statistical Reports",
+      "url": "https://www.eci.gov.in/general-election-to-loksabha-2024-statistical-reports",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S45",
+      "publisher": "The Hindu BusinessLine",
+      "title": "West Bengal, Kerala, Puducherry and Assam Assembly election results 2026",
+      "url": "https://www.thehindubusinessline.com/news/west-bengal-kerala-puducherry-assam-assembly-election-results-2026-live-upates-04-may/article70937081.ece",
+      "published": "2026-05-05",
+      "accessed": "2026-12-26",
+      "sourceClass": "media_report"
+    },
+    {
+      "id": "S46",
+      "publisher": "Election Commission of India",
+      "title": "General Election to the Legislative Assembly of Tamil Nadu 2026 — Detailed Results",
+      "url": "https://www.eci.gov.in/eci-backend/public/all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Tamil_Nadu_2026_2026/10-Detailed_Results_1778165153.pdf",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S47",
+      "publisher": "Election Commission of India",
+      "title": "West Bengal Assembly Election 2026 — Statistical Report portal",
+      "url": "https://www.eci.gov.in/statistical-report/ae/2026/27",
+      "published": "2026-10-15",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S48",
+      "publisher": "Election Commission of India",
+      "title": "Tamil Nadu Assembly Election 2026 — Statistical Report portal",
+      "url": "https://www.eci.gov.in/statistical-report/ae/2026/26",
+      "published": "2026-10-15",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S49",
+      "publisher": "Election Commission of India",
+      "title": "Assam Assembly Election 2026 — Statistical Report portal",
+      "url": "https://www.eci.gov.in/statistical-report/ae/2026/18",
+      "published": "2026-10-15",
+      "accessed": "2026-12-26",
+      "sourceClass": "official"
+    },
+    {
+      "id": "S50",
+      "publisher": "Encyclopaedia Britannica",
+      "title": "List of current Indian chief ministers",
+      "url": "https://www.britannica.com/topic/List-of-current-Indian-chief-ministers",
+      "published": "2025-11-11",
+      "accessed": "2026-12-26",
+      "sourceClass": "secondary_reference"
+    },
+    {
+      "id": "S51",
+      "publisher": "News18",
+      "title": "Mamata Loses Ground, Vijay Carves Out New Niche: 2026 and regional parties",
+      "url": "https://www.news18.com/india/mamata-loses-ground-vijay-carves-out-new-niche-why-2026-was-a-watershed-year-for-regional-parties-ws-klrt-10475319.html",
+      "published": "2026-12-21",
+      "accessed": "2026-12-26",
+      "sourceClass": "media_report"
+    },
+    {
+      "id": "S52",
+      "publisher": "The Indian Express",
+      "title": "Tamil Nadu and Puducherry by-election results, October 2026",
+      "url": "https://indianexpress.com/article/india/madurantakam-dharapuram-by-election-results-2026-live-updates-vijay-tvk-bypoll-tally-10912857/lite/",
+      "published": "2026-10-09",
+      "accessed": "2026-12-26",
+      "sourceClass": "media_report"
+    },
+    {
+      "id": "S53",
+      "publisher": "JobsMe current-affairs desk",
+      "title": "Current Chief Ministers and Governors of India 2026",
+      "url": "https://thejobsme.com/posts/static-gk/current-chief-ministers-governors-india",
+      "published": "2026-08-10",
+      "accessed": "2026-12-26",
+      "sourceClass": "secondary_reference_low_confidence"
+    },
+    {
+      "id": "S54",
+      "publisher": "Wikipedia",
+      "title": "Chief minister (India) — current list",
+      "url": "https://en.wikipedia.org/wiki/Chief_minister_(India)",
+      "published": null,
+      "accessed": "2026-12-26",
+      "sourceClass": "secondary_reference"
+    }
+  ],
+  "parties": [
+    {
+      "name": "Bharatiya Janata Party",
+      "abbreviation": "BJP",
+      "scope": "national",
+      "recognition": "national_party",
+      "lokSabha2024Seats": 240,
+      "inclusionReason": "Национальная партия ECI; 240 мест в Lok Sabha-2024.",
+      "governmentBase": ["Union Government — NDA", "Assam", "West Bengal", "другие правительства штатов NDA/BJP"],
+      "sourceIds": ["S43", "S44", "S45", "S51"]
+    },
+    {
+      "name": "Indian National Congress",
+      "abbreviation": "INC",
+      "scope": "national",
+      "recognition": "national_party",
+      "lokSabha2024Seats": 99,
+      "inclusionReason": "Национальная партия ECI; 99 мест в Lok Sabha-2024.",
+      "governmentBase": ["Kerala — UDF", "Karnataka", "Telangana", "Himachal Pradesh"],
+      "sourceIds": ["S43", "S44", "S45", "S54"]
+    },
+    {
+      "name": "Bahujan Samaj Party",
+      "abbreviation": "BSP",
+      "scope": "national",
+      "recognition": "national_party",
+      "lokSabha2024Seats": 0,
+      "inclusionReason": "Национальная партия ECI.",
+      "governmentBase": [],
+      "sourceIds": ["S43", "S44"]
+    },
+    {
+      "name": "Communist Party of India (Marxist)",
+      "abbreviation": "CPI(M)",
+      "scope": "national",
+      "recognition": "national_party",
+      "lokSabha2024Seats": 4,
+      "inclusionReason": "Национальная партия ECI.",
+      "governmentBase": [],
+      "sourceIds": ["S43", "S44", "S45"],
+      "verificationNote": "После победы UDF в Kerala в 2026 году не руководит правительством этого штата."
+    },
+    {
+      "name": "Aam Aadmi Party",
+      "abbreviation": "AAP",
+      "scope": "national",
+      "recognition": "national_party",
+      "lokSabha2024Seats": 3,
+      "inclusionReason": "Национальная партия ECI.",
+      "governmentBase": ["Punjab"],
+      "sourceIds": ["S43", "S44", "S50"]
+    },
+    {
+      "name": "National People's Party",
+      "abbreviation": "NPP",
+      "scope": "national",
+      "recognition": "national_party",
+      "lokSabha2024Seats": 0,
+      "inclusionReason": "Национальная партия ECI; руководит правительством Meghalaya.",
+      "governmentBase": ["Meghalaya — MDA"],
+      "sourceIds": ["S43", "S44", "S50"]
+    },
+    {
+      "name": "Samajwadi Party",
+      "abbreviation": "SP",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 37,
+      "inclusionReason": "Не менее 5 мест в Lok Sabha-2024.",
+      "governmentBase": [],
+      "sourceIds": ["S43", "S44"]
+    },
+    {
+      "name": "All India Trinamool Congress",
+      "abbreviation": "AITC / TMC",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 29,
+      "inclusionReason": "Не менее 5 мест в Lok Sabha-2024.",
+      "governmentBase": [],
+      "sourceIds": ["S43", "S44", "S45", "S51"],
+      "verificationNote": "После выборов 2026 года утратила руководство правительством West Bengal."
+    },
+    {
+      "name": "Dravida Munnetra Kazhagam",
+      "abbreviation": "DMK",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 22,
+      "inclusionReason": "Не менее 5 мест в Lok Sabha-2024.",
+      "governmentBase": [],
+      "sourceIds": ["S43", "S44", "S46", "S51"],
+      "verificationNote": "После выборов 2026 года не возглавляет правительство Tamil Nadu."
+    },
+    {
+      "name": "Telugu Desam Party",
+      "abbreviation": "TDP",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 16,
+      "inclusionReason": "Не менее 5 мест в Lok Sabha-2024.",
+      "governmentBase": ["Andhra Pradesh — NDA"],
+      "sourceIds": ["S43", "S44"]
+    },
+    {
+      "name": "Janata Dal (United)",
+      "abbreviation": "JD(U)",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 12,
+      "inclusionReason": "Не менее 5 мест в Lok Sabha-2024.",
+      "governmentBase": [],
+      "sourceIds": ["S43", "S44", "S54"],
+      "verificationNote": "В апреле 2026 года пост главного министра Bihar перешёл к BJP; включение партии опирается на мандаты Lok Sabha-2024."
+    },
+    {
+      "name": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+      "abbreviation": "SHS(UBT)",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 9,
+      "inclusionReason": "Не менее 5 мест в Lok Sabha-2024.",
+      "governmentBase": [],
+      "sourceIds": ["S43", "S44"]
+    },
+    {
+      "name": "Nationalist Congress Party (Sharadchandra Pawar)",
+      "abbreviation": "NCP(SP)",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 8,
+      "inclusionReason": "Не менее 5 мест в Lok Sabha-2024.",
+      "governmentBase": [],
+      "sourceIds": ["S43", "S44"]
+    },
+    {
+      "name": "Shiv Sena",
+      "abbreviation": "SHS",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 7,
+      "inclusionReason": "Не менее 5 мест в Lok Sabha-2024.",
+      "governmentBase": ["Maharashtra — Mahayuti; главный министр от BJP"],
+      "sourceIds": ["S43", "S44", "S50"]
+    },
+    {
+      "name": "Lok Janshakti Party (Ram Vilas)",
+      "abbreviation": "LJP(RV)",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 5,
+      "inclusionReason": "Пять мест в Lok Sabha-2024.",
+      "governmentBase": [],
+      "sourceIds": ["S43", "S44"]
+    },
+    {
+      "name": "Jammu & Kashmir National Conference",
+      "abbreviation": "JKNC",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 2,
+      "inclusionReason": "Возглавляет правительство Jammu and Kashmir.",
+      "governmentBase": ["Jammu and Kashmir — Omar Abdullah, с 2024-10-16"],
+      "sourceIds": ["S43", "S54"]
+    },
+    {
+      "name": "Jharkhand Mukti Morcha",
+      "abbreviation": "JMM",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 0,
+      "inclusionReason": "Возглавляет правительство Jharkhand.",
+      "governmentBase": ["Jharkhand — Hemant Soren, коалиционное правительство"],
+      "sourceIds": ["S43", "S54"]
+    },
+    {
+      "name": "Naga People's Front",
+      "abbreviation": "NPF",
+      "scope": "regional",
+      "recognition": "state_party_status_after_reported_merger_requires_ECI_recheck",
+      "lokSabha2024Seats": 0,
+      "inclusionReason": "Партия главного министра Nagaland Neiphiu Rio после сообщённого слияния NDPP с NPF в 2026 году.",
+      "governmentBase": ["Nagaland — Neiphiu Rio"],
+      "sourceIds": ["S43", "S50", "S53"],
+      "verificationNote": "Britannica на 2025-11-11 ещё называла партию главного министра NDPP; вторичная сводка 2026-08-10 сообщила о слиянии NDPP с NPF. Полное официальное уведомление ECI о последующем статусе не извлечено. NDPP поэтому не добавлена как заведомо отдельная действующая правящая партия."
+    },
+    {
+      "name": "Sikkim Krantikari Morcha",
+      "abbreviation": "SKM",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 0,
+      "inclusionReason": "Возглавляет правительство Sikkim.",
+      "governmentBase": ["Sikkim — Prem Singh Tamang"],
+      "sourceIds": ["S43", "S50"]
+    },
+    {
+      "name": "Zoram People's Movement",
+      "abbreviation": "ZPM",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 1,
+      "inclusionReason": "Возглавляет правительство Mizoram.",
+      "governmentBase": ["Mizoram — Lalduhoma"],
+      "sourceIds": ["S43", "S44", "S50"]
+    },
+    {
+      "name": "Tamilaga Vettri Kazhagam",
+      "abbreviation": "TVK",
+      "scope": "regional",
+      "recognition": "registered_party_recognition_status_not_reverified",
+      "lokSabha2024Seats": null,
+      "inclusionReason": "Возглавляет правительство Tamil Nadu после выборов 2026 года.",
+      "governmentBase": ["Tamil Nadu — C. Joseph Vijay, с 2026-05-10"],
+      "sourceIds": ["S46", "S48", "S51", "S52"],
+      "verificationNote": "Не участвовала как действующая парламентская партия в распределении мест Lok Sabha-2024; 108 мест относятся к Tamil Nadu Assembly-2026, а не к Lok Sabha."
+    },
+    {
+      "name": "All India N.R. Congress",
+      "abbreviation": "AINRC",
+      "scope": "regional",
+      "recognition": "state_party",
+      "lokSabha2024Seats": 0,
+      "inclusionReason": "Возглавляет правительство Puducherry после выборов 2026 года.",
+      "governmentBase": ["Puducherry — N. Rangasamy, NDA"],
+      "sourceIds": ["S43", "S45", "S51", "S52"],
+      "verificationNote": "AINRC получила 12 из 30 мест в Puducherry Assembly-2026; альянс NDA — 18 мест."
+    }
+  ],
+  "politicalElections2026": {
+    "West Bengal": {
+      "outcome": "BJP сформировала правительство; 207 мест по сводке The Hindu BusinessLine.",
+      "evidenceType": "media_report",
+      "sourceIds": ["S45", "S47", "S51"]
+    },
+    "Assam": {
+      "outcome": "BJP-led NDA сохранила власть; Himanta Biswa Sarma остался главным министром.",
+      "evidenceType": "media_report",
+      "sourceIds": ["S45", "S49"]
+    },
+    "Kerala": {
+      "outcome": "INC-led UDF победила; INC получила 63 места, V. D. Satheesan возглавил правительство.",
+      "evidenceType": "media_report",
+      "sourceIds": ["S45", "S54"]
+    },
+    "Tamil Nadu": {
+      "outcome": "TVK получила 108 мест и сформировала правительство при поддержке союзников.",
+      "evidenceType": "official_plus_media_report",
+      "sourceIds": ["S46", "S48", "S51", "S52"]
+    },
+    "Puducherry": {
+      "outcome": "AINRC-led NDA сохранила власть; AINRC получила 12 мест, NDA — 18 из 30.",
+      "evidenceType": "media_report",
+      "sourceIds": ["S45", "S51", "S52"]
+    },
+    "verificationNote": "Полные официальные сводные PDF по всем пяти выборам 2026 года не были извлечены; прямой запрос к страницам ECI возвращал HTTP 406. Не проводилась попытка обхода ограничения."
+  },
+  "military": {
+    "branches": [
+      {
+        "name": "Army",
+        "nameRu": "Сухопутные войска Индии",
+        "status": "active_service",
+        "components": ["Regular Army", "Territorial Army — компонент Army, не отдельный вид ВС"],
+        "commands": [
+          {"name": "Northern Command", "headquarters": "Udhampur"},
+          {"name": "Western Command", "headquarters": "Chandimandir"},
+          {"name": "Eastern Command", "headquarters": "Kolkata"},
+          {"name": "Central Command", "headquarters": "Lucknow"},
+          {"name": "Southern Command", "headquarters": "Pune"},
+          {"name": "South Western Command", "headquarters": "Jaipur"},
+          {"name": "Army Training Command", "headquarters": "Shimla"}
+        ],
+        "sourceIds": ["S01", "S08", "S11"]
+      },
+      {
+        "name": "Navy",
+        "nameRu": "Военно-морские силы Индии",
+        "status": "active_service",
+        "commands": [
+          {"name": "Western Naval Command", "headquarters": "Mumbai"},
+          {"name": "Eastern Naval Command", "headquarters": "Visakhapatnam"},
+          {"name": "Southern Naval Command", "headquarters": "Kochi"}
+        ],
+        "sourceIds": ["S01", "S10", "S12"]
+      },
+      {
+        "name": "Air Force",
+        "nameRu": "Военно-воздушные силы Индии",
+        "status": "active_service",
+        "commands": [
+          {"name": "Western Air Command", "headquarters": "New Delhi"},
+          {"name": "Eastern Air Command", "headquarters": "Shillong"},
+          {"name": "Central Air Command", "headquarters": "Prayagraj"},
+          {"name": "South Western Air Command", "headquarters": "Gandhinagar"},
+          {"name": "Southern Air Command", "headquarters": "Thiruvananthapuram"},
+          {"name": "Training Command", "headquarters": "Bengaluru"},
+          {"name": "Maintenance Command", "headquarters": "Nagpur"}
+        ],
+        "sourceIds": ["S01", "S13"]
+      }
+    ],
+    "jointStructure": [
+      {"name": "Chief of Defence Staff / Department of Military Affairs", "status": "established", "sourceIds": ["S04"]},
+      {"name": "Headquarters Integrated Defence Staff", "status": "established", "sourceIds": ["S05"]},
+      {"name": "Andaman and Nicobar Command", "status": "active_tri_service_command", "sourceIds": ["S07"]},
+      {"name": "Strategic Forces Command", "status": "active_tri_service_nuclear_delivery_management", "sourceIds": ["S01", "S34"]},
+      {"name": "Defence Cyber Agency", "status": "fully_functional_since_2021", "sourceIds": ["S06"]},
+      {"name": "Defence Space Agency", "status": "established", "sourceIds": ["S05", "S09"]},
+      {"name": "Armed Forces Special Operations Division", "status": "established", "sourceIds": ["S05"]},
+      {"name": "Defence Research and Development Organisation", "status": "research_and_development_not_a_service", "sourceIds": ["S01", "S09"]},
+      {"name": "Integrated Theatre Commands", "status": "reform_in_progress_not_assumed_fully_operational", "sourceIds": ["S02", "S03", "S10"]}
+    ],
+    "coastGuard": {
+      "name": "Indian Coast Guard",
+      "status": "separate_armed_force_under_Ministry_of_Defence_not_a_fourth_military_service_in_this_schema",
+      "fleetQuantity": null,
+      "sourceIds": ["S01"]
+    },
+    "equipment": [
+      {
+        "branch": "Army",
+        "category": "main_battle_tank",
+        "type": "T-72M1",
+        "quantity": null,
+        "unit": "vehicles",
+        "status": "in_service_type_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S08"],
+        "notes": "Тип включён без присвоения непроверенного парка."
+      },
+      {
+        "branch": "Army",
+        "category": "main_battle_tank",
+        "type": "T-90S / T-90 Bhishma",
+        "quantity": null,
+        "unit": "vehicles",
+        "status": "in_service_type_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S08"],
+        "notes": "Контракты и производство не преобразованы в текущий оперативный парк."
+      },
+      {
+        "branch": "Army",
+        "category": "main_battle_tank",
+        "type": "Arjun Mk1 / Mk1A",
+        "quantity": null,
+        "unit": "vehicles",
+        "status": "Mk1A_inducted_2021_total_fleet_not_publicly_verified",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S09"],
+        "notes": "Официально подтверждено введение Arjun Mk-IA в 2021 году; суммарное количество не выводится."
+      },
+      {
+        "branch": "Army",
+        "category": "infantry_fighting_vehicle",
+        "type": "BMP-2",
+        "quantity": null,
+        "unit": "vehicles",
+        "status": "in_service_type_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01"],
+        "notes": null
+      },
+      {
+        "branch": "Army",
+        "category": "self_propelled_howitzer",
+        "type": "K9 Vajra-T",
+        "quantity": null,
+        "unit": "howitzers",
+        "status": "in_service_additional_contract_signed_current_total_not_verified",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S24", "S25"],
+        "notes": "Первый контракт описывал 100 единиц: 10 импортированных в SKD и 90 преимущественно индийского производства. Дополнительный контракт 2024-12-20 — ₹7 628,70 crore; количество в найденном официальном фрагменте не раскрыто. Контрактные и фактически доступные единицы не сложены."
+      },
+      {
+        "branch": "Army",
+        "category": "towed_howitzer",
+        "type": "M777",
+        "quantity": null,
+        "unit": "howitzers",
+        "status": "inducted_2018_current_quantity_not_publicly_verified",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S24"],
+        "notes": "Официально подтверждено введение 2018-11-09; число 145 здесь не присвоено без отдельной актуальной проверки."
+      },
+      {
+        "branch": "Army",
+        "category": "towed_howitzer",
+        "type": "Dhanush",
+        "quantity": null,
+        "unit": "howitzers",
+        "status": "in_service_type_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S10"],
+        "notes": "Число 114 не использовано как подтверждённый текущий парк."
+      },
+      {
+        "branch": "Army",
+        "category": "multiple_rocket_launcher",
+        "type": "Pinaka",
+        "quantity": null,
+        "unit": "launchers",
+        "status": "in_service_type_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S09"],
+        "notes": null
+      },
+      {
+        "branch": "Army",
+        "category": "multiple_rocket_launcher",
+        "type": "Smerch",
+        "quantity": null,
+        "unit": "launchers",
+        "status": "in_service_type_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01"],
+        "notes": null
+      },
+      {
+        "branch": "Army",
+        "category": "surface_to_air_missile_system",
+        "type": "Akash",
+        "quantity": null,
+        "unit": "units",
+        "status": "in_service_type_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S10"],
+        "notes": "Единица измерения намеренно обобщена: публичные обзоры могут смешивать полки, батареи и пусковые установки."
+      },
+      {
+        "branch": "Army",
+        "category": "surface_to_air_missile_system",
+        "type": "Quick Reaction Surface-to-Air Missile (QRSAM)",
+        "quantity": null,
+        "unit": "units",
+        "status": "type_listed_operational_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S09"],
+        "notes": "Испытания и разрешения на закупку не засчитаны как единицы на вооружении."
+      },
+      {
+        "branch": "Army",
+        "category": "anti_tank_guided_missile",
+        "type": "Nag",
+        "quantity": null,
+        "unit": "missiles",
+        "status": "in_service_type_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S09"],
+        "notes": null
+      },
+      {
+        "branch": "Army",
+        "category": "helicopter",
+        "type": "Dhruv / Rudra / Prachand",
+        "quantity": null,
+        "unit": "aircraft",
+        "status": "types_in_service_aggregate_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S10"],
+        "notes": "Три разных типа не объединены в числовой парк."
+      },
+      {
+        "branch": "Army",
+        "category": "uncrewed_aerial_system",
+        "type": "Army UAS fleet — mixed types",
+        "quantity": null,
+        "unit": "aircraft",
+        "status": "heterogeneous_fleet_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S10"],
+        "notes": "Не создаётся искусственная сумма по разнотипным БПЛА."
+      },
+      {
+        "branch": "Navy",
+        "category": "aircraft_carrier",
+        "type": "INS Vikramaditya",
+        "quantity": 1,
+        "unit": "ship",
+        "status": "in_service_officially_named",
+        "evidenceType": "official",
+        "sourceIds": ["S10", "S29"],
+        "notes": "Один из двух действующих авианосцев."
+      },
+      {
+        "branch": "Navy",
+        "category": "aircraft_carrier",
+        "type": "INS Vikrant",
+        "quantity": 1,
+        "unit": "ship",
+        "status": "commissioned_2022-09-02",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S33"],
+        "notes": "Авиакрыло до 30 летательных аппаратов, включая MiG-29K/KUB, Ka-31, MH-60R и ALH; это вместимость, а не подтверждённая текущая загрузка."
+      },
+      {
+        "branch": "Navy",
+        "category": "frigate",
+        "type": "Project 17A / Nilgiri class",
+        "quantity": 6,
+        "unit": "commissioned_ships",
+        "status": "six_commissioned_by_2026-07-11_one_still_under_construction",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S27", "S28"],
+        "notes": "Введены Nilgiri, Udaygiri, Himgiri, Taragiri, Dunagiri и Mahendragiri. Vindhyagiri оставался в строительстве по публикации 2026-07-13; шесть не округлены до полной серии из семи."
+      },
+      {
+        "branch": "Navy",
+        "category": "destroyer",
+        "type": "Kolkata class",
+        "quantity": null,
+        "unit": "ships",
+        "status": "in_service_class_quantity_not_recomputed",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S29"],
+        "notes": null
+      },
+      {
+        "branch": "Navy",
+        "category": "destroyer",
+        "type": "Visakhapatnam class",
+        "quantity": null,
+        "unit": "ships",
+        "status": "in_service_class_quantity_not_recomputed",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S29"],
+        "notes": null
+      },
+      {
+        "branch": "Navy",
+        "category": "frigate",
+        "type": "Shivalik class",
+        "quantity": null,
+        "unit": "ships",
+        "status": "in_service_class_quantity_not_recomputed",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S29"],
+        "notes": null
+      },
+      {
+        "branch": "Navy",
+        "category": "diesel_electric_submarine",
+        "type": "Kalvari class",
+        "quantity": 6,
+        "unit": "submarines",
+        "status": "all_six_commissioned_after_INS_Vaghsheer",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S10"],
+        "notes": "Официальный годовой обзор подтверждает завершение введения всех шести лодок класса."
+      },
+      {
+        "branch": "Navy",
+        "category": "diesel_electric_submarine",
+        "type": "Sindhughosh class",
+        "quantity": null,
+        "unit": "submarines",
+        "status": "in_service_class_current_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S10"],
+        "notes": "Не использована арифметически противоречивая пресс-сводка по общему числу конвенциональных подлодок."
+      },
+      {
+        "branch": "Navy",
+        "category": "diesel_electric_submarine",
+        "type": "Shishumar class",
+        "quantity": null,
+        "unit": "submarines",
+        "status": "in_service_class_current_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S10"],
+        "notes": null
+      },
+      {
+        "branch": "Navy",
+        "category": "ballistic_missile_submarine",
+        "type": "INS Arihant",
+        "quantity": 1,
+        "unit": "submarine",
+        "status": "in_service_officially_named",
+        "evidenceType": "official",
+        "sourceIds": ["S30"],
+        "notes": "Количество относится к конкретному названному кораблю, не ко всему классу."
+      },
+      {
+        "branch": "Navy",
+        "category": "ballistic_missile_submarine",
+        "type": "INS Arighaat",
+        "quantity": 1,
+        "unit": "submarine",
+        "status": "commissioned_2024-08-29",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S30"],
+        "notes": null
+      },
+      {
+        "branch": "Navy",
+        "category": "ballistic_missile_submarine",
+        "type": "INS Aridhaman",
+        "quantity": 1,
+        "unit": "submarine",
+        "status": "reported_commissioned_2026-04-03_no_matching_official_release_found",
+        "evidenceType": "media_report",
+        "sourceIds": ["S31", "S32"],
+        "notes": "Подтверждено двумя авторитетными СМИ, но не отмечено как official: соответствующий официальный пресс-релиз не найден."
+      },
+      {
+        "branch": "Navy",
+        "category": "maritime_patrol_aircraft",
+        "type": "P-8I",
+        "quantity": null,
+        "unit": "aircraft",
+        "status": "in_service_type_quantity_not_publicly_verified",
+        "evidenceType": "official",
+        "sourceIds": ["S01", "S10"],
+        "notes": null
+      },
+      {
+        "branch": "Navy",
+        "category": "carrier_fighter",
+        "type": "MiG-29K / KUB",
+        "quantity": null,
+        "unit": "aircraft",
+        "status": "in_service_type_quantity_not_publicly_verified",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S33"],
+        "notes": null
+      },
+      {
+        "branch": "Navy",
+        "category": "helicopter",
+        "type": "MH-60R",
+        "quantity": null,
+        "unit": "aircraft",
+        "status": "in_service_type_quantity_not_publicly_verified",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S10", "S33"],
+        "notes": null
+      },
+      {
+        "branch": "Navy",
+        "category": "carrier_fighter",
+        "type": "Rafale-M",
+        "quantity": 26,
+        "unit": "aircraft_on_order",
+        "status": "ordered_2025-04-28_delivery_expected_to_complete_by_2030_not_current_inventory",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S23"],
+        "notes": "Заказ не включён в действующий морской авиапарк."
+      },
+      {
+        "branch": "Air Force",
+        "category": "total_military_aircraft_all_Indian_services",
+        "type": "Aggregate military aircraft inventory",
+        "quantity": 2183,
+        "unit": "aircraft",
+        "status": "open_inventory_estimate_base_2025-10-01",
+        "evidenceType": "open_estimate",
+        "sourceIds": ["S19", "S20"],
+        "notes": "Оценка FlightGlobal/Cirium по открытой транскрипции; охватывает военные ВС Индии, а не только IAF."
+      },
+      {
+        "branch": "Air Force",
+        "category": "combat_aircraft_aggregate",
+        "type": "Combat aircraft — all services in source taxonomy",
+        "quantity": 600,
+        "unit": "aircraft",
+        "status": "open_inventory_estimate_base_2025-10-01",
+        "evidenceType": "open_estimate",
+        "sourceIds": ["S19", "S20"],
+        "notes": "Не официальный индийский инвентарь."
+      },
+      {
+        "branch": "Air Force",
+        "category": "helicopter_aggregate",
+        "type": "Military helicopters — all services in source taxonomy",
+        "quantity": 894,
+        "unit": "aircraft",
+        "status": "open_inventory_estimate_base_2025-10-01",
+        "evidenceType": "open_estimate",
+        "sourceIds": ["S19", "S20"],
+        "notes": "Не официальный индийский инвентарь."
+      },
+      {
+        "branch": "Air Force",
+        "category": "fighter",
+        "type": "Su-30MKI",
+        "quantity": 265,
+        "unit": "aircraft",
+        "status": "open_inventory_estimate_base_2025-10-01",
+        "evidenceType": "open_estimate",
+        "sourceIds": ["S19", "S20"],
+        "notes": "Открытая оценка, не официальная ведомость IAF."
+      },
+      {
+        "branch": "Air Force",
+        "category": "fighter",
+        "type": "Rafale",
+        "quantity": 35,
+        "unit": "aircraft",
+        "status": "open_inventory_estimate_base_2025-10-01",
+        "evidenceType": "open_estimate",
+        "sourceIds": ["S19", "S20", "S22"],
+        "notes": "FlightGlobal/Cirium оценивали 35 активных; официальный контракт 2016 года — 36 самолётов. Контрактное и оценочное активное количество не смешаны."
+      },
+      {
+        "branch": "Air Force",
+        "category": "fighter",
+        "type": "MiG-29",
+        "quantity": 65,
+        "unit": "aircraft",
+        "status": "open_inventory_estimate_base_2025-10-01",
+        "evidenceType": "open_estimate",
+        "sourceIds": ["S19", "S20"],
+        "notes": "Открытая оценка."
+      },
+      {
+        "branch": "Air Force",
+        "category": "ground_attack_aircraft",
+        "type": "Jaguar M/S",
+        "quantity": 124,
+        "unit": "aircraft",
+        "status": "open_inventory_estimate_base_2025-10-01",
+        "evidenceType": "open_estimate",
+        "sourceIds": ["S19", "S20"],
+        "notes": "Открытая оценка."
+      },
+      {
+        "branch": "Air Force",
+        "category": "fighter",
+        "type": "MiG-21",
+        "quantity": 0,
+        "unit": "active_aircraft",
+        "status": "retired_final_operational_sortie_2025-09-26",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S21"],
+        "notes": "Ноль относится только к действующему парку после официального вывода; не означает отсутствие сохранённых или музейных машин."
+      },
+      {
+        "branch": "Air Force",
+        "category": "transport_aircraft",
+        "type": "C-295",
+        "quantity": null,
+        "unit": "aircraft",
+        "status": "two_squadrons_equipped_by_end_2025_current_total_not_verified",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S10"],
+        "notes": "Первый индийский C-295 ожидался в 2026 году; ожидание не засчитано как подтверждённая поставка."
+      },
+      {
+        "branch": "Air Force",
+        "category": "fighter",
+        "type": "Tejas Mk1A",
+        "quantity": 83,
+        "unit": "aircraft_approved_or_ordered",
+        "status": "approved_ordered_not_confirmed_current_inventory",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S09"],
+        "notes": "Число 83 относится к утверждению/заказу, а не к поставленным самолётам."
+      },
+      {
+        "branch": "Air Force",
+        "category": "surface_to_air_missile_system",
+        "type": "S-400 Triumf",
+        "quantity": null,
+        "unit": "operational_regiments",
+        "status": "in_service_but_number_of_delivered_operational_regiments_not_publicly_verified",
+        "evidenceType": "official_release_about_equipment",
+        "sourceIds": ["S10", "S26"],
+        "notes": "Обзор 2025 года подтверждает контракт на обслуживание и переговоры о поставках. DAC AoN 2026-03-27 на дополнительные S-400 — разрешение, не закупка и не поставка. Пять полностью поставленных дивизионов не утверждаются."
+      }
+    ],
+    "nuclearForces": {
+      "officialWarheadInventory": null,
+      "openEstimate": {
+        "plutoniumSufficientForWarheads": {"min": 140, "max": 225},
+        "assembledWarheadsPossibleUpTo": 190,
+        "evidenceType": "open_estimate",
+        "sourceIds": ["S34"],
+        "notes": "Оценка Nuclear Notebook, не официальное число правительства Индии."
+      },
+      "deliverySystems": [
+        {"type": "Prithvi-II", "quantity": null, "status": "listed_SFC_system_operational_readiness_not_verified", "sourceIds": ["S34"]},
+        {"type": "Agni-I", "quantity": null, "status": "listed_SFC_system_operational_readiness_not_verified", "sourceIds": ["S34"]},
+        {"type": "Agni-II", "quantity": null, "status": "listed_SFC_system_operational_readiness_not_verified", "sourceIds": ["S34"]},
+        {"type": "Agni-III", "quantity": null, "status": "listed_SFC_system_operational_readiness_not_verified", "sourceIds": ["S34"]},
+        {"type": "Agni-IV", "quantity": null, "status": "listed_system_operational_readiness_not_verified", "sourceIds": ["S34"]},
+        {"type": "Agni-V", "quantity": null, "status": "listed_system_operational_readiness_not_verified", "sourceIds": ["S34"]},
+        {"type": "Agni-P / Agni-Prime", "quantity": null, "status": "rail_mobile_launcher_tested_2025-09-24_inventory_not_verified", "sourceIds": ["S10", "S34"]},
+        {"type": "K-15 Sagarika", "quantity": null, "status": "sea_based_listed_system_readiness_not_verified", "sourceIds": ["S34"]},
+        {"type": "K-4", "quantity": null, "status": "sea_based_listed_system_readiness_not_verified", "sourceIds": ["S34"]}
+      ],
+      "technologyEventsNotInventory": [
+        {"event": "Mission Shakti ASAT test", "date": "2019-03-27", "sourceIds": ["S09"]},
+        {"event": "Mission Divyastra MIRV test", "date": "2024-03-11", "sourceIds": ["S09"]},
+        {"event": "Long-range hypersonic missile test, stated range above 1,500 km", "date": "2024-11-16", "sourceIds": ["S10"]},
+        {"event": "Scramjet test", "date": "2026-01-09", "sourceIds": ["S09"]}
+      ],
+      "notes": "BrahMos не маркируется целиком как ядерная система. Испытания Agni-P, гиперзвуковой ракеты и MIRV не засчитаны как запасы или оперативная готовность."
+    },
+    "space": {
+      "military": {
+        "organisations": ["Defence Space Agency", " Defence Space Agency-related tri-service integration", "Joint Military Space Doctrine — опубликована 2025-09-16"],
+        "sourceIds": ["S05", "S09", "S10"],
+        "notes": "Оборонные структуры отделены от гражданских Department of Space и ISRO."
+      },
+      "civil": {
+        "organisations": ["Department of Space", "ISRO", "NewSpace India Limited (NSIL)", "IN-SPACe"],
+        "centres": ["SDSC-SHAR", "LPSC", "HSFC", "IPRC", "ISTRAC", "MCF Hassan/Bhopal", "URSC", "VSSC", "SAC", "NRSC"],
+        "launchInfrastructure": "Две действующие площадки SHAR; SSLV complex планировался к концу 2026 года, завершение не утверждается.",
+        "spacecraftOperations": "MCF обслуживал 32 аппарата: 20 communication, 9 navigation и 3 meteorology.",
+        "navIC": {
+          "status": "PNT service restored with four satellites after NVS-03 became operational",
+          "nvs03Launch": "2026-10-30 — GSLV-F18",
+          "nvs03Operational": "2026-12-03",
+          "sourceIds": ["S15"]
+        },
+        "privateLaunchMilestone": "Первый орбитальный запуск частного Vikram-I Skyroot — 2026-07-18.",
+        "missionStatusNotes": ["NISAR operational", "PSLV-C61/EOS-09 failed — not counted as active", "PSLV-C62/ANVESHA failed — not counted as active"],
+        "productionNotLaunches": "NSIL/HAL-L&T: производство/контракты на 5 PSLV-XL и 15 SSLV; это не число состоявшихся запусков.",
+        "sourceIds": ["S14", "S15", "S16", "S17", "S18"]
+      }
+    }
+  },
+  "economy": {
+    "currency": "INR",
+    "gdp": {
+      "fiscalYear": "FY2025-26",
+      "baseYear": "2022-23",
+      "realGDP": {"value": 323.12, "unit": "lakh crore INR", "growthPercent": 7.7},
+      "nominalGDP": {"value": 346.36, "unit": "lakh crore INR", "growthPercent": 8.9},
+      "realGVA": {"value": 294.91, "unit": "lakh crore INR", "growthPercent": 7.9},
+      "nominalGVA": {"value": 314.87, "unit": "lakh crore INR"},
+      "unitNote": "1 lakh crore INR = 1 trillion INR.",
+      "evidenceType": "official",
+      "sourceIds": ["S35"]
+    },
+    "latestAvailableQuarter": {
+      "period": "Q2 FY2026-27",
+      "releaseDate": "2026-11-30",
+      "realGDP": {"value": 81.39, "unit": "lakh crore INR", "growthPercentYearOnYear": 7.9},
+      "firstHalfRealGDP": {"value": 162.75, "unit": "lakh crore INR", "growthPercentYearOnYear": 7.9},
+      "nextReleaseScheduled": "2027-02-26",
+      "evidenceType": "official",
+      "sourceIds": ["S36"],
+      "notes": "Q2 — последний опубликованный квартальный релиз на дату среза; Q3 ещё не наступил в данных."
+    },
+    "rbi": {
+      "asOf": "2026-12-04",
+      "policyRatesPercent": {"repo": 6.0, "SDF": 5.75, "MSF": 6.25, "bankRate": 6.25},
+      "observedInflation": {"october2026CPIPercent": 6.1, "october2026CorePercent": 4.5},
+      "forecastsFY2026_27": {"realGDPGrowthPercent": 7.5, "CPIInflationPercent": 5.3, "evidenceType": "forecast"},
+      "externalSector": {"currentAccountDeficitQ2PercentGDP": 2.0, "currentAccountDeficitH1PercentGDP": 1.4, "forexReservesUsdBillion": 699.4, "forexAsOf": "2026-11-27", "approximateImportCoverMonths": 10},
+      "indianCrudeBasketUsdPerBarrel": {"october2026": 119.9, "november2026": 93.3},
+      "sourceIds": ["S37"]
+    },
+    "inflation": {
+      "period": "2026-11",
+      "combinedCPIYearOnYearPercent": 6.17,
+      "base": "2024=100",
+      "evidenceType": "official",
+      "sourceIds": ["S38"]
+    },
+    "population": {
+      "year": 2026,
+      "basis": "Technical Group projection based on Census 2011, not a new census",
+      "totalMillion": 1425.908,
+      "ageGroupsMillion": {"0-14": 339.222, "15-59": 923.857, "60+": 162.829},
+      "ageSharesPercent": {"0-14": 23.8, "15-59": 64.8, "60+": 11.4},
+      "medianAgeYears": 30.27,
+      "dependencyRatioPercent": 54.3,
+      "evidenceType": "official_projection",
+      "sourceIds": ["S39"]
+    },
+    "energy": {
+      "installedCapacity": {
+        "asOf": "2026-11-28",
+        "totalGW": 563,
+        "nonFossilSharePercent": 55,
+        "nonFossilQualifier": "more_than",
+        "peakDemandGW": 235.12,
+        "peakDemandMetWithoutDeficit": true,
+        "sourceIds": ["S40"]
+      },
+      "instantaneousMixSnapshot": {
+        "asOfBulletin": "2026-11-28",
+        "totalGW": 240.4,
+        "shares": [
+          {"source": "coal_and_lignite", "GW": 148.5, "percent": 61.8},
+          {"source": "solar", "GW": 66.2, "percent": 27.5},
+          {"source": "nuclear", "GW": 6.3, "percent": 2.6},
+          {"source": "hydro", "GW": 7.0, "percent": 2.9},
+          {"source": "wind", "GW": 7.0, "percent": 2.9}
+        ],
+        "warning": "Моментальный срез мощности/генерации, не годовая выработка электроэнергии.",
+        "sourceIds": ["S40"]
+      },
+      "nuclearPower": {
+        "asOf": "2026-02-04",
+        "installedMW": 8780,
+        "excluded": "RAPS-1, 100 MW",
+        "underImplementationIncludingPFBRMW": 13600,
+        "target": "100 GWe by 2047 — policy target, not forecast used here",
+        "sourceIds": ["S41"]
+      }
+    },
+    "oil": {
+      "fiscalYear": "FY2025-26",
+      "crudeImportsMillionTonnes": 245.381,
+      "crudeImportsGrowthPercent": 0.9,
+      "opecSharePercent": 49.3,
+      "petroleumProductsProductionGrowthPercent": 0.4,
+      "petroleumProductsExportsMillionTonnes": 61.427,
+      "petroleumProductsExportsGrowthPercent": -5.6,
+      "importDependencePercent": null,
+      "sourceIds": ["S42"],
+      "notes": "Точный процент импортозависимости не установлен из извлечённого фрагмента и не вычисляется по косвенным данным."
+    },
+    "defenceBudget": {
+      "fiscalYear": "FY2025-26",
+      "amountLakhCroreINR": 6.81,
+      "evidenceType": "official",
+      "sourceIds": ["S09"],
+      "notes": "В индийской записи ₹6,81 lakh crore; в десятичном представлении 6.81 lakh crore = ₹6.81 trillion."
+    }
+  },
+  "scenarioHooks": [
+    {
+      "id": "H01",
+      "title": "Кризис в коридоре Силигури",
+      "fictional": true,
+      "notForecast": true,
+      "premise": "Условная диверсия и кибератаки нарушают дорожно-железнодорожную связность Siliguri Corridor одновременно с локальным пограничным инцидентом.",
+      "gameplayDimensions": ["перераспределение Army Northern/Eastern Commands", "защита логистики", "ограниченное время на эскалационные решения"],
+      "basedOnSourceIds": ["S06", "S08", "S11"]
+    },
+    {
+      "id": "H02",
+      "title": "Эскалация после нового трансграничного удара",
+      "fictional": true,
+      "notForecast": true,
+      "premise": "После вымышленного трансграничного удара игрок управляет ограниченным ответом, сигналами сдерживания и риском перехода к более широкому ракетному кризису.",
+      "gameplayDimensions": ["разведка и атрибуция", "диапазон ответа", "ядерная сигнализация без автоматической эскалации"],
+      "basedOnSourceIds": ["S08", "S19", "S21", "S34"]
+    },
+    {
+      "id": "H03",
+      "title": "NavIC, космическая обстановка и частные запуски под давлением",
+      "fictional": true,
+      "notForecast": true,
+      "premise": "Вымышленное сочетание помех PNT, опасного сближения на орбите и срочного частного запуска заставляет выбирать между восстановлением сервиса, SSA и разгрузкой гражданской инфраструктуры.",
+      "gameplayDimensions": ["четырехспутниковая уязвимость NavIC", "координация ISRO/IN-SPACe/NSIL", "военно-гражданское разделение полномочий"],
+      "basedOnSourceIds": ["S14", "S15", "S17", "S18"]
+    },
+    {
+      "id": "H04",
+      "title": "Морская блокада у Малаккского пролива и Андаманских островов",
+      "fictional": true,
+      "notForecast": true,
+      "premise": "Условный противник пытается перекрыть подходы к Malacca Strait; Индия использует Andaman and Nicobar Command, флот и энергетические резервы для сохранения торговли.",
+      "gameplayDimensions": ["совместное командование", "эскорты и подводная угроза", "нефтяной импорт и страхование"],
+      "basedOnSourceIds": ["S07", "S27", "S30", "S40", "S42"]
+    },
+    {
+      "id": "H05",
+      "title": "Коалиционный кризис BJP–TVK–региональных партий",
+      "fictional": true,
+      "notForecast": true,
+      "premise": "Вымышленный спор о распределении портфелей и финансировании штатов раскалывает рабочую коалицию; TVK и региональные партии становятся самостоятельными центрами торга.",
+      "gameplayDimensions": ["парламентская арифметика", "союзники в штатах", "цена компромисса и риск досрочного политического кризиса"],
+      "basedOnSourceIds": ["S43", "S44", "S45", "S51"]
+    },
+    {
+      "id": "H06",
+      "title": "El Niño, нефтяной шок и ужесточение RBI",
+      "fictional": true,
+      "notForecast": true,
+      "premise": "Условный El Niño ухудшает урожай, нефть резко дорожает, RBI ужесточает политику, а энергосистема вынуждена балансировать пиковый спрос, уголь и быстрорастущую солнечную генерацию.",
+      "gameplayDimensions": ["инфляция и ставка", "валютные резервы и текущий счёт", "дефицит мощности и топливная логистика"],
+      "basedOnSourceIds": ["S37", "S38", "S40", "S42"]
+    }
+  ],
+  "researchGaps": [
+    {
+      "id": "G01",
+      "topic": "Перепись населения",
+      "description": "Новая перепись не использована: демография на 2026 год — проекция Technical Group на базе Census 2011.",
+      "sourceIds": ["S39"]
+    },
+    {
+      "id": "G02",
+      "topic": "Официальные количества военной техники",
+      "description": "Полной актуальной официальной ведомости по танкам, БМП, артиллерии, ПВО, вертолётам, UAS, кораблям и авиации нет; null не означает ноль. Проверяемая таблица IISS Military Balance 2026 по Индии не найдена, числа IISS не присваивались.",
+      "sourceIds": ["S01", "S19", "S20"]
+    },
+    {
+      "id": "G03",
+      "topic": "S-400",
+      "description": "Не подтверждено число полностью поставленных и оперативных дивизионов. Дополнительный DAC AoN 2026-03-27 нельзя считать закупкой или поставкой.",
+      "sourceIds": ["S10", "S26"]
+    },
+    {
+      "id": "G04",
+      "topic": "Ядерные силы",
+      "description": "Число ракет и боеголовок, боекомплектование и оперативная готовность остаются непроверенными. Диапазоны FAS/Bulletin — открытая оценка, не официальный инвентарь.",
+      "sourceIds": ["S34"]
+    },
+    {
+      "id": "G05",
+      "topic": "Integrated Theatre Commands",
+      "description": "Точный институциональный статус реформы ITC на 2026-12-26 требует отдельной проверки; в данных не предполагается полностью завершённая театрализация.",
+      "sourceIds": ["S02", "S03", "S10"]
+    },
+    {
+      "id": "G06",
+      "topic": "Indian Coast Guard",
+      "description": "Полный актуальный состав флота и авиации Coast Guard не сверен; структура не включена как четвёртый вид ВС.",
+      "sourceIds": ["S01"]
+    },
+    {
+      "id": "G07",
+      "topic": "Выборы 2026 года",
+      "description": "Не извлечены полные официальные сводные PDF по всем пяти выборам 2026 года; ECI возвращал HTTP 406 на прямые запросы. Часть итогов опирается на авторитетные СМИ и доступный Tamil Nadu detailed-results PDF.",
+      "sourceIds": ["S45", "S46", "S47", "S48", "S49", "S51"]
+    },
+    {
+      "id": "G08",
+      "topic": "NDPP–NPF",
+      "description": "Сообщённое слияние NDPP с NPF в 2026 году и последующий официальный статус партии требуют подтверждения полным уведомлением ECI; использованная вторичная сводка имеет низкую надёжность.",
+      "sourceIds": ["S43", "S50", "S53"]
+    },
+    {
+      "id": "G09",
+      "topic": "Нефтяная импортозависимость",
+      "description": "Точный процент импортозависимости от импорта сырой нефти не установлен; значение оставлено null вместо расчёта по несопоставимым величинам.",
+      "sourceIds": ["S42"]
+    },
+    {
+      "id": "G10",
+      "topic": "INS Aridhaman",
+      "description": "Введение 2026-04-03 подтверждено Indian Express и Hindustan Times, но соответствующий официальный пресс-релиз не найден.",
+      "sourceIds": ["S31", "S32"]
+    },
+    {
+      "id": "G11",
+      "topic": "Авиационный срез",
+      "description": "PDF FlightGlobal напрямую не извлечён; количественные значения получены из открытой вторичной транскрипции с базой 2025-10-01 и могут отличаться от состояния на 2026-12-26.",
+      "sourceIds": ["S19", "S20"]
+    }
+  ]
+}

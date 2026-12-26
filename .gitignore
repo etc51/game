@@ -1,0 +1,39 @@
+# Unity project
+SovereignVector/[Ll]ibrary/
+SovereignVector/[Tt]emp/
+SovereignVector/[Oo]bj/
+SovereignVector/[Bb]uild/
+SovereignVector/[Bb]uilds/
+SovereignVector/[Ll]ogs/
+SovereignVector/[Uu]ser[Ss]ettings/
+SovereignVector/[Mm]emoryCaptures/
+SovereignVector/.vs/
+SovereignVector/.idea/
+SovereignVector/.vscode/
+SovereignVector/*.csproj
+SovereignVector/*.sln
+SovereignVector/*.user
+SovereignVector/*.pidb
+SovereignVector/*.booproj
+SovereignVector/*.svd
+SovereignVector/*.pdb
+SovereignVector/*.mdb
+SovereignVector/*.opendb
+SovereignVector/*.VC.db
+SovereignVector/Assets/AssetStoreTools*
+
+# Crash reports and generated QA
+sysinfo.txt
+*.stackdump
+*.dmp
+QA/Runs/
+playtest-*/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python helpers
+__pycache__/
+*.pyc

@@ -1,0 +1,1042 @@
+{
+  "country": {
+    "officialName": "República Federativa do Brasil",
+    "officialNameRu": "Федеративная Республика Бразилия",
+    "commonName": "Brasil",
+    "capital": "Brasília",
+    "government": {
+      "system": "Федеративная президентская конституционная республика",
+      "president": {
+        "name": "Luiz Inácio Lula da Silva",
+        "statusAsOf": "Действующий президент текущего срока; переизбран 25 октября 2026 года, новый срок начинается в 2027 году",
+        "sourceIds": ["S18"]
+      },
+      "election2026": {
+        "secondRoundDate": "2026-10-25",
+        "winner": "Luiz Inácio Lula da Silva",
+        "winnerVotes": 64256232,
+        "winnerVoteSharePct": 51.79,
+        "runnerUp": "Flávio Bolsonaro",
+        "runnerUpVotes": 59826041,
+        "runnerUpVoteSharePct": 48.21,
+        "turnoutApprox": 128200000,
+        "abstentionPct": 19.2,
+        "sourceIds": ["S18"]
+      },
+      "legislature": {
+        "chamberOfDeputiesSeats": 513,
+        "senateSeats": 81,
+        "senateSeatsRenewed2026": 54,
+        "registeredPartiesBefore2026Election": 30,
+        "electedChamberTermStarts": "2027-02-01",
+        "seatCaveat": "Партийные значения в parties относятся к избранному в 2026 году составу, а не к палате, действовавшей на 2026-12-26.",
+        "sourceIds": ["S19", "S20", "S21", "S22"]
+      },
+      "governorsElected2026ByParty": [
+        {"abbreviation": "PL", "governorships": 6},
+        {"abbreviation": "PSD", "governorships": 5},
+        {"abbreviation": "PP", "governorships": 4},
+        {"abbreviation": "PT", "governorships": 4},
+        {"abbreviation": "Republicanos", "governorships": 4},
+        {"abbreviation": "PSDB", "governorships": 2},
+        {"abbreviation": "MDB", "governorships": 1},
+        {"abbreviation": "Podemos", "governorships": 1}
+      ],
+      "governorsCaveat": "Избранные губернаторы вступают в полномочия в 2027 году; сумма по источнику равна 27.",
+      "governorsSourceIds": ["S23"]
+    },
+    "geography": {
+      "areaKm2": 8509360.85,
+      "areaReferenceYear": 2025,
+      "sourceIds": ["S25"]
+    },
+    "demographics": {
+      "populationEstimate": 214211951,
+      "populationReferenceDate": "2026-07-01",
+      "annualGrowth2025To2026Pct": 0.37,
+      "census2022Population": 203080756,
+      "census2022DensityPerKm2": 23.86,
+      "regionalPopulationShares2026Pct": {
+        "Sudeste": 41.6,
+        "Nordeste": 26.8,
+        "Sul": 14.7,
+        "Norte": 8.8,
+        "CentroOeste": 8.1
+      },
+      "stateCapitals": {
+        "combinedPopulation": 49400000,
+        "combinedPopulationApproximate": true,
+        "shareOfNationalPopulationPct": 23.1
+      },
+      "largestSpecifiedCities": [
+        {"name": "São Paulo", "population": 11911337},
+        {"name": "Rio de Janeiro", "population": 6731133},
+        {"name": "Brasília", "population": 3009996}
+      ],
+      "illiteracy2025Pct": 4.9,
+      "sourceIds": ["S24", "S25", "S26"]
+    }
+  },
+  "iso3": "BRA",
+  "asOf": "2026-12-26",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Livro Branco de Defesa Nacional — Decreto nº 12.725",
+      "publisher": "Ministério da Defesa do Brasil",
+      "url": "https://www.gov.br/defesa/pt-br/acesso-a-informacao/governanca/governanca-do-setor-de-defesa/decreto-no-12-725-de-18-de-novembro-de-2025-dou_lbdn.pdf",
+      "publishedAt": "2025-11-18",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_doctrine"
+    },
+    {
+      "id": "S02",
+      "title": "Revista A Defesa 2026",
+      "publisher": "Ministério da Defesa do Brasil",
+      "url": "https://www.gov.br/defesa/pt-br/acesso-a-informacao/publicacoes/revista-a-defesa/revista_a_defesa_2026-digital_compressed-1.pdf",
+      "publishedAt": "2026-09-14",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_publication"
+    },
+    {
+      "id": "S03",
+      "title": "MD31-M-07 — Doutrina Militar de Defesa Cibernética, 2ª edição",
+      "publisher": "Estado-Maior Conjunto das Forças Armadas",
+      "url": "https://www.gov.br/defesa/pt-br/assuntos/estado-maior-conjunto-das-forcas-armadas/doutrina-militar/publicacoes-1/publicacoes/MD31M07DoutrinaMilitardeDefesaCiberntica2Edio2023.pdf",
+      "publishedAt": "2023-10-25",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_doctrine"
+    },
+    {
+      "id": "S04",
+      "title": "MD20-S-01 — Programa Estratégico de Sistemas Espaciais, 2ª edição",
+      "publisher": "Estado-Maior Conjunto das Forças Armadas",
+      "url": "https://www.gov.br/defesa/pt-br/assuntos/estado-maior-conjunto-das-forcas-armadas/doutrina-militar/publicacoes-1/publicacoes/md20-s-01-programa-estrategico-de-sistemas-espaciais-pese-2a-ed-2025.pdf",
+      "publishedAt": "2025-10-14",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_doctrine"
+    },
+    {
+      "id": "S05",
+      "title": "Brazil seeks 6% defence spending boost for 2026",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/industry/brazil-seeks-6-defence-spending-boost-for-2026",
+      "publishedAt": "2025-09-26",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "specialist_media"
+    },
+    {
+      "id": "S06",
+      "title": "Programas Estratégicos do Exército Brasileiro: benefícios e avanços na Defesa Nacional",
+      "publisher": "Exército Brasileiro",
+      "url": "https://www.eb.mil.br/web/noticias/w/programas-estrategicos-do-exercito-brasileiro-beneficios-e-avancos-na-defesa-nacional",
+      "publishedAt": "2024-12-04",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_news"
+    },
+    {
+      "id": "S07",
+      "title": "Portaria EME/C Ex nº 874",
+      "publisher": "Exército Brasileiro",
+      "url": "https://www.sgex.eb.mil.br/sg8/006_outras_publicacoes/01_diretrizes/04_estado-maior_do_exercito/port_n_874_eme_23set2022.html",
+      "publishedAt": "2022-09-23",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_plan"
+    },
+    {
+      "id": "S08",
+      "title": "O desafio futuro dos carros de combate do Exército Brasileiro",
+      "publisher": "Tecnologia & Defesa",
+      "url": "https://tecnodefesa.com.br/o-desafio-futuro-dos-carros-de-combate-do-exercito-brasileiro/",
+      "publishedAt": "2024-08-30",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "open_source_estimate"
+    },
+    {
+      "id": "S09",
+      "title": "Anuário Estatístico do Exército 2026",
+      "publisher": "Exército Brasileiro",
+      "url": "https://dcem.eb.mil.br/wp-content/uploads/2026/05/AnEEx-2026.pdf",
+      "publishedAt": "2026-05-02",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_statistics",
+      "note": "Таблицы резерва не были надёжно извлечены; численность резерва не заполнялась."
+    },
+    {
+      "id": "S10",
+      "title": "Relatório de Gestão da Marinha 2024",
+      "publisher": "Marinha do Brasil",
+      "url": "https://assets.marinha.mil.br/sites/default/files/relatorio-de-gestao-2024.pdf",
+      "publishedAt": null,
+      "snapshotDate": "2024-12-31",
+      "dateType": "reporting_year_end",
+      "accessedAt": "2026-12-26",
+      "type": "official_report"
+    },
+    {
+      "id": "S11",
+      "title": "Brazilian and U.S. Navies Conduct Bilateral Maritime Engagement in Atlantic Ocean",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4490243/brazilian-and-us-navies-conduct-bilateral-maritime-engagement-in-atlantic-ocean/",
+      "publishedAt": "2026-05-15",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_news"
+    },
+    {
+      "id": "S12",
+      "title": "Brazilian Navy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Brazilian_Navy",
+      "publishedAt": null,
+      "snapshotDate": "2026-12-26",
+      "dateType": "access_snapshot",
+      "accessedAt": "2026-12-26",
+      "type": "open_source_estimate",
+      "confidence": "low_to_medium"
+    },
+    {
+      "id": "S13",
+      "title": "Relatório de Gestão 2025 da Marinha",
+      "publisher": "Marinha do Brasil",
+      "url": "https://www.marinha.mil.br/relatorio-de-gestao-2025",
+      "publishedAt": "2026-03-31",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_report",
+      "note": "Проверенные страницы 125–128 касались SAR и гражданско-социальных операций, а не численности личного состава."
+    },
+    {
+      "id": "S14",
+      "title": "Aeronaves",
+      "publisher": "Força Aérea Brasileira",
+      "url": "https://www.fab.mil.br/aeronaves/",
+      "publishedAt": null,
+      "snapshotDate": "2026-04-27",
+      "dateType": "catalog_update_in_search_record",
+      "accessedAt": "2026-12-26",
+      "type": "official_catalog"
+    },
+    {
+      "id": "S15",
+      "title": "2026 World Air Forces directory",
+      "publisher": "FlightGlobal / Cirium",
+      "url": "https://www.flightglobal.com/defence/2025/11/2026-world-air-forces-directory/",
+      "publishedAt": "2025-11-13",
+      "snapshotDate": "2025-10-01",
+      "dateType": "fleet_data_cutoff",
+      "accessedAt": "2026-12-26",
+      "type": "specialist_directory"
+    },
+    {
+      "id": "S16",
+      "title": "Brazilian Air Force",
+      "publisher": "AeroCorner",
+      "url": "https://aerocorner.com/blog/brazilian-air-force/",
+      "publishedAt": "2026-10-13",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "open_source_compilation"
+    },
+    {
+      "id": "S17",
+      "title": "2027 World Air Forces directory",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/defence/2026/11/2027-world-air-forces-directory/",
+      "publishedAt": "2026-11-10",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "specialist_directory",
+      "note": "Более новый источник идентифицирован, но полная таблица Бразилии не извлечена."
+    },
+    {
+      "id": "S18",
+      "title": "Presidente do TSE anuncia reeleição de Lula e faz balanço do 2º turno das eleições 2026",
+      "publisher": "Tribunal Superior Eleitoral",
+      "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/presidente-do-tse-anuncia-reeleicao-de-lula-e-faz-balanco-do-2o-turno-das-eleicoes-2026",
+      "publishedAt": "2026-10-26",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_election_result"
+    },
+    {
+      "id": "S19",
+      "title": "Confira quais cargos estarão em disputa nas eleições 2026",
+      "publisher": "Tribunal Superior Eleitoral",
+      "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Janeiro/confira-quais-cargos-estarao-em-disputa-nas-eleicoes-2026",
+      "publishedAt": "2026-01-07",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_election_information"
+    },
+    {
+      "id": "S20",
+      "title": "PL sai na frente na eleição da Câmara dos Deputados, com 121 eleitos",
+      "publisher": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1309192-pl-sai-na-frente-na-eleicao-da-camara-dos-deputados-com-121-eleitos",
+      "publishedAt": "2026-10-05",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_election_result"
+    },
+    {
+      "id": "S21",
+      "title": "Câmara: PL obtém a maior bancada; federação PT/PCdoB/PV é a segunda força",
+      "publisher": "Senado Federal / TV Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/10/05/camara-pl-obtem-a-maior-bancada-federacao-pt-pcdob-pv-e-a-segunda-forca",
+      "publishedAt": "2026-10-05",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_election_result"
+    },
+    {
+      "id": "S22",
+      "title": "Saiba como ficou a divisão por partido entre os eleitos da Câmara dos Deputados",
+      "publisher": "CBN / Globo",
+      "url": "https://cbn.globo.com/google/amp/coberturas/eleicoes-2026/noticia/2026/10/05/saiba-como-ficou-a-divisao-por-partido-entre-os-eleitos-da-camara-dos-deputados.ghtml",
+      "publishedAt": "2026-10-05",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "media_election_compilation",
+      "note": "В тексте PRD однажды сокращён как PR; в данных использовано каноническое PRD."
+    },
+    {
+      "id": "S23",
+      "title": "PL terá seis governadores a partir de 2027; PT ficará com quatro",
+      "publisher": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1313746-pl-tera-seis-governadores-a-partir-de-2027-pt-ficara-com-quatro",
+      "publishedAt": "2026-10-26",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_election_result"
+    },
+    {
+      "id": "S24",
+      "title": "População estimada do país chega a 214,2 milhões de pessoas em 2026",
+      "publisher": "IBGE",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47878-populacao-estimada-do-pais-chega-a-214-2-milhoes-de-pessoas-em-2026",
+      "publishedAt": "2026-08-28",
+      "snapshotDate": "2026-07-01",
+      "dateType": "population_reference_date",
+      "accessedAt": "2026-12-26",
+      "type": "official_statistics"
+    },
+    {
+      "id": "S25",
+      "title": "Cidades e Estados — Brasil",
+      "publisher": "IBGE",
+      "url": "https://www.ibge.gov.br/cidades-e-estados",
+      "publishedAt": null,
+      "snapshotDate": "2026-12-26",
+      "dateType": "access_snapshot",
+      "accessedAt": "2026-12-26",
+      "type": "official_statistics"
+    },
+    {
+      "id": "S26",
+      "title": "Indicadores",
+      "publisher": "IBGE",
+      "url": "https://www.ibge.gov.br/indicadores",
+      "publishedAt": null,
+      "snapshotDate": "2026-12-26",
+      "dateType": "access_snapshot",
+      "accessedAt": "2026-12-26",
+      "type": "official_statistics"
+    },
+    {
+      "id": "S27",
+      "title": "Focus — Relatório de Mercado R20261218",
+      "publisher": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/content/focus/focus/R20261218.pdf",
+      "publishedAt": "2026-12-18",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_market_forecast"
+    },
+    {
+      "id": "S28",
+      "title": "PIB cresce 2,3% em 2025 e fecha o ano em R$ 12,7 trilhões",
+      "publisher": "IBGE",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/45968-pib-cresce-2-3-em-2025-e-fecha-o-ano-em-r-12-7-trilhoes",
+      "publishedAt": "2026-03-03",
+      "snapshotDate": "2025-12-31",
+      "dateType": "reporting_year_end",
+      "accessedAt": "2026-12-26",
+      "type": "official_statistics"
+    },
+    {
+      "id": "S29",
+      "title": "EPE publica o Relatório Síntese do Balanço Energético Nacional 2026",
+      "publisher": "Empresa de Pesquisa Energética",
+      "url": "https://www.epe.gov.br/pt/imprensa/noticias/epe-publica-o-relatorio-sintese-do-balanco-energetico-nacional-2026",
+      "publishedAt": "2026-06-03",
+      "snapshotDate": "2025-12-31",
+      "dateType": "base_year_end",
+      "accessedAt": "2026-12-26",
+      "type": "official_statistics",
+      "reportPdf": "https://www.epe.gov.br/sites-pt/publicacoes-dados-abertos/publicacoes/PublicacoesArquivos/publicacao-975/topico-847/BEN_S%C3%ADntese_2026_PT.pdf"
+    },
+    {
+      "id": "S30",
+      "title": "Governo Federal institui Sistema de Satélites de Defesa e Comunicações Estratégicas",
+      "publisher": "Agência Espacial Brasileira",
+      "url": "https://www.gov.br/aeb/pt-br/assuntos/noticias/governo-federal-institui-sistema-de-satelites-de-defesa-e-comunicacoes-estrategicas",
+      "publishedAt": "2026-11-17",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_news"
+    },
+    {
+      "id": "S31",
+      "title": "Campanha de testes do foguete sul-coreano SEBIT é concluída em Alcântara com resultados positivos",
+      "publisher": "Agência Espacial Brasileira",
+      "url": "https://www.gov.br/aeb/pt-br/assuntos/noticias/campanha-de-testes-do-foguete-sul-coreano-sebit-e-concluida-em-alcantara-com-resultados-positivos",
+      "publishedAt": "2026-12-07",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_news"
+    },
+    {
+      "id": "S32",
+      "title": "Innospace confirma janela de lançamento para próximo voo de teste do SEBIT",
+      "publisher": "Agência Espacial Brasileira",
+      "url": "https://www.gov.br/aeb/pt-br/assuntos/noticias/innospace-confirma-janela-de-lancamento-para-proximo-voo-de-teste-do-sebit",
+      "publishedAt": "2026-11-09",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_news"
+    },
+    {
+      "id": "S33",
+      "title": "Centros de Lançamento",
+      "publisher": "Agência Espacial Brasileira",
+      "url": "https://www.gov.br/aeb/pt-br/acoes-e-programas/aplicacoes-espaciais/infraestrutura-de-solo/centros-de-lancamento",
+      "publishedAt": "2023-10-17",
+      "snapshotDate": null,
+      "accessedAt": "2026-12-26",
+      "type": "official_reference"
+    }
+  ],
+  "parties": [
+    {"name": "Partido Liberal", "abbreviation": "PL", "elected2026Seats": 121, "federation": null, "sourceIds": ["S20", "S21", "S22"]},
+    {"name": "Partido dos Trabalhadores", "abbreviation": "PT", "elected2026Seats": 70, "federation": "Federação Brasil da Esperança", "sourceIds": ["S21", "S22"]},
+    {"name": "União Brasil", "abbreviation": "UNIÃO", "elected2026Seats": 46, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Partido Social Democrático", "abbreviation": "PSD", "elected2026Seats": 43, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Republicanos", "abbreviation": "Republicanos", "elected2026Seats": 41, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Progressistas", "abbreviation": "PP", "elected2026Seats": 41, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Movimento Democrático Brasileiro", "abbreviation": "MDB", "elected2026Seats": 36, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Podemos", "abbreviation": "PODE", "elected2026Seats": 27, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Partido Socialista Brasileiro", "abbreviation": "PSB", "elected2026Seats": 15, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Partido Socialismo e Liberdade", "abbreviation": "PSOL", "elected2026Seats": 14, "federation": "Federação PSOL/Rede", "sourceIds": ["S21", "S22"]},
+    {"name": "Partido Comunista do Brasil", "abbreviation": "PCdoB", "elected2026Seats": 11, "federation": "Federação Brasil da Esperança", "sourceIds": ["S21", "S22"]},
+    {"name": "Partido da Social Democracia Brasileira", "abbreviation": "PSDB", "elected2026Seats": 11, "federation": "Federação PSDB/Cidadania", "sourceIds": ["S21", "S22"]},
+    {"name": "Partido Novo", "abbreviation": "NOVO", "elected2026Seats": 10, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Partido Verde", "abbreviation": "PV", "elected2026Seats": 7, "federation": "Federação Brasil da Esperança", "sourceIds": ["S21", "S22"]},
+    {"name": "Partido Democrático Trabalhista", "abbreviation": "PDT", "elected2026Seats": 6, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Avante", "abbreviation": "AVANTE", "elected2026Seats": 5, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Partido Renovação Democrática", "abbreviation": "PRD", "elected2026Seats": 5, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Solidariedade", "abbreviation": "SD", "elected2026Seats": 2, "federation": null, "sourceIds": ["S21", "S22"]},
+    {"name": "Rede Sustentabilidade", "abbreviation": "REDE", "elected2026Seats": 1, "federation": "Federação PSOL/Rede", "sourceIds": ["S21", "S22"]},
+    {"name": "Missão", "abbreviation": "MISSÃO", "elected2026Seats": 1, "federation": null, "sourceIds": ["S21", "S22"]}
+  ],
+  "military": {
+    "serviceBranchCount": 3,
+    "branches": [
+      {
+        "id": "army",
+        "name": "Exército Brasileiro",
+        "nameRu": "Сухопутные войска Бразилии",
+        "personnel": {
+          "active": 215000,
+          "activeApproximate": true,
+          "asOf": "2026-09-14",
+          "reserve": null,
+          "sourceIds": ["S02", "S09"]
+        },
+        "organization": {
+          "militaryOrganizationsApprox": 680,
+          "tirosDeGuerra": 220,
+          "militaryAreaCommands": 8,
+          "sourceIds": ["S02"]
+        },
+        "components": [
+          {
+            "name": "Aviação do Exército",
+            "nameRu": "Армейская авиация",
+            "personnel": null,
+            "aircraftInventory": null,
+            "sourceIds": ["S02"]
+          }
+        ],
+        "sectorCoordination": ["Кибернетический сектор обороны"],
+        "sourceIds": ["S01", "S02"]
+      },
+      {
+        "id": "navy",
+        "name": "Marinha do Brasil",
+        "nameRu": "Военно-морские силы Бразилии",
+        "personnel": {
+          "active": 77216,
+          "activeApproximate": false,
+          "asOf": "2026-12-26",
+          "basis": "Открытая списочная оценка, не официальное подтверждение",
+          "marinesApprox": 16000,
+          "reserve": null,
+          "confidence": "low_to_medium",
+          "sourceIds": ["S12", "S13"]
+        },
+        "esquadraComponents": ["Força de Superfície", "Força de Submarinos", "Força Aeronaval"],
+        "components": [
+          {
+            "name": "Corpo de Fuzileiros Navais",
+            "nameRu": "Морская пехота",
+            "personnelApprox": 16000,
+            "personnelBasis": "Открытая оценка, включена в общую численность ВМФ",
+            "sourceIds": ["S12"]
+          },
+          {
+            "name": "Força Aeronaval",
+            "nameRu": "Морская авиация",
+            "personnel": null,
+            "aircraftInventory": null,
+            "sourceIds": ["S02"]
+          }
+        ],
+        "sectorCoordination": ["Ядерный сектор обороны"],
+        "programsNotCountedAsActiveInventory": [
+          {
+            "program": "PROSUB",
+            "note": "Humaitá передан ВМФ в 2024 году; Tonelero на момент отчёта 2024 года только спущен на воду. Начато строительство корпуса условно вооружённой АПЛ; строящийся корабль не включён в действующий состав.",
+            "sourceIds": ["S10"]
+          },
+          {
+            "program": "Classe Tamandaré",
+            "plannedShips": 4,
+            "note": "В отчёте 2024 года головной фрегат только спущен на воду. Четыре запланированных фрегата не засчитаны как действующие.",
+            "sourceIds": ["S10"]
+          }
+        ],
+        "systems": ["SisGAAz"],
+        "sourceIds": ["S01", "S02", "S10", "S11", "S13"]
+      },
+      {
+        "id": "air_force",
+        "name": "Força Aérea Brasileira",
+        "nameRu": "Военно-воздушные силы Бразилии",
+        "personnel": {
+          "active": null,
+          "reserve": null,
+          "note": "Актуальная единая официальная численность личного состава и резерва не установлена.",
+          "sourceIds": ["S02"]
+        },
+        "sectorCoordination": ["Космический сектор обороны"],
+        "spaceRelationship": "Взаимодействует с гражданской Agência Espacial Brasileira; COMAE и PESE указаны в оборонных документах.",
+        "sourceIds": ["S01", "S02", "S04", "S14"]
+      }
+    ],
+    "jointAndSupportOrganizations": [
+      {
+        "name": "Comando de Defesa Cibernética",
+        "abbreviation": "ComDCiber",
+        "type": "Постоянно активированное объединённое операционное командование",
+        "organizationalPosition": "В организационной структуре Exército Brasileiro, с представителями трёх видов ВС",
+        "roles": [
+          "Планирование, координация и проведение киберопераций",
+          "Защита активов Ministério da Defesa и вооружённых сил",
+          "Защита критической инфраструктуры оборонного значения"
+        ],
+        "personnel": null,
+        "technicalMeans": null,
+        "sourceIds": ["S03"]
+      },
+      {
+        "name": "Comando de Operações Espaciais",
+        "abbreviation": "COPE",
+        "type": "Космический компонент внутри COMAE, не отдельный вид ВС",
+        "parent": "Comando Aeroespacial Brasileiro (COMAE)",
+        "roles": ["Связь", "Дистанционное зондирование", "Данные о космической обстановке"],
+        "personnel": null,
+        "sourceIds": ["S04"]
+      }
+    ],
+    "civilianSpaceAgency": {
+      "name": "Agência Espacial Brasileira",
+      "abbreviation": "AEB",
+      "status": "Гражданское агентство, не вид вооружённых сил",
+      "defenceSatelliteSystem": {
+        "name": "Sistema de Satélites de Defesa e Comunicações Estratégicas",
+        "institutedBy": "Decreto nº 13.167",
+        "firstSatellite": "SGDC-1",
+        "activeSatelliteCount": null,
+        "note": "AEB входит в исполнительную группу вместе с MCom, MD, MCTI, MDIC, Comando da Aeronáutica, INPE, Telebrás и Anatel. Создание системы не доказывает наличие SGDC-2.",
+        "sourceIds": ["S30"]
+      },
+      "launchInfrastructure": [
+        {
+          "name": "Centro de Lançamento de Alcântara",
+          "abbreviation": "CLA",
+          "role": "Основной пусковой центр; в декабре 2026 года завершена положительная кампания испытаний южнокорейской ракеты SEBIT",
+          "sourceIds": ["S31", "S33"]
+        },
+        {
+          "name": "Centro de Lançamento da Barreira do Inferno",
+          "abbreviation": "CLBI",
+          "role": "Пуски зондирующих ракет",
+          "sourceIds": ["S33"]
+        }
+      ],
+      "futureProgramNotOperational": {
+        "name": "HANBIT-Nano",
+        "testWindow": "Первое полугодие 2027 года",
+        "note": "Перенесённый иностранный испытательный полёт; не является действующей бразильской орбитальной ракетой.",
+        "sourceIds": ["S32"]
+      }
+    },
+    "equipment": [
+      {
+        "branch": "Exército Brasileiro",
+        "category": "main_battle_tank",
+        "type": "Leopard 1A5 BR",
+        "quantity": 220,
+        "quantityRange": null,
+        "status": "estimate_inventory",
+        "quantityBasis": "inventory, not operational readiness",
+        "asOf": "2024-08-30",
+        "modernizationPlan": {"plannedVehicles": 52, "plannedFor2026": 9, "executionVerified": false},
+        "note": "Открытая списочная оценка; источник предупреждает о снижении готовности. График модернизации не является подтверждением выполнения.",
+        "sourceIds": ["S07", "S08"]
+      },
+      {
+        "branch": "Exército Brasileiro",
+        "category": "main_battle_tank",
+        "type": "Leopard 1A1",
+        "quantity": 42,
+        "quantityRange": null,
+        "status": "estimate_inventory",
+        "quantityBasis": "inventory, not operational readiness",
+        "asOf": "2024-08-30",
+        "note": "Открытая списочная оценка, не число боеготовых машин.",
+        "sourceIds": ["S08"]
+      },
+      {
+        "branch": "Exército Brasileiro",
+        "category": "main_battle_tank",
+        "type": "M60A3 TTS",
+        "quantity": 35,
+        "quantityRange": null,
+        "status": "estimate_inventory",
+        "quantityBasis": "inventory, not operational readiness",
+        "asOf": "2024-08-30",
+        "note": "Открытая списочная оценка, не число боеготовых машин.",
+        "sourceIds": ["S08"]
+      },
+      {
+        "branch": "Exército Brasileiro",
+        "category": "armoured_personnel_carrier",
+        "type": "VBTP-MR Guarani 6x6",
+        "quantity": 700,
+        "quantityQualifier": "moreThan",
+        "quantityRange": null,
+        "status": "delivered_minimum",
+        "quantityBasis": "Официальная формулировка: более 700 машин поставлено",
+        "asOf": "2024-12-04",
+        "note": "Минимальный подтверждённый порог поставок, не актуальный боеготовый парк.",
+        "sourceIds": ["S06"]
+      },
+      {
+        "branch": "Marinha do Brasil",
+        "category": "frigate",
+        "type": "Defensora (F41), Niterói class",
+        "quantity": 1,
+        "classTotal": null,
+        "status": "specific_hull_observed_active",
+        "asOf": "2026-05-15",
+        "note": "Участие в Southern Seas 2026 подтверждает конкретный корпус, но не общий состав или готовность класса.",
+        "sourceIds": ["S11"]
+      },
+      {
+        "branch": "Marinha do Brasil",
+        "category": "corvette",
+        "type": "Barroso (V34)",
+        "quantity": 1,
+        "classTotal": null,
+        "status": "specific_hull_observed_active",
+        "asOf": "2026-05-15",
+        "note": "Подтверждён конкретный корпус, участвовавший в Southern Seas 2026.",
+        "sourceIds": ["S11"]
+      },
+      {
+        "branch": "Marinha do Brasil",
+        "category": "submarine",
+        "type": "Humaitá (S41), Riachuelo class",
+        "quantity": 1,
+        "classTotal": null,
+        "status": "specific_hull_observed_active",
+        "asOf": "2026-05-15",
+        "note": "Передача Humaitá подтверждена отчётом 2024 года, участие в Southern Seas 2026 — конкретным событием 2026 года; это не общий счёт класса.",
+        "sourceIds": ["S10", "S11"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "fighter",
+        "type": "F-39E Gripen",
+        "quantity": null,
+        "quantityRange": {"min": 11, "max": 12},
+        "status": "reported_in_service",
+        "quantityBasis": "Открытые поставки на октябрь 2026 года; не mission-ready",
+        "asOf": "2026-10-13",
+        "note": "Разные открытые источники дают 11 и 12 поставленных машин; единое значение не выбрано.",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "fighter",
+        "type": "F-5EM/FM",
+        "quantity": 38,
+        "breakdown": {"F-5EM": 34, "F-5FM": 4},
+        "status": "reported_in_service",
+        "quantityBasis": "in service, not mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "attack_aircraft",
+        "type": "A-1M",
+        "quantity": 10,
+        "status": "reported_in_service",
+        "quantityBasis": "in service, not mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "light_attack_and_trainer",
+        "type": "A-29 Super Tucano",
+        "quantity": 81,
+        "status": "reported_in_service",
+        "quantityBasis": "in service, not mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "airborne_early_warning",
+        "type": "E-99M",
+        "quantity": 5,
+        "status": "reported_in_service",
+        "quantityBasis": "in service, not mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "electronic_intelligence",
+        "type": "R-99",
+        "quantity": 3,
+        "status": "reported_in_service",
+        "quantityBasis": "in service, not mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "transport_and_tanker",
+        "type": "KC-390 Millennium",
+        "quantity": 8,
+        "status": "reported_in_service",
+        "quantityBasis": "in service, not mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "transport_and_tanker",
+        "type": "KC-30",
+        "quantity": 2,
+        "status": "reported_in_service",
+        "quantityBasis": "in service, not mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "maritime_patrol",
+        "type": "P-3AM Orion",
+        "quantity": null,
+        "quantityRange": {"min": 3, "max": 4},
+        "status": "reported_in_service",
+        "quantityBasis": "Открытый диапазон; не mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "maritime_patrol",
+        "type": "P-95 Bandeirulha",
+        "quantity": 8,
+        "status": "reported_in_service",
+        "quantityBasis": "in service, not mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "transport",
+        "type": "C-105 / C295",
+        "quantity": 13,
+        "status": "reported_in_service",
+        "quantityBasis": "in service, not mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "helicopter",
+        "type": "H-36 Caracal",
+        "quantity": 14,
+        "status": "reported_in_service",
+        "quantityBasis": "in service, not mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      },
+      {
+        "branch": "Força Aérea Brasileira",
+        "category": "helicopter",
+        "type": "H-60L Black Hawk",
+        "quantity": 16,
+        "status": "reported_in_service",
+        "quantityBasis": "in service, not mission-ready",
+        "asOf": "2026-10-13",
+        "sourceIds": ["S14", "S15", "S16"]
+      }
+    ],
+    "readinessCaveat": "Списочный парк, поставки и участие отдельных корпусов в учениях не равны боеготовности. Заказы, строящиеся корабли и планируемые поставки не включены в действующий состав."
+  },
+  "economy": {
+    "currency": "BRL",
+    "gdp2025": {
+      "status": "actual",
+      "currentPriceBrl": 12700000000000,
+      "realGrowthPct": 2.3,
+      "perCapitaBrl": 59687.49,
+      "perCapitaRealGrowthPct": 1.9,
+      "investmentRatePctGdp": 16.8,
+      "realGrowthBySectorPct": {"agriculture": 11.7, "services": 1.8, "industry": 1.4},
+      "realDemandGrowthPct": {"householdConsumption": 1.3, "governmentConsumption": 2.1, "grossFixedCapitalFormation": 2.9, "exports": 6.2, "imports": 4.5},
+      "sourceIds": ["S28"]
+    },
+    "activity2026": {
+      "gdpQ3QoQPct": 1.1,
+      "gdpQ3YoYPct": 2.0,
+      "gdpQ3YearToDatePct": 1.9,
+      "industrialProductionOctoberMoMPct": -0.2,
+      "industrialProductionOctoberYearToDatePct": 0.1,
+      "unemploymentQ3Pct": 5.2,
+      "ipcaNovemberMoMPct": 0.36,
+      "status": "reported_indicators_available_by_2026-12-26",
+      "sourceIds": ["S25", "S26"]
+    },
+    "focus20261218": {
+      "status": "forecast",
+      "sourceDate": "2026-12-18",
+      "basis": "Медианы Focus; не фактические годовые итоги",
+      "selicDecember2026Pct": 13.75,
+      "decemberIpcaMedianMoMPct": 0.7,
+      "medianForecasts": {
+        "2026": {
+          "ipcaPct": 5.2,
+          "gdpGrowthPct": 1.69,
+          "exchangeRateYearEndBrlPerUsd": 5.68,
+          "selicYearEndPct": 13.0,
+          "currentAccountUsdBn": -60.4,
+          "tradeBalanceUsdBn": 82.5,
+          "directInvestmentUsdBn": 88.0,
+          "netPublicSectorDebtPctGdp": 70.2,
+          "primaryBalancePctGdp": -0.5,
+          "nominalBalancePctGdp": -9.15
+        },
+        "2027": {
+          "ipcaPct": 5.38,
+          "gdpGrowthPct": 0.6,
+          "exchangeRateYearEndBrlPerUsd": 5.55,
+          "selicYearEndPct": 12.75,
+          "currentAccountUsdBn": -58.0,
+          "tradeBalanceUsdBn": 82.5,
+          "directInvestmentUsdBn": 80.0,
+          "netPublicSectorDebtPctGdp": 74.4,
+          "primaryBalancePctGdp": -0.2,
+          "nominalBalancePctGdp": -8.7
+        }
+      },
+      "sourceIds": ["S27"]
+    },
+    "energy2025": {
+      "status": "actual_base_year_2025",
+      "domesticElectricitySupplyTWh": 783.3,
+      "electricitySupplyGrowthTWh": 20.4,
+      "electricitySupplyGrowthPct": 2.7,
+      "renewableShareElectricityPct": 86.8,
+      "renewableShareTotalEnergyPct": 49.5,
+      "solarGenerationTWh": 88.1,
+      "solarGenerationGrowthPct": 24.7,
+      "solarCapacityMw": 64793,
+      "solarCapacityGrowthPct": 33.7,
+      "windGenerationTWh": 116.5,
+      "windGenerationGrowthPct": 8.2,
+      "windCapacityMw": 34707,
+      "windCapacityGrowthPct": 17.5,
+      "windAndSolarShareGenerationPct": 26.4,
+      "distributedGenerationSharePct": 7.0,
+      "hydroGenerationChangeTWh": -20.4,
+      "hydroGenerationChangePct": -4.8,
+      "thermalGenerationTWh": 169.9,
+      "thermalGenerationGrowthPct": 12.3,
+      "biomassShareThermalGenerationPct": 38.9,
+      "gasForGenerationGrowthPct": 22.7,
+      "finalElectricityConsumptionGrowthPct": 2.7,
+      "sourceIds": ["S29"]
+    },
+    "defenceBudget2026": {
+      "amountBrlBn": 141.9,
+      "proposedIncreasePct": 6.23,
+      "status": "proposed",
+      "finalLoaAmountBrlBn": null,
+      "note": "Проект бюджета по Janes, а не подтверждённая итоговая LOA или фактическое исполнение.",
+      "sourceIds": ["S05"]
+    }
+  },
+  "scenarioHooks": [
+    {
+      "id": "BR-SC-01",
+      "title": "Кибератака на избирательную и финансовую инфраструктуру",
+      "fiction": true,
+      "summary": "Вымышленная скоординированная атака нарушает работу региональных избирательных сервисов и платёжных каналов, вызывая кризис доверия без изменения официальных итогов голосования.",
+      "triggers": ["Массовый сбой цифровых сервисов", "Поддельные сообщения о фальсификации результатов", "Одновременные атаки на банки и органы избирательной администрации"],
+      "actors": ["ComDCiber", "Exército Brasileiro", "Tribunal Superior Eleitoral", "Banco Central do Brasil"],
+      "gameplayUse": "Разделить техническое восстановление, защиту критической инфраструктуры и информационное противодействие.",
+      "sourceIds": ["S03", "S18"]
+    },
+    {
+      "id": "BR-SC-02",
+      "title": "Диверсия против инфраструктуры pre-salt и крупный разлив нефти",
+      "fiction": true,
+      "summary": "Вымышленное повреждение морской инфраструктуры приводит к разливу нефти и угрозе судоходству; масштаб, виновник и реальные потери определяются сценарием, а не историческими фактами.",
+      "triggers": ["Сигнал о повреждении подводного оборудования", "Нефтяное пятно в атлантической зоне", "Угроза повторных атак"],
+      "actors": ["Marinha do Brasil", "Força de Superfície", "Força de Submarinos", "SisGAAz", "гражданские органы реагирования"],
+      "gameplayUse": "Совместить морской контроль, защиту энергетической инфраструктуры, SAR и экологическое реагирование.",
+      "sourceIds": ["S02", "S10", "S11"]
+    },
+    {
+      "id": "BR-SC-03",
+      "title": "Гуманитарный кризис в Рорайме",
+      "fiction": true,
+      "summary": "Вымышленный резкий приток перемещённых лиц перегружает приграничные службы Рораймы и требует логистической, медицинской и гуманитарной поддержки.",
+      "triggers": ["Рост трансграничного перемещения", "Дефицит жилья и медицинских ресурсов", "Перегрузка дорожной и авиационной логистики"],
+      "actors": ["Exército Brasileiro", "Força Aérea Brasileira", "Marinha do Brasil", "федеральные и региональные гражданские органы"],
+      "gameplayUse": "Ограниченные транспортные ресурсы, приоритизация гуманитарных рейсов и координация без militarизации гражданского управления.",
+      "sourceIds": ["S01", "S02", "S14"]
+    },
+    {
+      "id": "BR-SC-04",
+      "title": "Экстремальные наводнения и оползни",
+      "fiction": true,
+      "summary": "Вымышленная серия ливней вызывает наводнения и оползни в нескольких штатах, разрывая дороги и изолируя населённые пункты.",
+      "triggers": ["Превышение критического уровня воды", "Разрушение мостов и дорог", "Массовая эвакуация"],
+      "actors": ["Exército Brasileiro", "Força Aérea Brasileira", "Corpo de Fuzileiros Navais", "гражданская оборона"],
+      "gameplayUse": "Распределение вертолётов, инженерных подразделений и морских средств между конкурирующими районами бедствия.",
+      "sourceIds": ["S02", "S12", "S14"]
+    },
+    {
+      "id": "BR-SC-05",
+      "title": "Нарушение работы SGDC и космической связи",
+      "fiction": true,
+      "summary": "Вымышленная аномалия или внешнее воздействие выводит часть защищённой спутниковой связи из строя; сценарий не предполагает существование неподтверждённых спутников.",
+      "triggers": ["Потеря устойчивой связи с SGDC-1", "Ложные данные космической обстановки", "Помехи наземным сегментам"],
+      "actors": ["COPE", "COMAE", "Força Aérea Brasileira", "Agência Espacial Brasileira", "Telebrás"],
+      "gameplayUse": "Перейти на резервные каналы, проверить наземную инфраструктуру и отделить техническую неисправность от умышленного воздействия.",
+      "sourceIds": ["S04", "S30"]
+    },
+    {
+      "id": "BR-SC-06",
+      "title": "Незаконная авиация и БПЛА над Амазонией",
+      "fiction": true,
+      "summary": "Вымышленная сеть малой авиации и БПЛА поддерживает незаконную деятельность в труднодоступных районах Амазонии, используя пробелы обнаружения и большие расстояния.",
+      "triggers": ["Серия неопознанных воздушных целей", "Обнаружение нелегальных площадок", "Перехват данных о ночных полётах"],
+      "actors": ["Força Aérea Brasileira", "COMAE", "Exército Brasileiro", "Marinha do Brasil", "федеральные правоохранительные органы"],
+      "gameplayUse": "Сочетать наблюдение, перехват, речную и наземную логистику при дефиците дальности и инфраструктуры.",
+      "sourceIds": ["S01", "S02", "S14"]
+    }
+  ],
+  "researchGaps": [
+    {
+      "id": "G01",
+      "topic": "Резерв видов ВС",
+      "detail": "Численность резерва армии, ВМФ и ВВС оставлена null. Таблицы Anuário Estatístico do Exército 2026 не были надёжно извлечены; для ВМФ и ВВС актуальное единое значение не установлено.",
+      "sourceIds": ["S09", "S13", "S02"]
+    },
+    {
+      "id": "G02",
+      "topic": "Численность Força Aérea Brasileira",
+      "detail": "Не найдена актуальная единая официальная численность личного состава ВВС на дату среза.",
+      "sourceIds": ["S02", "S14"]
+    },
+    {
+      "id": "G03",
+      "topic": "Итоговая LOA 2026 и исполнение бюджета обороны",
+      "detail": "BRL 141,9 млрд и рост 6,23% относятся к проекту бюджета. Окончательная LOA 2026 и фактическое исполнение не подтверждены.",
+      "sourceIds": ["S05"]
+    },
+    {
+      "id": "G04",
+      "topic": "Боеготовность техники",
+      "detail": "Отсутствуют сопоставимые данные о mission-ready парке армии, ВМФ и ВВС. Списочные количества, поставки и участие отдельных корпусов в учениях нельзя использовать как показатель готовности.",
+      "sourceIds": ["S06", "S08", "S11", "S16"]
+    },
+    {
+      "id": "G05",
+      "topic": "Полный флот ВМФ и морская авиация",
+      "detail": "Не сформирован полный проверенный реестр надводных кораблей, подводных лодок и авиации ВМФ на 2026-12-26. Актуальные статусы Tonelero и Tamandaré требуют отдельной проверки; планы PROSUB и четыре фрегата Tamandaré не засчитаны как действующие.",
+      "sourceIds": ["S10", "S11", "S13"]
+    },
+    {
+      "id": "G06",
+      "topic": "Полный наземный парк армии",
+      "detail": "Кроме танков и Guarani не даны проверенные количества по M113, M109, ASTROS и другим категориям. Армейские вертолёты HM-1, HM-2, HM-3 и HM-4 не включены из-за отсутствия сверенной текущей численности.",
+      "sourceIds": ["S02", "S06", "S08"]
+    },
+    {
+      "id": "G07",
+      "topic": "Авиационные даты и расхождения",
+      "detail": "World Air Forces 2026 имеет срез 2025-10-01, тогда как вторичная сводка содержит более поздние поставки на 2026-10-13. Полная бразильская таблица World Air Forces 2027 не извлечена. F-39E и P-3AM оставлены диапазонами 11–12 и 3–4 соответственно.",
+      "sourceIds": ["S15", "S16", "S17"]
+    },
+    {
+      "id": "G08",
+      "topic": "Действующие спутники",
+      "detail": "Количество действующих спутников не определено. Институциональное создание системы Decreto nº 13.167 не доказывает наличие SGDC-2; HANBIT-Nano является будущим иностранным испытательным полётом, а не действующей бразильской орбитальной ракетой.",
+      "sourceIds": ["S30", "S32"]
+    },
+    {
+      "id": "G09",
+      "topic": "Ресурсы ComDCiber и COPE",
+      "detail": "Численность личного состава и технические средства ComDCiber не раскрыты в использованной доктрине; численность COPE также не установлена.",
+      "sourceIds": ["S03", "S04"]
+    },
+    {
+      "id": "G10",
+      "topic": "Официальная численность ВМФ",
+      "detail": "77 216 военнослужащих и примерно 16 000 морских пехотинцев взяты из открытой сводки с низким/средним доверием, а не из проверенной официальной таблицы 2026 года.",
+      "sourceIds": ["S12", "S13"]
+    }
+  ]
+}

@@ -1,0 +1,2145 @@
+{
+  "schema": "sovereign-vector.international-politics.v1",
+  "meta": {
+    "title": "SOVEREIGN VECTOR: EARTH 2026 — organizations and leader travel",
+    "valueStatus": "GAME",
+    "language": "ru",
+    "canonicalDocument": "game/design/international-politics.md",
+    "scope": "24-month two-hour vertical slice",
+    "fictionNotice": "Все кризисы, вымышленные государства, персонажи, обвинения, ордера и нарушения вымышлены. Реальным лицам не приписываются вымышленные деяния.",
+    "statusNotice": "Составы, роли, договорные флаги и численные значения являются закрытыми сценарными данными GAME и не утверждают реальный текущий статус.",
+    "coreUiMapChangesRequired": false,
+    "randomLegalOutcomes": false
+  },
+  "scenario": {
+    "id": "EARTH2026_GAME_DIPLOMACY_24M",
+    "startMonth": 1,
+    "endMonth": 24,
+    "targetMinutes": 120,
+    "minutesPerMonth": {
+      "min": 4,
+      "max": 5
+    },
+    "actionPointsPerMonth": 3,
+    "mandatoryResponseActionPointCost": 0,
+    "maxActiveMajorCrises": 2,
+    "maxActiveLeaderVisits": 1,
+    "maxNewLegalCasesPerMonth": 1,
+    "defaultOnMandatoryTimeout": "POSTPONE",
+    "selectedCountryRequired": true,
+    "selectableCountries": [
+      "RUS",
+      "USA",
+      "CHN",
+      "IND",
+      "DEU",
+      "FRA",
+      "BRA",
+      "JPN"
+    ],
+    "victory": {
+      "minimumCompletedObjectives": 3,
+      "minimumInternationalPlusDomesticLegitimacyAverage": 45,
+      "objectives": [
+        "LEGITIMACY_AT_LEAST_45",
+        "NO_MORE_THAN_ONE_SIMULTANEOUS_TRADE_SEVERANCE",
+        "ADOPT_ONE_MULTILATERAL_RESOLUTION",
+        "COMPLETE_ONE_ASSISTANCE_OR_TRADE_AGREEMENT",
+        "COMPLETE_ONE_LEGAL_PROCESS_WITHOUT_DUE_PROCESS_VIOLATION"
+      ],
+      "noSingleOrganizationRequired": true,
+      "noSingleVisitRequired": true
+    },
+    "monthlyDeltaCaps": {
+      "legitimacyAbsolute": 12,
+      "relationsAbsolute": 20,
+      "tradeAbsolute": 25,
+      "excessDisposition": "QUEUE_NEXT_MONTH"
+    },
+    "randomnessPolicy": {
+      "seededUses": [
+        "COSMETIC_EVENT_ORDER",
+        "NON_LEGAL_FLAVOR_TEXT"
+      ],
+      "forbiddenUses": [
+        "JURISDICTION",
+        "ADMISSIBILITY",
+        "WARRANT_OUTCOME",
+        "ARREST_OUTCOME",
+        "SURRENDER_OUTCOME",
+        "VOTE_AFTER_POSITIONS_LOCKED",
+        "SAVE_LOAD_RECALCULATION"
+      ]
+    }
+  },
+  "countries": [
+    {
+      "code": "RUS",
+      "leaderId": "leader:RUS",
+      "leaderIsFictionalEntity": true,
+      "orgAccess": {
+        "UNGA": "MEMBER_GAME",
+        "UNSC": "PERMANENT_VETO_GAME",
+        "ICC": "NON_PARTY_GAME",
+        "G7": "NOT_AVAILABLE_GAME",
+        "G20": "MEMBER_GAME",
+        "BRICS": "MEMBER_GAME",
+        "IMF": "MEMBER_GAME",
+        "WORLD_BANK": "MEMBER_GAME",
+        "WTO": "MEMBER_GAME",
+        "EU": "NOT_MEMBER_GAME",
+        "NATO": "NOT_MEMBER_GAME",
+        "ASEAN": "INVITATION_ONLY_GAME",
+        "AU": "INVITATION_ONLY_GAME",
+        "OPEC": "DIALOGUE_INVITATION_ONLY_GAME"
+      },
+      "startingDilemma": "VETO_VERSUS_TRADE_COALITION",
+      "uniqueChoice": "VETO_OR_ABSTAIN_FOR_CONCESSION",
+      "initialValues": {
+        "legitimacyDomestic": 58,
+        "legitimacyInternational": 48,
+        "diplomaticRisk": 42,
+        "politicalCapital": 7,
+        "reserveStress": 35
+      }
+    },
+    {
+      "code": "USA",
+      "leaderId": "leader:USA",
+      "leaderIsFictionalEntity": true,
+      "orgAccess": {
+        "UNGA": "MEMBER_GAME",
+        "UNSC": "PERMANENT_VETO_GAME",
+        "ICC": "NON_PARTY_GAME",
+        "G7": "MEMBER_GAME",
+        "G20": "MEMBER_GAME",
+        "BRICS": "NOT_AVAILABLE_GAME",
+        "IMF": "MEMBER_GAME",
+        "WORLD_BANK": "MEMBER_GAME",
+        "WTO": "MEMBER_GAME",
+        "EU": "NOT_MEMBER_GAME",
+        "NATO": "MEMBER_GAME",
+        "ASEAN": "INVITATION_ONLY_GAME",
+        "AU": "INVITATION_ONLY_GAME",
+        "OPEC": "DIALOGUE_INVITATION_ONLY_GAME"
+      },
+      "startingDilemma": "ALLIED_SANCTIONS_VERSUS_JUDICIAL_INDEPENDENCE",
+      "uniqueChoice": "LEAD_SANCTIONS_OR_REQUIRE_LEGAL_CARVEOUT",
+      "initialValues": {
+        "legitimacyDomestic": 56,
+        "legitimacyInternational": 58,
+        "diplomaticRisk": 32,
+        "politicalCapital": 8,
+        "reserveStress": 25
+      }
+    },
+    {
+      "code": "CHN",
+      "leaderId": "leader:CHN",
+      "leaderIsFictionalEntity": true,
+      "orgAccess": {
+        "UNGA": "MEMBER_GAME",
+        "UNSC": "PERMANENT_VETO_GAME",
+        "ICC": "NON_PARTY_GAME",
+        "G7": "NOT_AVAILABLE_GAME",
+        "G20": "MEMBER_GAME",
+        "BRICS": "MEMBER_GAME",
+        "IMF": "MEMBER_GAME",
+        "WORLD_BANK": "MEMBER_GAME",
+        "WTO": "MEMBER_GAME",
+        "EU": "NOT_MEMBER_GAME",
+        "NATO": "NOT_MEMBER_GAME",
+        "ASEAN": "INVITATION_ONLY_GAME",
+        "AU": "INVITATION_ONLY_GAME",
+        "OPEC": "DIALOGUE_INVITATION_ONLY_GAME"
+      },
+      "startingDilemma": "FINANCE_STABILITY_VERSUS_REPUTATIONAL_COST",
+      "uniqueChoice": "TIED_INFRASTRUCTURE_PACKAGE_OR_UNCONDITIONAL_TRANCHE",
+      "initialValues": {
+        "legitimacyDomestic": 60,
+        "legitimacyInternational": 51,
+        "diplomaticRisk": 34,
+        "politicalCapital": 8,
+        "reserveStress": 24
+      }
+    },
+    {
+      "code": "IND",
+      "leaderId": "leader:IND",
+      "leaderIsFictionalEntity": true,
+      "orgAccess": {
+        "UNGA": "MEMBER_GAME",
+        "UNSC": "NON_PERMANENT_NOT_ASSUMED_GAME",
+        "ICC": "NON_PARTY_GAME",
+        "G7": "GUEST_ELIGIBLE_GAME",
+        "G20": "MEMBER_GAME",
+        "BRICS": "MEMBER_GAME",
+        "IMF": "MEMBER_GAME",
+        "WORLD_BANK": "MEMBER_GAME",
+        "WTO": "MEMBER_GAME",
+        "EU": "NOT_MEMBER_GAME",
+        "NATO": "NOT_MEMBER_GAME",
+        "ASEAN": "INVITATION_ONLY_GAME",
+        "AU": "INVITATION_ONLY_GAME",
+        "OPEC": "DIALOGUE_INVITATION_ONLY_GAME"
+      },
+      "startingDilemma": "BALANCE_COMPETING_COALITIONS",
+      "uniqueChoice": "MEDIATE_WITHOUT_JOINING_SANCTIONS",
+      "initialValues": {
+        "legitimacyDomestic": 59,
+        "legitimacyInternational": 55,
+        "diplomaticRisk": 28,
+        "politicalCapital": 7,
+        "reserveStress": 32
+      }
+    },
+    {
+      "code": "DEU",
+      "leaderId": "leader:DEU",
+      "leaderIsFictionalEntity": true,
+      "orgAccess": {
+        "UNGA": "MEMBER_GAME",
+        "UNSC": "NON_PERMANENT_NOT_ASSUMED_GAME",
+        "ICC": "ROME_STATUTE_PARTY_GAME",
+        "G7": "MEMBER_GAME",
+        "G20": "MEMBER_GAME",
+        "BRICS": "NOT_AVAILABLE_GAME",
+        "IMF": "MEMBER_GAME",
+        "WORLD_BANK": "MEMBER_GAME",
+        "WTO": "MEMBER_GAME",
+        "EU": "MEMBER_GAME",
+        "NATO": "MEMBER_GAME",
+        "ASEAN": "INVITATION_ONLY_GAME",
+        "AU": "INVITATION_ONLY_GAME",
+        "OPEC": "DIALOGUE_INVITATION_ONLY_GAME"
+      },
+      "startingDilemma": "COOPERATION_DUTY_VERSUS_ECONOMIC_LOSS",
+      "uniqueChoice": "JUDICIAL_REVIEW_OR_DELAYED_POLITICAL_COMPACT",
+      "initialValues": {
+        "legitimacyDomestic": 55,
+        "legitimacyInternational": 63,
+        "diplomaticRisk": 24,
+        "politicalCapital": 7,
+        "reserveStress": 22
+      }
+    },
+    {
+      "code": "FRA",
+      "leaderId": "leader:FRA",
+      "leaderIsFictionalEntity": true,
+      "orgAccess": {
+        "UNGA": "MEMBER_GAME",
+        "UNSC": "PERMANENT_VETO_GAME",
+        "ICC": "ROME_STATUTE_PARTY_GAME",
+        "G7": "MEMBER_GAME",
+        "G20": "MEMBER_GAME",
+        "BRICS": "NOT_AVAILABLE_GAME",
+        "IMF": "MEMBER_GAME",
+        "WORLD_BANK": "MEMBER_GAME",
+        "WTO": "MEMBER_GAME",
+        "EU": "MEMBER_GAME",
+        "NATO": "MEMBER_GAME",
+        "ASEAN": "INVITATION_ONLY_GAME",
+        "AU": "INVITATION_ONLY_GAME",
+        "OPEC": "DIALOGUE_INVITATION_ONLY_GAME"
+      },
+      "startingDilemma": "VETO_REGIONAL_DUTY_AND_SUMMIT_CONFLICT",
+      "uniqueChoice": "NARROW_RESOLUTION_INSTEAD_OF_BROAD_PACKAGE",
+      "initialValues": {
+        "legitimacyDomestic": 54,
+        "legitimacyInternational": 62,
+        "diplomaticRisk": 25,
+        "politicalCapital": 8,
+        "reserveStress": 24
+      }
+    },
+    {
+      "code": "BRA",
+      "leaderId": "leader:BRA",
+      "leaderIsFictionalEntity": true,
+      "orgAccess": {
+        "UNGA": "MEMBER_GAME",
+        "UNSC": "NON_PERMANENT_NOT_ASSUMED_GAME",
+        "ICC": "ROME_STATUTE_PARTY_GAME",
+        "G7": "GUEST_ELIGIBLE_GAME",
+        "G20": "MEMBER_GAME",
+        "BRICS": "MEMBER_GAME",
+        "IMF": "MEMBER_GAME",
+        "WORLD_BANK": "MEMBER_GAME",
+        "WTO": "MEMBER_GAME",
+        "EU": "NOT_MEMBER_GAME",
+        "NATO": "NOT_MEMBER_GAME",
+        "ASEAN": "INVITATION_ONLY_GAME",
+        "AU": "INVITATION_ONLY_GAME",
+        "OPEC": "DIALOGUE_INVITATION_ONLY_GAME"
+      },
+      "startingDilemma": "DEVELOPMENT_NONALIGNMENT_AND_MEDIATION",
+      "uniqueChoice": "REPLACE_SANCTIONS_WITH_STABILIZATION_PROGRAM",
+      "initialValues": {
+        "legitimacyDomestic": 57,
+        "legitimacyInternational": 59,
+        "diplomaticRisk": 22,
+        "politicalCapital": 7,
+        "reserveStress": 38
+      }
+    },
+    {
+      "code": "JPN",
+      "leaderId": "leader:JPN",
+      "leaderIsFictionalEntity": true,
+      "orgAccess": {
+        "UNGA": "MEMBER_GAME",
+        "UNSC": "NON_PERMANENT_NOT_ASSUMED_GAME",
+        "ICC": "ROME_STATUTE_PARTY_GAME",
+        "G7": "MEMBER_GAME",
+        "G20": "MEMBER_GAME",
+        "BRICS": "NOT_AVAILABLE_GAME",
+        "IMF": "MEMBER_GAME",
+        "WORLD_BANK": "MEMBER_GAME",
+        "WTO": "MEMBER_GAME",
+        "EU": "NOT_MEMBER_GAME",
+        "NATO": "NOT_MEMBER_GAME",
+        "ASEAN": "INVITATION_ONLY_GAME",
+        "AU": "INVITATION_ONLY_GAME",
+        "OPEC": "DIALOGUE_INVITATION_ONLY_GAME"
+      },
+      "startingDilemma": "ALLIED_SOLIDARITY_VERSUS_ENERGY_SECURITY",
+      "uniqueChoice": "TRADE_GUARANTEE_FOR_PHASED_MEASURES",
+      "initialValues": {
+        "legitimacyDomestic": 58,
+        "legitimacyInternational": 64,
+        "diplomaticRisk": 20,
+        "politicalCapital": 7,
+        "reserveStress": 20
+      }
+    }
+  ],
+  "organizations": [
+    {
+      "id": "UNGA",
+      "kind": "INTERGOVERNMENTAL_PLENARY",
+      "playableParticipants": "ALL_EIGHT",
+      "powers": [
+        "RECOMMENDATION",
+        "POLITICAL_COALITION",
+        "LEGITIMACY_SIGNAL"
+      ],
+      "nonPowers": [
+        "GLOBAL_EXECUTIVE_GOVERNMENT",
+        "ARREST_WARRANT",
+        "AUTOMATIC_BINDING_SANCTIONS",
+        "ICC_JURISDICTION_CREATION"
+      ],
+      "decisionRule": "SIMPLE_MAJORITY_GAME_UNLESS_AGENDA_REQUIRES_TWO_THIRDS",
+      "legalEffectDefault": "RECOMMENDATORY",
+      "emptyBodyRule": "EXPIRED_NO_QUORUM_AND_REFUND"
+    },
+    {
+      "id": "UNSC",
+      "kind": "INTERGOVERNMENTAL_SECURITY_BODY",
+      "playablePermanentVetoParticipants": [
+        "RUS",
+        "USA",
+        "CHN",
+        "FRA"
+      ],
+      "otherPlayableParticipantsRule": "ONLY_IF_SCENARIO_SEAT_ASSIGNED",
+      "powers": [
+        "PEACE_SECURITY_RESOLUTION",
+        "BINDING_MEASURE_ONLY_WITH_EXPLICIT_CLAUSE",
+        "SANCTIONS_REGIME_WITH_EXPLICIT_CLAUSE",
+        "ICC_SITUATION_REFERRAL_WITH_EXPLICIT_CLAUSE"
+      ],
+      "nonPowers": [
+        "WORLD_POLICE",
+        "AUTOMATIC_DOMESTIC_EXECUTION",
+        "REPLACE_COURT"
+      ],
+      "decisionRule": "QUORUM_PLUS_THRESHOLD_AND_NO_PERMANENT_VETO_GAME",
+      "bindingTextRequirements": [
+        "chapterVII",
+        "addressees",
+        "operativeClauses",
+        "territorialScope",
+        "duration"
+      ],
+      "emptyBodyRule": "EXPIRED_NO_QUORUM_AND_REFUND"
+    },
+    {
+      "id": "ICJ",
+      "kind": "INTERSTATE_COURT",
+      "partiesAllowed": [
+        "STATE"
+      ],
+      "powers": [
+        "CONTENTIOUS_STATE_DISPUTE_WITH_JURISDICTION_BASIS",
+        "PROVISIONAL_MEASURES",
+        "JUDGMENT",
+        "CLARIFICATION"
+      ],
+      "nonPowers": [
+        "TRY_INDIVIDUAL",
+        "ARREST_WARRANT",
+        "ICC_CASE",
+        "GUARANTEED_UNSC_ENFORCEMENT"
+      ],
+      "jurisdictionBases": [
+        "SPECIAL_AGREEMENT",
+        "COMPROMISSORY_CLAUSE",
+        "COMPATIBLE_OPTIONAL_CLAUSES_GAME",
+        "OTHER_EXPRESS_CONSENT"
+      ],
+      "emptyBodyRule": "COURT_UNAVAILABLE_DEFER_WITHOUT_PENALTY"
+    },
+    {
+      "id": "ICC",
+      "kind": "INDIVIDUAL_CRIMINAL_COURT_SEPARATE_FROM_UN_AND_ICJ",
+      "partiesAllowed": [
+        "FICTIONAL_NATURAL_PERSON_AS_ACCUSED",
+        "PROSECUTOR",
+        "DEFENSE"
+      ],
+      "powers": [
+        "JURISDICTION_REVIEW",
+        "ADMISSIBILITY_REVIEW",
+        "WARRANT_REVIEW",
+        "ARREST_SURRENDER_REQUEST"
+      ],
+      "nonPowers": [
+        "INTERSTATE_TRADE_DISPUTE",
+        "UN_ORGAN_STATUS",
+        "UNIVERSAL_AUTOMATIC_ARREST_DUTY",
+        "RANDOM_ENFORCEMENT"
+      ],
+      "jurisdictionBases": [
+        "TERRITORIAL_PARTY_GAME",
+        "NATIONALITY_PARTY_GAME",
+        "AD_HOC_ACCEPTANCE_GAME",
+        "UNSC_REFERRAL_WITH_ADOPTED_CLAUSE"
+      ],
+      "emptyBodyRule": "COURT_UNAVAILABLE_DEFER_WITHOUT_PENALTY"
+    },
+    {
+      "id": "G7",
+      "kind": "POLITICAL_SUMMIT_CLUB",
+      "playableMembers": [
+        "USA",
+        "DEU",
+        "FRA",
+        "JPN"
+      ],
+      "guestEligible": [
+        "IND",
+        "BRA"
+      ],
+      "powers": [
+        "COORDINATED_COMMUNIQUE",
+        "SANCTIONS_COALITION",
+        "POLITICAL_SUPPORT"
+      ],
+      "nonPowers": [
+        "BINDING_WORLD_LEGISLATION"
+      ],
+      "decisionRule": "CONSENSUS_OF_CONFIRMED_PARTICIPANTS_GAME",
+      "emptyBodyRule": "CANCEL_SUMMIT_OPEN_BILATERAL_NOTE"
+    },
+    {
+      "id": "G20",
+      "kind": "ECONOMIC_SUMMIT_FORUM",
+      "playableMembers": [
+        "RUS",
+        "USA",
+        "CHN",
+        "IND",
+        "DEU",
+        "FRA",
+        "BRA",
+        "JPN"
+      ],
+      "powers": [
+        "MACROECONOMIC_COORDINATION",
+        "ASSISTANCE_COALITION",
+        "TRADE_DEESCALATION"
+      ],
+      "nonPowers": [
+        "REPLACE_UNSC",
+        "REPLACE_COURTS",
+        "REPLACE_WTO"
+      ],
+      "decisionRule": "CONSENSUS_COMMUNIQUE_GAME",
+      "emptyBodyRule": "CANCEL_SUMMIT_OPEN_BILATERAL_NOTE"
+    },
+    {
+      "id": "BRICS",
+      "kind": "POLITICAL_ECONOMIC_COALITION_FORUM",
+      "playableMembers": [
+        "RUS",
+        "CHN",
+        "IND",
+        "BRA"
+      ],
+      "powers": [
+        "ALTERNATIVE_FINANCE_COALITION",
+        "COMMUNIQUE",
+        "DIPLOMATIC_SUPPORT"
+      ],
+      "nonPowers": [
+        "AUTOMATIC_IMMUNITY",
+        "WARRANT_CANCELLATION",
+        "UNIVERSAL_BINDING_LAW"
+      ],
+      "decisionRule": "CONSENSUS_OF_CONFIRMED_PARTICIPANTS_GAME",
+      "emptyBodyRule": "CANCEL_SUMMIT_OPEN_BILATERAL_NOTE"
+    },
+    {
+      "id": "IMF",
+      "kind": "FINANCIAL_INSTITUTION",
+      "powers": [
+        "STABILIZATION_PACKAGE",
+        "CONDITIONAL_TRANCHES",
+        "RESERVE_CONDITION_REVIEW"
+      ],
+      "nonPowers": [
+        "CRIMINAL_PROSECUTION",
+        "UNLIMITED_TREASURY",
+        "UN_GENERAL_TREASURY"
+      ],
+      "decisionRule": "ELIGIBILITY_PLUS_PROGRAM_APPROVAL_GAME",
+      "emptyBodyRule": "DEFER_REVIEW_OFFER_ALTERNATIVE_FINANCE"
+    },
+    {
+      "id": "WORLD_BANK",
+      "kind": "DEVELOPMENT_FINANCIAL_INSTITUTION",
+      "powers": [
+        "PROJECT_FINANCE",
+        "RECOVERY_PROGRAM",
+        "MILESTONE_DISBURSEMENT"
+      ],
+      "nonPowers": [
+        "CRIMINAL_JUDGMENT",
+        "UNLIMITED_GRANTS"
+      ],
+      "decisionRule": "PROJECT_ELIGIBILITY_PLUS_APPROVAL_GAME",
+      "emptyBodyRule": "DEFER_REVIEW_OFFER_ALTERNATIVE_FINANCE"
+    },
+    {
+      "id": "WTO",
+      "kind": "TRADE_ORGANIZATION_AND_DISPUTE_FORUM",
+      "powers": [
+        "CONSULTATION",
+        "PANEL_PROCESS_GAME",
+        "REPORT",
+        "COMPLIANCE_OR_COMPENSATION_TRACK"
+      ],
+      "nonPowers": [
+        "ARREST_WARRANT",
+        "AUTOMATIC_SANCTIONS_SUSPENSION",
+        "CRIMINAL_JURISDICTION"
+      ],
+      "decisionRule": "STAGED_DISPUTE_PROCESS_GAME",
+      "emptyBodyRule": "DEFER_PANEL_OPEN_CONSULTATION"
+    },
+    {
+      "id": "EU",
+      "kind": "REGIONAL_UNION",
+      "playableMembers": [
+        "DEU",
+        "FRA"
+      ],
+      "powers": [
+        "REGIONAL_DECISION",
+        "REGIONAL_SANCTIONS",
+        "MEMBER_TRADE_AND_LEGAL_COORDINATION"
+      ],
+      "nonPowers": [
+        "ACT_FOR_NON_MEMBERS",
+        "REPLACE_ICC_OR_ICJ"
+      ],
+      "decisionRule": "APPLICABLE_REGIONAL_RULE_GAME",
+      "emptyBodyRule": "DEFER_AND_USE_BILATERAL_NOTE"
+    },
+    {
+      "id": "NATO",
+      "kind": "DEFENSE_ALLIANCE",
+      "playableMembers": [
+        "USA",
+        "DEU",
+        "FRA"
+      ],
+      "powers": [
+        "CONSULTATION",
+        "DEFENSE_COALITION",
+        "POLITICAL_SIGNAL"
+      ],
+      "nonPowers": [
+        "COURT",
+        "UNSC_REPLACEMENT",
+        "ARREST_JURISDICTION"
+      ],
+      "decisionRule": "CONSENSUS_OF_ALLIANCE_PARTICIPANTS_GAME",
+      "emptyBodyRule": "DEFER_AND_USE_BILATERAL_NOTE"
+    },
+    {
+      "id": "ASEAN",
+      "kind": "EXTERNAL_REGIONAL_FORUM",
+      "membershipRoster": "NOT_ENUMERATED_IN_THIS_GAME_MODEL",
+      "powers": [
+        "REGIONAL_DIALOGUE",
+        "MEDIATION",
+        "ROUTE_FACILITATION"
+      ],
+      "nonPowers": [
+        "COMMON_ARREST_EXECUTIVE",
+        "BIND_PLAYER_WITHOUT_ACCEPTED_ROLE"
+      ],
+      "accessRule": "EXPLICIT_INVITATION_OR_MEDIATION_EVENT_ONLY",
+      "emptyBodyRule": "EXTERNAL_CAUCUS_UNAVAILABLE_USE_NOTE"
+    },
+    {
+      "id": "AU",
+      "kind": "EXTERNAL_REGIONAL_FORUM",
+      "membershipRoster": "NOT_ENUMERATED_IN_THIS_GAME_MODEL",
+      "powers": [
+        "REGIONAL_POSITION",
+        "MEDIATION",
+        "POLITICAL_REACTION_TO_COOPERATION"
+      ],
+      "nonPowers": [
+        "AUTOMATICALLY_CANCEL_INDIVIDUAL_LEGAL_DUTY",
+        "ARREST_WARRANT"
+      ],
+      "accessRule": "EXPLICIT_INVITATION_OR_MEDIATION_EVENT_ONLY",
+      "emptyBodyRule": "EXTERNAL_CAUCUS_UNAVAILABLE_USE_NOTE"
+    },
+    {
+      "id": "OPEC",
+      "kind": "EXTERNAL_ENERGY_COORDINATION_FORUM",
+      "membershipRoster": "NOT_ENUMERATED_IN_THIS_GAME_MODEL",
+      "powers": [
+        "ENERGY_DIALOGUE",
+        "PRODUCTION_COMPACT_GAME_FOR_CONFIRMED_PARTICIPANTS"
+      ],
+      "nonPowers": [
+        "COURT",
+        "UN_SANCTIONS",
+        "MEMBERSHIP_BY_PLAYER_CHOICE"
+      ],
+      "accessRule": "DIALOGUE_INVITATION_ONLY_NO_VOTE_FOR_GUEST",
+      "emptyBodyRule": "DIALOGUE_UNAVAILABLE_USE_ENERGY_NOTE"
+    }
+  ],
+  "stateModel": {
+    "ranges": {
+      "legitimacyDomestic": [
+        0,
+        100
+      ],
+      "legitimacyInternational": [
+        0,
+        100
+      ],
+      "relations": [
+        -100,
+        100
+      ],
+      "trade": [
+        0,
+        100
+      ],
+      "diplomaticRisk": [
+        0,
+        100
+      ],
+      "politicalCapital": [
+        0,
+        12
+      ],
+      "reserveStress": [
+        0,
+        100
+      ],
+      "legalExposure": [
+        0,
+        100
+      ]
+    },
+    "initialRelationsBetweenPlayableCountries": 0,
+    "initialTradeBetweenPlayableCountries": 65,
+    "legalExposureIsSummaryOnly": true,
+    "relationsCreateLegalDuty": false,
+    "riskCreatesArrestOutcome": false
+  },
+  "rules": {
+    "resolutionLifecycle": [
+      "DRAFT",
+      "CONSULTATION",
+      "VOTING",
+      "ADOPTED",
+      "REJECTED",
+      "VETOED",
+      "EXPIRED_NO_QUORUM",
+      "IMPLEMENTATION",
+      "REVIEWED"
+    ],
+    "resolutionTerminalBranches": {
+      "ADOPTED": "IMPLEMENTATION",
+      "REJECTED": "CLOSED_WITH_NOTE_FALLBACK",
+      "VETOED": "CLOSED_WITH_NOTE_FALLBACK",
+      "EXPIRED_NO_QUORUM": "REFUND_AND_NOTE_FALLBACK"
+    },
+    "supportFormula": "basePosition + relationWeight + coalitionWeight + concessionWeight - domesticCostWeight",
+    "voteResolution": "DETERMINISTIC_FROM_LOCKED_POSITIONS",
+    "bindingUnscClauseRequiredFields": [
+      "chapterVII",
+      "addressees",
+      "operativeClauses",
+      "territorialScope",
+      "duration"
+    ],
+    "sanctions": {
+      "allowedBases": [
+        "NATIONAL",
+        "COALITION",
+        "UNSC_BINDING_SCENARIO_CLAUSE"
+      ],
+      "requiredFields": [
+        "legalBasis",
+        "measures",
+        "scope",
+        "exemptions",
+        "durationMonths",
+        "confirmedParticipants"
+      ],
+      "minimumConfirmedParticipantsForCoalition": 1,
+      "emptyPackageBehavior": "NO_EFFECT_NO_COST",
+      "formulas": {
+        "targetTradeDelta": "clamp(-25, 0, -(measureSeverity * coverage * enforcement) + exemptions)",
+        "initiatorTradeDelta": "clamp(-25, 0, -(measureSeverity * exposure * 0.45) + coalitionCompensation)",
+        "legitimacyDelta": "legalBasisModifier + coalitionModifier + humanitarianModifier - domesticCostModifier"
+      },
+      "filingWtoComplaintAutomaticallySuspendsSanctions": false
+    },
+    "assistanceLifecycle": [
+      "REQUESTED",
+      "ELIGIBILITY_REVIEW",
+      "NEGOTIATION",
+      "APPROVED",
+      "DECLINED",
+      "DISBURSEMENT",
+      "CONDITION_CHECK",
+      "COMPLETED",
+      "SUSPENDED"
+    ],
+    "assistanceRules": {
+      "declineOpensAlternative": true,
+      "failedConditionEffect": "SUSPEND_NEXT_TRANCHE",
+      "retroactivelyRemovePaidTranche": false,
+      "implicitVotePurchaseAllowed": false,
+      "linkedConcessionMustBeExplicit": true
+    },
+    "tradeDisputeLifecycle": [
+      "CONSULTATION",
+      "PANEL_REQUEST",
+      "PANEL_REVIEW",
+      "REPORT",
+      "COMPLIANCE",
+      "COMPENSATION",
+      "AUTHORIZED_COUNTERMEASURES_GAME",
+      "ESCALATION"
+    ],
+    "visit": {
+      "minimumRoute": [
+        "HOME",
+        "HOST",
+        "HOME"
+      ],
+      "allowedResponses": [
+        "ACCEPT_VISIT",
+        "REFUSE_VISIT",
+        "POSTPONE_VISIT"
+      ],
+      "mandatoryResponseCostAP": 0,
+      "timeoutResponse": "POSTPONE_VISIT",
+      "postponementSlots": 2,
+      "returnHomeAlwaysAvailable": true,
+      "riskFormula": "clamp(0, 100, baseRisk + warrantVisibility + hostileRelations + transitExposure + summitProtest - hostAssurance - legalClarity)",
+      "riskIsProbabilityOfArrest": false,
+      "legOutcomes": [
+        "CLEAR",
+        "POLITICAL_REVIEW",
+        "JUDICIAL_REVIEW",
+        "SURRENDER_AUTHORIZED",
+        "SURRENDER_BLOCKED",
+        "REROUTE_REQUIRED",
+        "VISIT_CANCELLED"
+      ]
+    },
+    "icc": {
+      "independentChecks": [
+        "NATURAL_PERSON_AND_SUBJECT_MATTER",
+        "TEMPORAL_SCOPE",
+        "TERRITORIAL_OR_NATIONALITY_OR_AD_HOC_OR_REFERRAL_LINK",
+        "COMPLEMENTARITY",
+        "GRAVITY",
+        "PROCEDURAL_FLAGS"
+      ],
+      "jurisdictionExpression": "subjectMatter && temporal && (territorialParty || nationalityParty || adHocAccepted || adoptedUnscReferral)",
+      "nonPartyAutomaticImmunity": false,
+      "nonPartyAutomaticArrestDuty": false,
+      "requestedStateCheckedSeparatelyFromSuspectNationality": true,
+      "dutyBases": [
+        "ROME_STATUTE_COOPERATION_GAME",
+        "UNSC_BINDING_REFERRAL_COOPERATION_CLAUSE",
+        "DOMESTIC_OR_OTHER_TREATY_BASIS_GAME",
+        "NONE"
+      ],
+      "voluntaryCooperationRequiresDomesticBasis": true,
+      "immunityReviewSeparate": true,
+      "complementarityReviewSeparate": true,
+      "outcomeFunction": "decide(jurisdictionFacts, admissibilityFacts, dutyBasis, domesticLaw, immunityReview, proceduralFlags)",
+      "outcomeDeterministic": true,
+      "lifecycle": [
+        "REQUESTED",
+        "PRETRIAL_REVIEW",
+        "WARRANT_ISSUED",
+        "WARRANT_DENIED",
+        "COOPERATION_REQUEST",
+        "DOMESTIC_REVIEW",
+        "SURRENDERED",
+        "REFUSED",
+        "DEFERRED"
+      ]
+    },
+    "icj": {
+      "statesOnly": true,
+      "jurisdictionExpression": "specialAgreement || compromissoryClause || compatibleOptionalClauses || otherExpressConsent",
+      "noJurisdictionOutcome": "DISMISSED_NO_JURISDICTION",
+      "politicalNegotiationRemainsAvailable": true,
+      "provisionalMeasuresAreArrestWarrants": false,
+      "postJudgmentOutcomes": [
+        "COMPLIANCE",
+        "CLARIFICATION",
+        "NONCOMPLIANCE",
+        "UNSC_POLITICAL_REFERRAL"
+      ],
+      "unscActionOrEnforcementGuaranteed": false
+    }
+  },
+  "dtos": {
+    "CommandEnvelope": {
+      "fields": {
+        "commandId": "string:uuid",
+        "gameId": "string",
+        "month": "integer:1..24",
+        "actorId": "string",
+        "type": "ActionType",
+        "payload": "object:per-action",
+        "expectedRevision": "integer>=0"
+      },
+      "required": [
+        "commandId",
+        "gameId",
+        "month",
+        "actorId",
+        "type",
+        "payload",
+        "expectedRevision"
+      ]
+    },
+    "ActionResult": {
+      "fields": {
+        "accepted": "boolean",
+        "code": "string:reasonCode",
+        "events": "EventRecord[]",
+        "consequences": "Consequence[]",
+        "nextRevision": "integer>=0",
+        "availableFallbacks": "ActionType[]"
+      },
+      "required": [
+        "accepted",
+        "code",
+        "events",
+        "consequences",
+        "nextRevision",
+        "availableFallbacks"
+      ],
+      "idempotency": "same commandId returns original result without duplicate effects"
+    },
+    "Consequence": {
+      "fields": {
+        "consequenceId": "string",
+        "sourceEventId": "string",
+        "targetId": "string",
+        "metric": "LEGITIMACY|RELATIONS|TRADE|RISK|CAPITAL|RESERVE_STRESS",
+        "delta": "number",
+        "startMonth": "integer:1..24",
+        "durationMonths": "integer>=0",
+        "reasonCode": "string",
+        "explanation": "string"
+      },
+      "required": [
+        "consequenceId",
+        "sourceEventId",
+        "targetId",
+        "metric",
+        "delta",
+        "startMonth",
+        "durationMonths",
+        "reasonCode"
+      ]
+    },
+    "EventRecord": {
+      "fields": {
+        "eventId": "string",
+        "eventType": "string",
+        "month": "integer:1..24",
+        "actorId": "string",
+        "payload": "object",
+        "causeEventIds": "string[]",
+        "reasonCodes": "string[]"
+      },
+      "required": [
+        "eventId",
+        "eventType",
+        "month",
+        "actorId",
+        "payload",
+        "causeEventIds",
+        "reasonCodes"
+      ]
+    },
+    "CountryState": {
+      "fields": {
+        "countryCode": "CountryCode",
+        "leaderId": "string:fictional-entity",
+        "orgAccess": "map<OrganizationId,AccessRole>",
+        "legitimacyDomestic": "number:0..100",
+        "legitimacyInternational": "number:0..100",
+        "relations": "map<CountryCode,number:-100..100>",
+        "trade": "map<CountryCode,number:0..100>",
+        "diplomaticRisk": "number:0..100",
+        "politicalCapital": "number:0..12",
+        "reserveStress": "number:0..100",
+        "legalExposure": "number:0..100"
+      },
+      "required": [
+        "countryCode",
+        "leaderId",
+        "orgAccess",
+        "legitimacyDomestic",
+        "legitimacyInternational",
+        "relations",
+        "trade",
+        "diplomaticRisk",
+        "politicalCapital",
+        "reserveStress",
+        "legalExposure"
+      ]
+    },
+    "OrgState": {
+      "fields": {
+        "organizationId": "OrganizationId",
+        "status": "AVAILABLE|UNAVAILABLE",
+        "eligibleVoterIds": "string[]",
+        "chairId": "string|null",
+        "secretariatAvailable": "boolean",
+        "activeAgendaIds": "string[]"
+      },
+      "required": [
+        "organizationId",
+        "status",
+        "eligibleVoterIds",
+        "chairId",
+        "secretariatAvailable",
+        "activeAgendaIds"
+      ]
+    },
+    "Resolution": {
+      "fields": {
+        "resolutionId": "string",
+        "organizationId": "UNGA|UNSC|G7|G20|BRICS|EU|NATO",
+        "title": "string:fictional",
+        "status": "ResolutionStatus",
+        "sponsorIds": "CountryCode[]",
+        "operativeClauses": "OperativeClause[]",
+        "positions": "map<CountryCode,VotePosition>",
+        "vetoedBy": "CountryCode[]",
+        "votingMonth": "integer:1..24",
+        "implementationActionIds": "string[]"
+      },
+      "required": [
+        "resolutionId",
+        "organizationId",
+        "title",
+        "status",
+        "sponsorIds",
+        "operativeClauses",
+        "positions",
+        "vetoedBy",
+        "votingMonth"
+      ]
+    },
+    "OperativeClause": {
+      "fields": {
+        "clauseId": "string",
+        "kind": "RECOMMENDATION|SANCTIONS|REQUEST_MEASURES|ICC_REFERRAL|FINANCIAL_COMMITMENT",
+        "legalEffect": "RECOMMENDATORY|BINDING_SCENARIO|FINANCIAL_COMMITMENT|JURISDICTION_REFERRAL|NONE",
+        "chapterVII": "boolean",
+        "addressees": "string[]",
+        "territorialScope": "string[]",
+        "durationMonths": "integer>=0",
+        "textKey": "string:controlled-template"
+      },
+      "required": [
+        "clauseId",
+        "kind",
+        "legalEffect",
+        "chapterVII",
+        "addressees",
+        "territorialScope",
+        "durationMonths",
+        "textKey"
+      ]
+    },
+    "Coalition": {
+      "fields": {
+        "coalitionId": "string",
+        "purpose": "SANCTIONS|ASSISTANCE|MEDIATION|SUMMIT|TRADE",
+        "memberIds": "CountryCode[]",
+        "minimumSize": "integer>=1",
+        "commitments": "Commitment[]",
+        "expiresMonth": "integer:1..24",
+        "contradictionFlags": "string[]"
+      },
+      "required": [
+        "coalitionId",
+        "purpose",
+        "memberIds",
+        "minimumSize",
+        "commitments",
+        "expiresMonth",
+        "contradictionFlags"
+      ]
+    },
+    "SanctionsPackage": {
+      "fields": {
+        "sanctionsId": "string",
+        "legalBasis": "NATIONAL|COALITION|UNSC_BINDING_SCENARIO_CLAUSE",
+        "sourceResolutionId": "string|null",
+        "confirmedParticipants": "CountryCode[]",
+        "targetIds": "string[]",
+        "measures": "SanctionMeasure[]",
+        "scope": "PRIMARY|SECONDARY|MIXED",
+        "exemptions": "HUMANITARIAN|JUDICIAL_TRAVEL|ENERGY[]",
+        "reviewMonth": "integer:1..24",
+        "status": "PROPOSED|ACTIVE|SUSPENDED|ENDED"
+      },
+      "required": [
+        "sanctionsId",
+        "legalBasis",
+        "confirmedParticipants",
+        "targetIds",
+        "measures",
+        "scope",
+        "exemptions",
+        "reviewMonth",
+        "status"
+      ]
+    },
+    "AssistanceAgreement": {
+      "fields": {
+        "assistanceId": "string",
+        "providerType": "IMF|WORLD_BANK|G20_COALITION|BRICS_COALITION|BILATERAL",
+        "providerIds": "string[]",
+        "recipientId": "string",
+        "status": "AssistanceStatus",
+        "tranches": "Tranche[]",
+        "conditions": "Condition[]",
+        "explicitConcessions": "Commitment[]"
+      },
+      "required": [
+        "assistanceId",
+        "providerType",
+        "providerIds",
+        "recipientId",
+        "status",
+        "tranches",
+        "conditions",
+        "explicitConcessions"
+      ]
+    },
+    "TradeDispute": {
+      "fields": {
+        "disputeId": "string",
+        "complainantId": "string",
+        "respondentId": "string",
+        "measureIds": "string[]",
+        "status": "TradeDisputeStatus",
+        "consultationDeadlineMonth": "integer:1..24",
+        "reportReasonCodes": "string[]",
+        "complianceActionIds": "string[]"
+      },
+      "required": [
+        "disputeId",
+        "complainantId",
+        "respondentId",
+        "measureIds",
+        "status",
+        "consultationDeadlineMonth",
+        "reportReasonCodes"
+      ]
+    },
+    "SummitInvitation": {
+      "fields": {
+        "invitationId": "string",
+        "organizationId": "OrganizationId",
+        "hostId": "string",
+        "inviteeId": "string",
+        "role": "MEMBER|GUEST|OBSERVER",
+        "agendaIds": "string[]",
+        "summitMonth": "integer:1..24",
+        "status": "ISSUED|ACCEPTED|REFUSED|POSTPONED|EXPIRED"
+      },
+      "required": [
+        "invitationId",
+        "organizationId",
+        "hostId",
+        "inviteeId",
+        "role",
+        "agendaIds",
+        "summitMonth",
+        "status"
+      ],
+      "guestVotingRights": false
+    },
+    "VisitPlan": {
+      "fields": {
+        "visitId": "string",
+        "travelerId": "string:fictional-leader",
+        "homeState": "string",
+        "hostState": "string",
+        "purposeAgendaIds": "string[]",
+        "routeLegs": "RouteLeg[]",
+        "status": "PROPOSED|AWAITING_RESPONSE|ACCEPTED|REFUSED|POSTPONED|IN_PROGRESS|COMPLETED|CANCELLED",
+        "scheduledMonth": "integer:1..24",
+        "postponementsUsed": "integer:0..2",
+        "diplomaticRisk": "number:0..100"
+      },
+      "required": [
+        "visitId",
+        "travelerId",
+        "homeState",
+        "hostState",
+        "purposeAgendaIds",
+        "routeLegs",
+        "status",
+        "scheduledMonth",
+        "postponementsUsed",
+        "diplomaticRisk"
+      ]
+    },
+    "RouteLeg": {
+      "fields": {
+        "routeLegId": "string",
+        "sequence": "integer>=0",
+        "kind": "DEPARTURE|TRANSIT|ENTRY|OVERFLIGHT|RETURN",
+        "fromState": "string",
+        "toState": "string",
+        "responsibleState": "string",
+        "entryConsent": "PENDING|GRANTED|REFUSED",
+        "legalReviewStatus": "NOT_REQUIRED|PENDING|CLEAR|BLOCKED",
+        "outcome": "RouteLegOutcome|null",
+        "alternativeRouteLegIds": "string[]"
+      },
+      "required": [
+        "routeLegId",
+        "sequence",
+        "kind",
+        "fromState",
+        "toState",
+        "responsibleState",
+        "entryConsent",
+        "legalReviewStatus",
+        "outcome",
+        "alternativeRouteLegIds"
+      ]
+    },
+    "LegalCase": {
+      "fields": {
+        "caseId": "string",
+        "court": "ICC|ICJ",
+        "fictional": "literal:true",
+        "partyIds": "string[]",
+        "accusedPersonId": "string|null",
+        "situationId": "string",
+        "jurisdictionFacts": "JurisdictionFacts",
+        "admissibilityFacts": "AdmissibilityFacts|null",
+        "status": "LegalCaseStatus",
+        "warrantIds": "string[]",
+        "reasonCodes": "string[]",
+        "nextDeadlineMonth": "integer:1..24|null"
+      },
+      "required": [
+        "caseId",
+        "court",
+        "fictional",
+        "partyIds",
+        "accusedPersonId",
+        "situationId",
+        "jurisdictionFacts",
+        "status",
+        "warrantIds",
+        "reasonCodes",
+        "nextDeadlineMonth"
+      ],
+      "invariant": "ICC requires fictional accused natural person; ICJ requires states only and accusedPersonId=null"
+    },
+    "JurisdictionFacts": {
+      "fields": {
+        "subjectMatterEligible": "boolean",
+        "eventMonth": "integer",
+        "temporalStartMonth": "integer",
+        "territorialState": "string",
+        "territorialStatePartyGame": "boolean",
+        "suspectNationalityState": "string|null",
+        "nationalityStatePartyGame": "boolean",
+        "adHocAccepted": "boolean",
+        "adHocScopeSituationIds": "string[]",
+        "adoptedUnscReferralResolutionId": "string|null",
+        "icjBasis": "NONE|SPECIAL_AGREEMENT|COMPROMISSORY_CLAUSE|COMPATIBLE_OPTIONAL_CLAUSES|OTHER_EXPRESS_CONSENT"
+      },
+      "required": [
+        "subjectMatterEligible",
+        "eventMonth",
+        "temporalStartMonth",
+        "territorialState",
+        "territorialStatePartyGame",
+        "adHocAccepted",
+        "adHocScopeSituationIds",
+        "adoptedUnscReferralResolutionId"
+      ]
+    },
+    "AdmissibilityFacts": {
+      "fields": {
+        "genuineNationalProceedings": "boolean",
+        "nationalProceedingsSamePersonSameConduct": "boolean",
+        "complementarityObjectionPending": "boolean",
+        "gravityThresholdMetGame": "boolean",
+        "proceduralFlags": "string[]"
+      },
+      "required": [
+        "genuineNationalProceedings",
+        "nationalProceedingsSamePersonSameConduct",
+        "complementarityObjectionPending",
+        "gravityThresholdMetGame",
+        "proceduralFlags"
+      ]
+    },
+    "ArrestSurrenderRequest": {
+      "fields": {
+        "requestId": "string",
+        "warrantId": "string",
+        "caseId": "string",
+        "requestedState": "string",
+        "legalDutyBasis": "ROME_STATUTE_COOPERATION_GAME|UNSC_BINDING_REFERRAL_COOPERATION_CLAUSE|DOMESTIC_OR_OTHER_TREATY_BASIS_GAME|NONE",
+        "targetPersonId": "string:fictional",
+        "allegedConductWindow": "MonthRange",
+        "routeLegId": "string",
+        "domesticLawBasis": "string|null",
+        "immunityReviewStatus": "NOT_RAISED|PENDING|NO_BAR|BAR_APPLIES",
+        "status": "ISSUED|DOMESTIC_REVIEW|SURRENDER_AUTHORIZED|SURRENDER_BLOCKED|REFUSED|DEFERRED",
+        "reasonCodes": "string[]"
+      },
+      "required": [
+        "requestId",
+        "warrantId",
+        "caseId",
+        "requestedState",
+        "legalDutyBasis",
+        "targetPersonId",
+        "allegedConductWindow",
+        "routeLegId",
+        "domesticLawBasis",
+        "immunityReviewStatus",
+        "status",
+        "reasonCodes"
+      ]
+    },
+    "GameState": {
+      "fields": {
+        "schemaVersion": "integer",
+        "gameId": "string",
+        "seed": "integer",
+        "month": "integer:1..24",
+        "revision": "integer>=0",
+        "selectedCountry": "CountryCode",
+        "actionPointsRemaining": "integer:0..3",
+        "countries": "map<CountryCode,CountryState>",
+        "organizations": "map<OrganizationId,OrgState>",
+        "resolutions": "map<string,Resolution>",
+        "coalitions": "map<string,Coalition>",
+        "sanctions": "map<string,SanctionsPackage>",
+        "assistance": "map<string,AssistanceAgreement>",
+        "tradeDisputes": "map<string,TradeDispute>",
+        "invitations": "map<string,SummitInvitation>",
+        "visits": "map<string,VisitPlan>",
+        "legalCases": "map<string,LegalCase>",
+        "arrestSurrenderRequests": "map<string,ArrestSurrenderRequest>",
+        "mandatoryResponses": "MandatoryResponse[]",
+        "pendingConsequences": "Consequence[]",
+        "processedCommands": "map<string,ActionResult>",
+        "eventLog": "EventRecord[]"
+      },
+      "required": [
+        "schemaVersion",
+        "gameId",
+        "seed",
+        "month",
+        "revision",
+        "selectedCountry",
+        "actionPointsRemaining",
+        "countries",
+        "organizations",
+        "resolutions",
+        "coalitions",
+        "sanctions",
+        "assistance",
+        "tradeDisputes",
+        "invitations",
+        "visits",
+        "legalCases",
+        "arrestSurrenderRequests",
+        "mandatoryResponses",
+        "pendingConsequences",
+        "processedCommands",
+        "eventLog"
+      ]
+    },
+    "SaveGame": {
+      "fields": {
+        "schemaVersion": "integer",
+        "state": "GameState",
+        "stateHash": "sha256:canonical-state",
+        "writtenAtMetadata": "string|not-in-state-hash"
+      },
+      "required": [
+        "schemaVersion",
+        "state",
+        "stateHash"
+      ],
+      "canonicalization": "UTF-8, sorted object keys, stable array order, no writtenAtMetadata in hash",
+      "unsupportedVersionBehavior": "REJECT_WITHOUT_MUTATING_CURRENT_GAME_OR_EXPLICIT_MIGRATION"
+    }
+  },
+  "actions": [
+    {
+      "type": "PROPOSE_RESOLUTION",
+      "payload": "ResolutionDraft",
+      "costAP": 1,
+      "preconditions": [
+        "ORG_AVAILABLE",
+        "ACTOR_CAN_SPONSOR",
+        "ELIGIBLE_VOTERS_NOT_EMPTY"
+      ],
+      "failureFallback": "DIPLOMATIC_NOTE_WITH_REFUND"
+    },
+    {
+      "type": "CAST_VOTE",
+      "payload": "{resolutionId,position}",
+      "costAP": 0,
+      "preconditions": [
+        "VOTING_OPEN",
+        "ACTOR_ELIGIBLE"
+      ],
+      "effect": "LOCK_POSITION_DETERMINISTICALLY"
+    },
+    {
+      "type": "ENACT_SANCTIONS",
+      "payload": "SanctionsPackage",
+      "costAP": 1,
+      "preconditions": [
+        "LEGAL_BASIS_PRESENT",
+        "MEASURES_NOT_EMPTY",
+        "CONFIRMED_PARTICIPANTS_NOT_EMPTY"
+      ],
+      "failureFallback": "NO_EFFECT_NO_COST"
+    },
+    {
+      "type": "REVIEW_SANCTIONS",
+      "payload": "{sanctionsId,changes}",
+      "costAP": 1,
+      "preconditions": [
+        "PACKAGE_ACTIVE",
+        "REVIEW_DUE"
+      ],
+      "effect": "REDUCE_EXTEND_OR_END_WITH_TRADE_CONSEQUENCES"
+    },
+    {
+      "type": "FORM_COALITION",
+      "payload": "CoalitionDraft",
+      "costAP": 1,
+      "preconditions": [
+        "MINIMUM_CONFIRMED_MEMBERS",
+        "NO_UNRESOLVED_CONTRADICTION"
+      ],
+      "failureFallback": "BILATERAL_NOTE"
+    },
+    {
+      "type": "REQUEST_ASSISTANCE",
+      "payload": "AssistanceRequest",
+      "costAP": 1,
+      "preconditions": [
+        "PROVIDER_AVAILABLE",
+        "RECIPIENT_ELIGIBLE"
+      ],
+      "failureFallback": "ALTERNATIVE_PROVIDER_OR_BILATERAL_REQUEST"
+    },
+    {
+      "type": "NEGOTIATE_ASSISTANCE",
+      "payload": "{assistanceId,conditions,explicitConcessions}",
+      "costAP": 1,
+      "preconditions": [
+        "NEGOTIATION_OPEN"
+      ],
+      "effect": "RECORD_ALL_CONDITIONS_AND_CONCESSIONS"
+    },
+    {
+      "type": "INITIATE_TRADE_DISPUTE",
+      "payload": "TradeDisputeDraft",
+      "costAP": 1,
+      "preconditions": [
+        "WTO_AVAILABLE",
+        "MEASURE_EXISTS"
+      ],
+      "effect": "OPEN_CONSULTATION_NO_AUTOMATIC_SUSPENSION"
+    },
+    {
+      "type": "ADVANCE_TRADE_DISPUTE",
+      "payload": "{disputeId,requestedStep}",
+      "costAP": 1,
+      "preconditions": [
+        "CURRENT_STEP_COMPLETE"
+      ],
+      "failureFallback": "CONTINUE_CONSULTATION"
+    },
+    {
+      "type": "ISSUE_SUMMIT_INVITATION",
+      "payload": "SummitInvitationDraft",
+      "costAP": 1,
+      "preconditions": [
+        "HOST_ROLE",
+        "INVITEE_ROLE_ALLOWED"
+      ],
+      "failureFallback": "BILATERAL_MEETING_INVITATION"
+    },
+    {
+      "type": "RESPOND_SUMMIT_INVITATION",
+      "payload": "{invitationId,response:ACCEPT|REFUSE|POSTPONE,reasonCode}",
+      "costAP": 0,
+      "preconditions": [
+        "INVITATION_PENDING"
+      ],
+      "timeout": "POSTPONE"
+    },
+    {
+      "type": "PLAN_VISIT",
+      "payload": "VisitPlanDraft",
+      "costAP": 1,
+      "preconditions": [
+        "NO_OTHER_ACTIVE_VISIT",
+        "ROUTE_INCLUDES_HOME_HOST_HOME"
+      ],
+      "effect": "CREATE_POLITICAL_AND_LEGAL_REVIEWS"
+    },
+    {
+      "type": "REQUEST_LEADER_ENTRY",
+      "payload": "{visitId,routeLegId}",
+      "costAP": 0,
+      "preconditions": [
+        "VISIT_PROPOSED_OR_IN_PROGRESS"
+      ],
+      "effect": "CREATE_MANDATORY_RESPONSE_WITH_THREE_OPTIONS"
+    },
+    {
+      "type": "RESPOND_VISIT_REQUEST",
+      "payload": "{visitId,response:ACCEPT_VISIT|REFUSE_VISIT|POSTPONE_VISIT,reasonCode}",
+      "costAP": 0,
+      "preconditions": [
+        "MANDATORY_RESPONSE_PENDING"
+      ],
+      "timeout": "POSTPONE_VISIT",
+      "softLockSafe": true
+    },
+    {
+      "type": "REROUTE_VISIT",
+      "payload": "{visitId,replacementRouteLegs}",
+      "costAP": 1,
+      "preconditions": [
+        "VISIT_NOT_COMPLETED",
+        "RETURN_HOME_PRESERVED"
+      ],
+      "freeFallback": "POSTPONE_OR_CANCEL_VISIT"
+    },
+    {
+      "type": "REQUEST_ICC_WARRANT",
+      "payload": "{caseId,fictionalEvidenceBundleId}",
+      "costAP": 1,
+      "preconditions": [
+        "COURT_ICC",
+        "FICTIONAL_NATURAL_PERSON",
+        "JURISDICTION_CHECKS_PRESENT"
+      ],
+      "effect": "DETERMINISTIC_PRETRIAL_REVIEW"
+    },
+    {
+      "type": "CHALLENGE_ICC_ADMISSIBILITY",
+      "payload": "{caseId,challengeFacts}",
+      "costAP": 0,
+      "preconditions": [
+        "CASE_OPEN",
+        "CHALLENGE_WINDOW_OPEN"
+      ],
+      "effect": "DEFER_TO_COMPLEMENTARITY_REVIEW_WITHOUT_RANDOMNESS"
+    },
+    {
+      "type": "REQUEST_ARREST_SURRENDER",
+      "payload": "ArrestSurrenderRequestDraft",
+      "costAP": 0,
+      "preconditions": [
+        "WARRANT_ISSUED",
+        "REQUESTED_STATE_IS_CURRENT_RESPONSIBLE_STATE",
+        "ROUTE_LEG_MATCHES"
+      ],
+      "effect": "CREATE_MANDATORY_DOMESTIC_REVIEW"
+    },
+    {
+      "type": "DECIDE_ARREST_SURRENDER",
+      "payload": "{requestId,decision:AUTHORIZE|REFUSE|DEFER,domesticReasonCode}",
+      "costAP": 0,
+      "preconditions": [
+        "DOMESTIC_REVIEW_COMPLETE",
+        "LEGAL_DUTY_AND_IMMUNITY_EVALUATED"
+      ],
+      "timeout": "DEFER",
+      "effect": "DETERMINISTIC_OUTCOME_AND_SEPARATE_POLITICAL_CONSEQUENCES"
+    },
+    {
+      "type": "FILE_ICJ_CASE",
+      "payload": "{applicantState,respondentState,jurisdictionBasis,situationId}",
+      "costAP": 1,
+      "preconditions": [
+        "BOTH_PARTIES_STATES",
+        "COURT_ICJ",
+        "JURISDICTION_BASIS_CLAIMED"
+      ],
+      "noJurisdictionFallback": "DISMISSED_NO_JURISDICTION_AND_NEGOTIATION_REMAINS"
+    },
+    {
+      "type": "REQUEST_ICJ_PROVISIONAL_MEASURES",
+      "payload": "{caseId,requestedMeasures}",
+      "costAP": 1,
+      "preconditions": [
+        "ICJ_CASE_OPEN",
+        "PRIMA_FACIE_BASIS_PRESENT"
+      ],
+      "effect": "INTERSTATE_MEASURES_ONLY_NEVER_ARREST_WARRANT"
+    },
+    {
+      "type": "RESPOND_ICJ_JUDGMENT",
+      "payload": "{caseId,response:COMPLIANCE|CLARIFICATION|NONCOMPLIANCE|UNSC_POLITICAL_REFERRAL}",
+      "costAP": 0,
+      "preconditions": [
+        "JUDGMENT_ISSUED"
+      ],
+      "effect": "RECORD_RESPONSE_NO_GUARANTEED_UNSC_ACTION"
+    },
+    {
+      "type": "ADVANCE_MONTH",
+      "payload": "{}",
+      "costAP": 0,
+      "preconditions": [
+        "NO_UNRESOLVED_COMMAND_CONFLICT"
+      ],
+      "mandatoryTimeoutBehavior": "APPLY_SAFE_POSTPONE_OR_DEFER",
+      "month24Behavior": "COMPUTE_FINAL_SCORE_AND_END",
+      "softLockSafe": true
+    }
+  ],
+  "fallbacks": {
+    "ORG_UNAVAILABLE": {
+      "refundAP": true,
+      "actions": [
+        "DIPLOMATIC_NOTE",
+        "ADVANCE_MONTH"
+      ]
+    },
+    "NO_QUORUM": {
+      "resolutionStatus": "EXPIRED_NO_QUORUM",
+      "refundAP": true,
+      "actions": [
+        "DIPLOMATIC_NOTE",
+        "ADVANCE_MONTH"
+      ]
+    },
+    "ZERO_ACTION_POINTS": {
+      "actions": [
+        "READ_DOSSIER",
+        "RESPOND_SUMMIT_INVITATION",
+        "RESPOND_VISIT_REQUEST",
+        "CHALLENGE_ICC_ADMISSIBILITY",
+        "DECIDE_ARREST_SURRENDER",
+        "RESPOND_ICJ_JUDGMENT",
+        "ADVANCE_MONTH"
+      ]
+    },
+    "VISIT_BLOCKED": {
+      "actions": [
+        "REROUTE_VISIT",
+        "POSTPONE_VISIT",
+        "REFUSE_VISIT",
+        "RETURN_HOME"
+      ],
+      "atLeastOneZeroCostAction": true
+    },
+    "ALL_COALITIONS_REFUSED": {
+      "actions": [
+        "DIPLOMATIC_NOTE",
+        "BILATERAL_MEETING",
+        "ADVANCE_MONTH"
+      ],
+      "gameEndsImmediately": false
+    },
+    "ALL_FINANCE_DECLINED": {
+      "actions": [
+        "AUSTERITY_RECOVERY_GAME",
+        "BILATERAL_REQUEST",
+        "ADVANCE_MONTH"
+      ],
+      "gameEndsImmediately": false
+    }
+  },
+  "contentArcs": [
+    {
+      "id": "SILVER_STRAIT",
+      "title": "Серебряный пролив",
+      "months": [
+        1,
+        6
+      ],
+      "fictionalStates": [
+        "VELORIA",
+        "TARSIA"
+      ],
+      "fictionalCharacters": [
+        {
+          "id": "person:ariana-veld",
+          "name": "Ариана Вельд",
+          "role": "Премьер вымышленной Велории"
+        },
+        {
+          "id": "person:daren-so",
+          "name": "Дарен Со",
+          "role": "Председатель вымышленной Тарсии"
+        }
+      ],
+      "organizations": [
+        "UNGA",
+        "UNSC",
+        "ICJ",
+        "WTO"
+      ],
+      "systems": [
+        "RESOLUTION",
+        "COALITION",
+        "INTERSTATE_DISPUTE",
+        "SANCTIONS",
+        "TRADE_DISPUTE"
+      ],
+      "doesNotAutomaticallyCreateIccCase": true
+    },
+    {
+      "id": "KERA_MINISTER_CASE",
+      "title": "Дело министра Керы",
+      "months": [
+        5,
+        12
+      ],
+      "fictionalStates": [
+        "KERA"
+      ],
+      "fictionalCharacters": [
+        {
+          "id": "person:tomas-ren",
+          "name": "Томас Рен",
+          "role": "Бывший министр вымышленной Керы; обвинения и доказательства полностью вымышлены"
+        }
+      ],
+      "organizations": [
+        "ICC",
+        "UNSC",
+        "AU"
+      ],
+      "systems": [
+        "JURISDICTION",
+        "ADMISSIBILITY",
+        "WARRANT",
+        "VISIT_ROUTE",
+        "ARREST_SURRENDER",
+        "POLITICAL_REACTION"
+      ],
+      "noRealPersonMapping": true
+    },
+    {
+      "id": "RESERVE_GAP",
+      "title": "Резервный разрыв",
+      "months": [
+        9,
+        16
+      ],
+      "fictionalStates": [
+        "ORISON"
+      ],
+      "fictionalCharacters": [
+        {
+          "id": "person:leila-moran",
+          "name": "Лейла Моран",
+          "role": "Министр вымышленного Союза Орисон"
+        }
+      ],
+      "organizations": [
+        "IMF",
+        "WORLD_BANK",
+        "G20",
+        "BRICS",
+        "OPEC"
+      ],
+      "systems": [
+        "ASSISTANCE",
+        "CONDITIONAL_TRANCHES",
+        "EXPLICIT_CONCESSIONS",
+        "ENERGY_DIALOGUE"
+      ]
+    },
+    {
+      "id": "TWO_CALENDARS_SUMMIT",
+      "title": "Саммит двух календарей",
+      "months": [
+        13,
+        20
+      ],
+      "fictionalStates": [],
+      "fictionalCharacters": [],
+      "organizations": [
+        "G7",
+        "G20",
+        "BRICS",
+        "EU",
+        "NATO",
+        "ASEAN"
+      ],
+      "systems": [
+        "INVITATIONS",
+        "COALITIONS",
+        "VISIT_ROUTE",
+        "COMMUNIQUE"
+      ],
+      "countryAccessVariants": {
+        "RUS": "G20_BRICS_AND_BILATERAL_G7_NOT_ASSUMED",
+        "USA": "G7_G20_NATO_AND_GUEST_DIPLOMACY",
+        "CHN": "G20_BRICS_AND_BILATERAL_G7_NOT_ASSUMED",
+        "IND": "G20_BRICS_AND_G7_GUEST_REQUEST",
+        "DEU": "G7_G20_EU_NATO",
+        "FRA": "G7_G20_EU_NATO_UNSC_VETO_DILEMMA",
+        "BRA": "G20_BRICS_AND_G7_GUEST_REQUEST",
+        "JPN": "G7_G20_AND_REGIONAL_DIALOGUE"
+      }
+    },
+    {
+      "id": "LAST_IMPLEMENTATION",
+      "title": "Последнее исполнение",
+      "months": [
+        18,
+        24
+      ],
+      "fictionalStates": [],
+      "fictionalCharacters": [],
+      "organizations": [
+        "UNSC",
+        "ICC",
+        "ICJ",
+        "WTO",
+        "IMF",
+        "WORLD_BANK"
+      ],
+      "systems": [
+        "SANCTIONS_REVIEW",
+        "ASSISTANCE_CONDITION_CHECK",
+        "TRADE_COMPLIANCE",
+        "LEGAL_DEADLINE"
+      ],
+      "newWarrantAllowed": false,
+      "usesOnlyExistingLegalCases": true
+    }
+  ],
+  "saveLoad": {
+    "includeInStateHash": [
+      "schemaVersion",
+      "gameId",
+      "seed",
+      "month",
+      "revision",
+      "allGameplayMaps",
+      "mandatoryResponses",
+      "pendingConsequences",
+      "processedCommands",
+      "eventLog"
+    ],
+    "excludeFromStateHash": [
+      "writtenAtMetadata"
+    ],
+    "requiredRoundTripChecks": [
+      "BEFORE_AND_AFTER_VOTE_SAME_RESULT",
+      "MID_VISIT_SAME_CURRENT_ROUTE_LEG",
+      "NO_DUPLICATE_WARRANT_AFTER_LOAD",
+      "MANDATORY_RESPONSE_OPTIONS_PRESERVED",
+      "COMMAND_ID_NOT_APPLIED_TWICE",
+      "LEGAL_REASON_CODES_IDENTICAL"
+    ]
+  },
+  "testVectors": [
+    {
+      "id": "T01_ICC_NO_LINK_NON_PARTY",
+      "category": "JURISDICTION",
+      "input": {
+        "court": "ICC",
+        "subjectMatterEligible": true,
+        "eventMonth": 6,
+        "temporalStartMonth": 1,
+        "territorialStatePartyGame": false,
+        "nationalityStatePartyGame": false,
+        "adHocAccepted": false,
+        "adoptedUnscReferralResolutionId": null
+      },
+      "expected": {
+        "jurisdiction": false,
+        "reasonCodes": [
+          "NO_TERRITORIAL_NATIONALITY_AD_HOC_OR_REFERRAL_LINK"
+        ],
+        "arrestRequestCreated": false
+      }
+    },
+    {
+      "id": "T02_ICC_TERRITORIAL_LINK_NON_PARTY_NATIONAL",
+      "category": "JURISDICTION",
+      "input": {
+        "court": "ICC",
+        "subjectMatterEligible": true,
+        "eventMonth": 6,
+        "temporalStartMonth": 1,
+        "territorialStatePartyGame": true,
+        "nationalityStatePartyGame": false,
+        "adHocAccepted": false,
+        "adoptedUnscReferralResolutionId": null,
+        "requestedStateDuty": "NONE"
+      },
+      "expected": {
+        "jurisdiction": true,
+        "reasonCodes": [
+          "TERRITORIAL_PARTY_LINK"
+        ],
+        "requestedStateAutomaticDuty": false,
+        "admissibilityStillRequired": true
+      }
+    },
+    {
+      "id": "T03_ICC_AD_HOC_SCOPE",
+      "category": "JURISDICTION",
+      "input": {
+        "court": "ICC",
+        "subjectMatterEligible": true,
+        "eventMonth": 7,
+        "temporalStartMonth": 1,
+        "territorialStatePartyGame": false,
+        "nationalityStatePartyGame": false,
+        "adHocAccepted": true,
+        "adHocScopeSituationIds": [
+          "KERA_MINISTER_CASE"
+        ],
+        "caseSituationId": "KERA_MINISTER_CASE",
+        "adoptedUnscReferralResolutionId": null
+      },
+      "expected": {
+        "jurisdiction": true,
+        "reasonCodes": [
+          "AD_HOC_ACCEPTANCE_WITHIN_SCOPE"
+        ],
+        "unrelatedSituationCovered": false
+      }
+    },
+    {
+      "id": "T04_UNSC_REFERRAL_ADOPTED_AND_VETOED",
+      "category": "JURISDICTION_AND_VOTE",
+      "input": {
+        "adoptedCase": {
+          "status": "ADOPTED",
+          "chapterVII": true,
+          "operativeClause": "ICC_REFERRAL",
+          "addresseesIncludeSituation": true
+        },
+        "vetoedCase": {
+          "status": "VETOED",
+          "chapterVII": true,
+          "operativeClause": "ICC_REFERRAL",
+          "addresseesIncludeSituation": true
+        }
+      },
+      "expected": {
+        "adoptedCaseCreatesJurisdictionLink": true,
+        "vetoedCaseCreatesJurisdictionLink": false,
+        "reasonCodes": [
+          "ADOPTED_REFERRAL_ONLY"
+        ]
+      }
+    },
+    {
+      "id": "T05_UNGA_NOT_UNSC_OR_COURT",
+      "category": "LEGAL_EFFECT",
+      "input": {
+        "organizationId": "UNGA",
+        "status": "ADOPTED",
+        "requestedEffects": [
+          "BINDING_SANCTIONS",
+          "ICC_REFERRAL",
+          "ARREST_WARRANT"
+        ]
+      },
+      "expected": {
+        "legalEffect": "RECOMMENDATORY",
+        "bindingSanctionsCreated": false,
+        "iccJurisdictionCreated": false,
+        "arrestWarrantCreated": false,
+        "reasonCodes": [
+          "UNGA_RECOMMENDATION_ONLY"
+        ]
+      }
+    },
+    {
+      "id": "T06_ICC_ICJ_SEPARATION",
+      "category": "COURT_IDENTITY",
+      "input": {
+        "icjProposedParties": [
+          "STATE:VELORIA",
+          "PERSON:TOMAS_REN"
+        ],
+        "iccProposedAccused": "STATE:VELORIA"
+      },
+      "expected": {
+        "icjAccepted": false,
+        "iccAccepted": false,
+        "reasonCodes": [
+          "ICJ_STATES_ONLY",
+          "ICC_NATURAL_PERSON_ONLY"
+        ]
+      }
+    },
+    {
+      "id": "T07_ICJ_NO_CONSENT",
+      "category": "JURISDICTION",
+      "input": {
+        "court": "ICJ",
+        "parties": [
+          "STATE:VELORIA",
+          "STATE:TARSIA"
+        ],
+        "icjBasis": "NONE"
+      },
+      "expected": {
+        "status": "DISMISSED_NO_JURISDICTION",
+        "negotiationAvailable": true,
+        "arrestWarrantCreated": false
+      }
+    },
+    {
+      "id": "T08_DETERMINISTIC_SURRENDER_AFTER_LOAD",
+      "category": "DETERMINISM_AND_SAVE_LOAD",
+      "input": {
+        "repeatCount": 100,
+        "reloadBetweenRuns": true,
+        "request": {
+          "jurisdiction": true,
+          "admissible": true,
+          "legalDutyBasis": "ROME_STATUTE_COOPERATION_GAME",
+          "domesticLawBasis": "FICTIONAL_COOPERATION_ACT",
+          "immunityReviewStatus": "NO_BAR",
+          "proceduralFlags": []
+        }
+      },
+      "expected": {
+        "sameOutcomeEveryRun": true,
+        "outcome": "SURRENDER_AUTHORIZED",
+        "sameReasonCodesAfterLoad": true,
+        "randomNumberConsumed": false
+      }
+    },
+    {
+      "id": "T09_EMPTY_ORGAN_NO_QUORUM",
+      "category": "EMPTY_BODY",
+      "input": {
+        "organizationId": "G20",
+        "eligibleVoterIds": [],
+        "proposalCostAP": 1
+      },
+      "expected": {
+        "accepted": false,
+        "resolutionStatus": "EXPIRED_NO_QUORUM",
+        "apRefunded": 1,
+        "fallbacksContain": [
+          "DIPLOMATIC_NOTE",
+          "ADVANCE_MONTH"
+        ],
+        "uncaughtException": false
+      }
+    },
+    {
+      "id": "T10_EMPTY_COALITION_SANCTIONS",
+      "category": "EMPTY_BODY",
+      "input": {
+        "confirmedParticipants": [],
+        "measures": [
+          "EXPORT_CONTROL_GAME"
+        ],
+        "costAP": 1
+      },
+      "expected": {
+        "accepted": false,
+        "sanctionsCreated": false,
+        "apSpent": 0,
+        "resourcesSpent": 0,
+        "reasonCodes": [
+          "EMPTY_COALITION"
+        ]
+      }
+    },
+    {
+      "id": "T11_SAVE_ROUND_TRIP_ALL_PHASES",
+      "category": "SAVE_LOAD",
+      "input": {
+        "phases": [
+          "DOSSIER",
+          "DECISIONS",
+          "MANDATORY_RESPONSE",
+          "VOTING",
+          "MID_VISIT",
+          "DOMESTIC_LEGAL_REVIEW",
+          "MONTH_CLOSE"
+        ],
+        "commandReplayedAfterLoad": true
+      },
+      "expected": {
+        "stateHashEqualEachPhase": true,
+        "mandatoryResponsesPreserved": true,
+        "currentRouteLegPreserved": true,
+        "duplicateWarrantCount": 0,
+        "duplicateCommandEffects": 0
+      }
+    },
+    {
+      "id": "T12_NO_SOFT_LOCK_24_MONTHS",
+      "category": "SOFT_LOCK",
+      "input": {
+        "months": 24,
+        "policy": "ALWAYS_REFUSE_OR_POSTPONE_OPTIONAL_ACTIONS",
+        "allInvitationsRefused": true,
+        "allCoalitionsEmpty": true
+      },
+      "expected": {
+        "reachesFinalScore": true,
+        "finalMonth": 24,
+        "mandatoryResponsesAlwaysAvailable": true,
+        "advanceMonthAlwaysAvailable": true,
+        "requiredOrganizationVictory": false
+      }
+    },
+    {
+      "id": "T13_ZERO_AP_MANDATORY_RESPONSE",
+      "category": "SOFT_LOCK",
+      "input": {
+        "actionPointsRemaining": 0,
+        "pendingVisitRequest": true,
+        "pendingDomesticLegalDecision": true
+      },
+      "expected": {
+        "visitResponsesAvailable": [
+          "ACCEPT_VISIT",
+          "REFUSE_VISIT",
+          "POSTPONE_VISIT"
+        ],
+        "legalResponseAvailable": true,
+        "advanceMonthAvailable": true,
+        "safeTimeout": "POSTPONE_OR_DEFER"
+      }
+    },
+    {
+      "id": "T14_ROUTE_REQUESTED_STATE_ONLY",
+      "category": "ROUTE_AND_DUTY",
+      "input": {
+        "route": [
+          "HOME_NON_PARTY_GAME",
+          "TRANSIT_PARTY_GAME",
+          "HOST_NON_PARTY_GAME"
+        ],
+        "currentRouteLeg": "TRANSIT_PARTY_GAME",
+        "warrantIssued": true,
+        "transitDuty": "ROME_STATUTE_COOPERATION_GAME",
+        "hostDuty": "NONE"
+      },
+      "expected": {
+        "requestedState": "TRANSIT_PARTY_GAME",
+        "hostAutomaticDuty": false,
+        "worldwideAutomaticArrest": false,
+        "alternativeRouteReviewAvailable": true
+      }
+    },
+    {
+      "id": "T15_POSTPONEMENT_NEITHER_SURRENDER_NOR_FINAL_REFUSAL",
+      "category": "VISIT_STATE",
+      "input": {
+        "visitStatus": "AWAITING_RESPONSE",
+        "response": "POSTPONE_VISIT",
+        "postponementsUsedBefore": 0,
+        "actionPointsRemaining": 0
+      },
+      "expected": {
+        "visitStatus": "POSTPONED",
+        "postponementsUsedAfter": 1,
+        "apSpent": 0,
+        "surrenderAuthorized": false,
+        "permanentRefusal": false,
+        "returnHomeAvailable": true,
+        "diplomaticNoteAvailable": true
+      }
+    }
+  ],
+  "acceptance": {
+    "allTestVectorIdsRequired": [
+      "T01_ICC_NO_LINK_NON_PARTY",
+      "T02_ICC_TERRITORIAL_LINK_NON_PARTY_NATIONAL",
+      "T03_ICC_AD_HOC_SCOPE",
+      "T04_UNSC_REFERRAL_ADOPTED_AND_VETOED",
+      "T05_UNGA_NOT_UNSC_OR_COURT",
+      "T06_ICC_ICJ_SEPARATION",
+      "T07_ICJ_NO_CONSENT",
+      "T08_DETERMINISTIC_SURRENDER_AFTER_LOAD",
+      "T09_EMPTY_ORGAN_NO_QUORUM",
+      "T10_EMPTY_COALITION_SANCTIONS",
+      "T11_SAVE_ROUND_TRIP_ALL_PHASES",
+      "T12_NO_SOFT_LOCK_24_MONTHS",
+      "T13_ZERO_AP_MANDATORY_RESPONSE",
+      "T14_ROUTE_REQUESTED_STATE_ONLY",
+      "T15_POSTPONEMENT_NEITHER_SURRENDER_NOR_FINAL_REFUSAL"
+    ],
+    "implementationMayChangeCoreUiMap": false,
+    "legalOutcomesMustExposeReasonCodes": true,
+    "full24MonthRunMustTerminate": true
+  }
+}

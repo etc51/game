@@ -1,0 +1,853 @@
+{
+  "country": "France",
+  "iso3": "FRA",
+  "asOf": "2026-12-26",
+  "sources": [
+    {
+      "id": "s01",
+      "title": "Bilan démographique 2025 — Insee Première n° 2087",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/8719824",
+      "publicationDate": "2026-01-13",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_statistics"
+    },
+    {
+      "id": "s02",
+      "title": "Bilan démographique 2025 — synthèse",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/8998999",
+      "publicationDate": "2026-06-15",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_statistics"
+    },
+    {
+      "id": "s03",
+      "title": "Composantes de l’évolution de la population",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/2381468",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_statistics_table"
+    },
+    {
+      "id": "s04",
+      "title": "Espérance de vie — tableau détaillé",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/2416631",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_statistics_table"
+    },
+    {
+      "id": "s05",
+      "title": "Informations Rapides n° 292 — résultats détaillés des comptes nationaux, troisième trimestre 2026",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/9165918",
+      "publicationDate": "2026-11-27",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_statistics"
+    },
+    {
+      "id": "s06",
+      "title": "Comptes nationaux trimestriels — page générale",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/9100803",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_statistics_index"
+    },
+    {
+      "id": "s07",
+      "title": "Informations Rapides — première estimation du PIB au troisième trimestre 2026",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/9111036",
+      "publicationDate": "2026-10-30",
+      "accessedDate": "2026-12-26",
+      "sourceType": "superseded_official_estimate"
+    },
+    {
+      "id": "s08",
+      "title": "Informations Rapides n° 270 — chômage au troisième trimestre 2026",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/9118603",
+      "publicationDate": "2026-11-10",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_statistics"
+    },
+    {
+      "id": "s09",
+      "title": "Informations Rapides n° 297 — indices des prix à la consommation, novembre 2026, résultats définitifs",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/9189458",
+      "publicationDate": "2026-12-11",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_statistics"
+    },
+    {
+      "id": "s10",
+      "title": "Informations Rapides n° 312 — dette publique au sens de Maastricht, troisième trimestre 2026",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/9203481",
+      "publicationDate": "2026-12-18",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_statistics_revisable"
+    },
+    {
+      "id": "s11",
+      "title": "Situation des administrations publiques en 2025",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/8956575",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_statistics"
+    },
+    {
+      "id": "s12",
+      "title": "Projections macroéconomiques — décembre 2026",
+      "publisher": "Banque de France",
+      "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026",
+      "publicationDate": "2026-12-18",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_forecast"
+    },
+    {
+      "id": "s13",
+      "title": "Bilan électrique 2025 — Principaux résultats",
+      "publisher": "RTE",
+      "url": "https://assets.rte-france.com/prod/public/2026-03/Bilan-electrique-2025-principaux-resultats.pdf",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_system_operator_report"
+    },
+    {
+      "id": "s14",
+      "title": "Bilan électrique 2025 — rapport complet",
+      "publisher": "RTE",
+      "url": "https://assets.rte-france.com/prod/public/2026-03/Bilan-electrique-2025-rapport-complet_0.pdf",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_system_operator_report"
+    },
+    {
+      "id": "s15",
+      "title": "Bilan électrique 2025 — synthèse",
+      "publisher": "RTE",
+      "url": "http://analysesetdonnees.rte-france.com/bilan-electrique-2025/synthese",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_system_operator_web_report"
+    },
+    {
+      "id": "s16",
+      "title": "Bilan électrique Provence-Alpes-Côte d’Azur — confirmation du parc éolien en mer national",
+      "publisher": "RTE",
+      "url": "https://www.rte-france.com/actualites/presse-2026-05-29-bilan-electrique-provence-alpes-cote-azur",
+      "publicationDate": "2026-05-28",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_system_operator_release"
+    },
+    {
+      "id": "s17",
+      "title": "Bilan énergétique de la France en 2025 — Données provisoires",
+      "publisher": "SDES",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/bilan-energetique-de-la-france-en-2025-donnees-provisoires",
+      "publicationDate": "2026-04-22",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_provisional_statistics",
+      "note": "Corrections publiées le 2026-05-21 et le 2026-11-24."
+    },
+    {
+      "id": "s18",
+      "title": "Bilan énergétique de la France en 2025 — Données provisoires, PDF",
+      "publisher": "SDES",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/media/9287/download?inline",
+      "publicationDate": "2026-04-22",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_provisional_statistics_pdf",
+      "note": "La correction du 2026-05-21 remplace la valeur erronée de 359 TWh par 559 TWh; la correction du 2026-11-24 concerne le commentaire sur l’hydroélectricité."
+    },
+    {
+      "id": "s19",
+      "title": "Chiffres clés de la Défense 2026",
+      "publisher": "Ministère des Armées",
+      "url": "https://www.defense.gouv.fr/actualites/chiffres-cles-defense-2026",
+      "publicationDate": "2026-09-10",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_defence_statistics"
+    },
+    {
+      "id": "s20",
+      "title": "Chiffres clés de la Défense 2026 — PDF",
+      "publisher": "Ministère des Armées",
+      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Chiffres_Cle%CC%81s_2026FR-webVF.pdf",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_defence_statistics_pdf",
+      "note": "Équipements au 2025-12-31; effectifs pour l’année 2025."
+    },
+    {
+      "id": "s21",
+      "title": "HCECM — Revue annuelle, 19e rapport, 2025",
+      "publisher": "Haut comité d’évaluation de la condition militaire",
+      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/HCECM%20-%20Revue%20annuelle%2019e%20rapport%20-%202025.pdf",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_reserve_report"
+    },
+    {
+      "id": "s22",
+      "title": "Chiffres clés de la Défense 2025 — PDF",
+      "publisher": "Ministère des Armées",
+      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Chiffres_Cle%CC%81s_2025_FR%20%2810%202025%29.pdf",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_defence_statistics_pdf"
+    },
+    {
+      "id": "s23",
+      "title": "Présentation de l’Armée de Terre",
+      "publisher": "Ministère des Armées — Armée de Terre",
+      "url": "https://www.defense.gouv.fr/terre/mieux-nous-connaitre/presentation-larmee-terre",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_force_presentation",
+      "note": "Parc présenté sous la mention état capacitaire fin 2026."
+    },
+    {
+      "id": "s24",
+      "title": "Niveau historique de commandes passées par la DGA en 2025",
+      "publisher": "Direction générale de l’armement",
+      "url": "https://www.defense.gouv.fr/dga/actualites/niveau-historique-commandes-passees-dga-2025",
+      "publicationDate": "2026-02-06",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_procurement_release"
+    },
+    {
+      "id": "s25",
+      "title": "Chiffres clés de la Défense 2024 — PDF",
+      "publisher": "Ministère des Armées",
+      "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Chiffres%20cl%C3%A9s%20de%20la%20D%C3%A9fense%20-%202024%20FR.pdf",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_defence_statistics_pdf_historical"
+    },
+    {
+      "id": "s26",
+      "title": "L’Air et l’Espace : se défendre dans la troisième dimension",
+      "publisher": "Ministère des Armées",
+      "url": "https://www.defense.gouv.fr/actualites/lair-lespace-se-defendre-troisieme-dimension",
+      "publicationDate": "2025-01-01",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_space_command_presentation"
+    },
+    {
+      "id": "s27",
+      "title": "Centre spatial guyanais — bilan et perspectives 2026",
+      "publisher": "CNES",
+      "url": "https://centrespatialguyanais.cnes.fr/fr/bilan-perspectives-2026",
+      "publicationDate": "2026-03-05",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_spaceport_review"
+    },
+    {
+      "id": "s28",
+      "title": "Signature du contrat ESA–CNES",
+      "publisher": "CNES",
+      "url": "https://centrespatialguyanais.cnes.fr/fr/signature-contrat-esa-cnes",
+      "publicationDate": "2026-05-13",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_space_agreement_release"
+    },
+    {
+      "id": "s29",
+      "title": "Gendarmerie nationale — Chiffres clés 2026",
+      "publisher": "Gendarmerie nationale",
+      "url": "https://www.gendarmerie.interieur.gouv.fr/content/download/61843/file/Chiffres%20cles%202026.pdf",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_gendarmerie_statistics"
+    },
+    {
+      "id": "s30",
+      "title": "Livret OGDSI 2026",
+      "publisher": "Gendarmerie nationale",
+      "url": "https://www.gendarmerie.interieur.gouv.fr/recrutement/content/download/57240/file/livret%20OGDSI%202026%20VF4_compressed.pdf",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_gendarmerie_recruitment_booklet"
+    },
+    {
+      "id": "s31",
+      "title": "Amendement II-2327 — plafonds d’emplois DGSE et DRSD",
+      "publisher": "Sénat",
+      "url": "https://www.senat.fr/enseance/2025-2026/138/Amdt_II-2327.html",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_parliamentary_budget_document"
+    },
+    {
+      "id": "s32",
+      "title": "Groupes politiques — effectifs",
+      "publisher": "Assemblée nationale",
+      "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_parliamentary_live_table"
+    },
+    {
+      "id": "s33",
+      "title": "Les groupes politiques",
+      "publisher": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/les-groupes-politiques",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_parliamentary_reference"
+    },
+    {
+      "id": "s34",
+      "title": "Liste des sénateurs par groupe politique",
+      "publisher": "Sénat",
+      "url": "https://www.senat.fr/senateurs/grp.html",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_parliamentary_live_table"
+    },
+    {
+      "id": "s35",
+      "title": "Les groupes politiques du Sénat",
+      "publisher": "Sénat",
+      "url": "https://www.senat.fr/vos-senateurs/groupes-politiques.html",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_parliamentary_reference"
+    },
+    {
+      "id": "s36",
+      "title": "Les groupes politiques du Sénat — déclarations politiques 2026",
+      "publisher": "Sénat",
+      "url": "https://www.senat.fr/vos-senateurs/groupes-politiques/les-groupes-politiques-du-senat-declarations-politiques-2026.html",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_parliamentary_political_declarations"
+    },
+    {
+      "id": "s37",
+      "title": "Élections sénatoriales 2026 — résultats officiels",
+      "publisher": "Sénat",
+      "url": "https://senatoriales2026.senat.fr/",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_election_results"
+    },
+    {
+      "id": "s38",
+      "title": "Découvrez le site des élections sénatoriales de septembre 2026",
+      "publisher": "Sénat",
+      "url": "https://www.senat.fr/actualite/decouvrez-le-site-des-elections-senatoriales-de-septembre-2026-7208.html",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_election_information"
+    },
+    {
+      "id": "s39",
+      "title": "Nomination de Sébastien Lecornu, Premier ministre",
+      "publisher": "Présidence de la République",
+      "url": "https://www.elysee.fr/emmanuel-macron/2025/10/10/nomination-de-sebastien-lecornu-premier-ministre",
+      "publicationDate": "2025-10-10",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_appointment_notice"
+    },
+    {
+      "id": "s40",
+      "title": "Page gouvernementale confirmant Sébastien Lecornu comme Premier ministre",
+      "publisher": "Gouvernement français",
+      "url": "https://www.gouvernement.fr/info-coronavirus",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_government_page",
+      "note": "Page encore à jour au 2026-12-22 lors de la consultation documentée."
+    },
+    {
+      "id": "s41",
+      "title": "Électrification — mesures annoncées par le Gouvernement",
+      "publisher": "Gouvernement français",
+      "url": "http://www.gouvernement.fr/actualite/electrification-les-mesures-annoncees-par-le-gouvernement",
+      "publicationDate": "2026-04-10",
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_prime_minister_statement"
+    },
+    {
+      "id": "s42",
+      "title": "Composition du Gouvernement",
+      "publisher": "Gouvernement français",
+      "url": "https://www.gouvernement.fr/composition-du-gouvernement",
+      "publicationDate": null,
+      "accessedDate": "2026-12-26",
+      "sourceType": "official_government_page_incomplete_extraction",
+      "note": "Extraction incomplète; la page n’est pas utilisée pour établir la liste complète du cabinet."
+    }
+  ],
+  "parties": [
+    {
+      "entityType": "party",
+      "name": "Rassemblement National (RN)",
+      "officialGroups": [
+        {"chamber": "Assemblée nationale", "name": "Rassemblement National", "members": 117, "associated": 3, "total": 120, "valueDate": "2026-12-26", "scope": "Groupe parlementaire, pas effectif certifié du seul parti", "sourceId": "s32"},
+        {"chamber": "Sénat", "name": "Union Nationale pour les Territoires", "members": null, "associated": null, "total": 15, "valueDate": "2026-12-26", "scope": "Groupe commun RN/UDR; les 15 sièges ne sont pas attribués au seul RN", "sourceId": "s34"}
+      ],
+      "note": "Le RN et la coalition ou le groupe auquel il participe ne sont pas des entités équivalentes."
+    },
+    {
+      "entityType": "party_and_allied_presidential_bloc",
+      "name": "Renaissance / Ensemble pour la République et alliés",
+      "officialGroups": [
+        {"chamber": "Assemblée nationale", "name": "Ensemble pour la République", "members": 72, "associated": 17, "total": 89, "valueDate": "2026-12-26", "scope": "Groupe du bloc présidentiel et alliés, pas effectif du seul parti Renaissance", "sourceId": "s32"}
+      ],
+      "note": "Le nom du groupe et celui du parti ne sont pas interchangeables."
+    },
+    {
+      "entityType": "party",
+      "name": "La France insoumise (LFI)",
+      "officialGroups": [
+        {"chamber": "Assemblée nationale", "name": "La France insoumise – Nouveau Front Populaire", "members": 68, "associated": 2, "total": 70, "valueDate": "2026-12-26", "scope": "Groupe parlementaire; le NFP n’est pas isolé comme coalition chiffrée supplémentaire", "sourceId": "s32"}
+      ],
+      "note": "Les sièges du groupe ne sont pas automatiquement des sièges détenus par la seule LFI."
+    },
+    {
+      "entityType": "party",
+      "name": "Parti socialiste (PS)",
+      "officialGroups": [
+        {"chamber": "Assemblée nationale", "name": "Socialistes et apparentés", "members": 59, "associated": 8, "total": 67, "valueDate": "2026-12-26", "scope": "Groupe parlementaire et apparentés", "sourceId": "s32"},
+        {"chamber": "Sénat", "name": "Socialiste, Écologiste et Républicain", "members": null, "associated": null, "total": 62, "valueDate": "2026-12-26", "scope": "Groupe sénatorial plus large que le seul PS", "sourceId": "s34"}
+      ]
+    },
+    {
+      "entityType": "party",
+      "name": "Les Républicains (LR)",
+      "officialGroups": [
+        {"chamber": "Assemblée nationale", "name": "Droite Républicaine", "members": 40, "associated": 7, "total": 47, "valueDate": "2026-12-26", "scope": "Groupe parlementaire et apparentés", "sourceId": "s32"},
+        {"chamber": "Sénat", "name": "Les Républicains", "members": null, "associated": null, "total": 124, "valueDate": "2026-12-26", "scope": "Groupe sénatorial", "sourceId": "s34"}
+      ]
+    },
+    {
+      "entityType": "party_and_partners",
+      "name": "Les Écologistes et partenaires",
+      "officialGroups": [
+        {"chamber": "Assemblée nationale", "name": "Écologiste et Social", "members": 39, "associated": 0, "total": 39, "valueDate": "2026-12-26", "scope": "Groupe parlementaire, sans assimilation complète à un seul parti", "sourceId": "s32"},
+        {"chamber": "Sénat", "name": "Écologiste – Solidarité et Territoires", "members": null, "associated": null, "total": 15, "valueDate": "2026-12-26", "scope": "Groupe sénatorial, sans assimilation complète aux Écologistes", "sourceId": "s34"}
+      ]
+    },
+    {
+      "entityType": "party",
+      "name": "Mouvement démocrate (MoDem)",
+      "officialGroups": [
+        {"chamber": "Assemblée nationale", "name": "Les Démocrates", "members": 35, "associated": 2, "total": 37, "valueDate": "2026-12-26", "scope": "Groupe parlementaire et apparentés", "sourceId": "s32"}
+      ]
+    },
+    {
+      "entityType": "party",
+      "name": "Horizons",
+      "officialGroups": [
+        {"chamber": "Assemblée nationale", "name": "Horizons & Indépendants", "members": 28, "associated": 7, "total": 35, "valueDate": "2026-12-26", "scope": "Groupe comprenant également des indépendants", "sourceId": "s32"}
+      ]
+    },
+    {
+      "entityType": "cross_party_parliamentary_group",
+      "name": "Libertés, Indépendants, Outre-mer et Territoires (LIOT)",
+      "officialGroups": [
+        {"chamber": "Assemblée nationale", "name": "Libertés, Indépendants, Outre-mer et Territoires", "members": 24, "associated": 0, "total": 24, "valueDate": "2026-12-26", "scope": "Groupe interpartisan, et non parti national unique", "sourceId": "s32"}
+      ]
+    },
+    {
+      "entityType": "party_and_partners",
+      "name": "Parti communiste français (PCF) et partenaires",
+      "officialGroups": [
+        {"chamber": "Assemblée nationale", "name": "Gauche Démocrate et Républicaine", "members": 17, "associated": 0, "total": 17, "valueDate": "2026-12-26", "scope": "Tous les sièges du groupe ne sont pas attribués au PCF", "sourceId": "s32"},
+        {"chamber": "Sénat", "name": "Communiste Républicain Citoyen et Écologiste – Kanaky", "members": null, "associated": null, "total": 18, "valueDate": "2026-12-26", "scope": "Tous les sièges du groupe ne sont pas attribués au PCF", "sourceId": "s34"}
+      ]
+    },
+    {
+      "entityType": "party",
+      "name": "Union des droites pour la République (UDR)",
+      "officialGroups": [
+        {"chamber": "Assemblée nationale", "name": "Union des droites pour la République", "members": 17, "associated": 0, "total": 17, "valueDate": "2026-12-26", "scope": "Groupe parlementaire", "sourceId": "s32"},
+        {"chamber": "Sénat", "name": "Union Nationale pour les Territoires", "members": null, "associated": null, "total": 15, "valueDate": "2026-12-26", "scope": "Groupe commun RN/UDR; les 15 sièges ne sont pas attribués à la seule UDR", "sourceId": "s34"}
+      ]
+    },
+    {
+      "entityType": "senate_parliamentary_group",
+      "name": "Union Centriste et Indépendants (UC)",
+      "officialGroups": [
+        {"chamber": "Sénat", "name": "Union Centriste et Indépendants", "members": null, "associated": null, "total": 63, "valueDate": "2026-12-26", "scope": "Groupe sénatorial", "sourceId": "s34"}
+      ]
+    },
+    {
+      "entityType": "senate_parliamentary_group",
+      "name": "Rassemblement des Démocrates, Progressistes et Indépendants (RDPI)",
+      "officialGroups": [
+        {"chamber": "Sénat", "name": "Rassemblement des Démocrates, Progressistes et Indépendants", "members": null, "associated": null, "total": 16, "valueDate": "2026-12-26", "scope": "Groupe sénatorial", "sourceId": "s34"}
+      ]
+    },
+    {
+      "entityType": "senate_parliamentary_group",
+      "name": "Rassemblement Démocratique et Social Européen (RDSE)",
+      "officialGroups": [
+        {"chamber": "Sénat", "name": "Rassemblement Démocratique et Social Européen", "members": null, "associated": null, "total": 18, "valueDate": "2026-12-26", "scope": "Groupe sénatorial", "sourceId": "s34"}
+      ]
+    },
+    {
+      "entityType": "senate_parliamentary_group",
+      "name": "Les Indépendants – République et Territoires",
+      "officialGroups": [
+        {"chamber": "Sénat", "name": "Les Indépendants – République et Territoires", "members": null, "associated": null, "total": 14, "valueDate": "2026-12-26", "scope": "Groupe sénatorial", "sourceId": "s34"}
+      ]
+    }
+  ],
+  "military": {
+    "overview": {
+      "budget2026": [
+        {"value": 58.7, "unit": "billion_EUR", "valueDate": "2026", "scope": "Budget du ministère des Armées, hors pensions", "sourceId": "s19", "dataStatus": "official_budget"},
+        {"value": 68.28, "unit": "billion_EUR", "valueDate": "2026", "scope": "Budget du ministère des Armées, pensions incluses", "sourceId": "s19", "dataStatus": "official_budget"},
+        {"value": 56.9, "unit": "billion_EUR", "valueDate": "2026", "scope": "Mission Défense, hors pensions", "sourceId": "s19", "dataStatus": "official_budget"},
+        {"value": 2.21, "unit": "percent_of_GDP", "valueDate": "2026", "scope": "Effort de défense selon la présentation ministérielle", "sourceId": "s19", "dataStatus": "official_budget_indicator"},
+        {"value": 12.0, "unit": "billion_EUR", "valueDate": "2026", "scope": "Recherche et développement de défense", "sourceId": "s19", "dataStatus": "official_budget"},
+        {"value": 1.3, "unit": "billion_EUR", "valueDate": "2026", "scope": "Innovation de défense", "sourceId": "s19", "dataStatus": "official_budget"},
+        {"value": 36.0, "unit": "billion_EUR", "valueDate": "2026-2030", "scope": "Actualisation de la LPM, enveloppe additionnelle; dont 10 milliards avant 2027", "sourceId": "s19", "dataStatus": "official_programming"}
+      ],
+      "personnel2025": [
+        {"value": 201016, "unit": "ETPT", "valueDate": "2025", "scope": "Personnel militaire du ministère; hors 1 068 élèves militaires et 913 volontaires du SMV", "sourceId": "s20", "dataStatus": "official_annual_staffing"},
+        {"value": 63704, "unit": "ETPT", "valueDate": "2025", "scope": "Personnel civil du ministère", "sourceId": "s20", "dataStatus": "official_annual_staffing"},
+        {"value": 62735, "unit": "ETPT", "valueDate": "2025", "scope": "Militaires de carrière", "sourceId": "s20", "dataStatus": "official_annual_staffing"},
+        {"value": 138280, "unit": "ETPT", "valueDate": "2025", "scope": "Militaires sous contrat; écart de 1 avec le total par arrondi", "sourceId": "s20", "dataStatus": "official_annual_staffing"}
+      ],
+      "executive": [
+        {"office": "Président de la République", "name": "Emmanuel Macron", "valueDate": "2026-12-26", "sourceId": "s39"},
+        {"office": "Premier ministre", "name": "Sébastien Lecornu", "appointmentDate": "2025-10-10", "valueDate": "2026-12-26", "sourceId": "s40"}
+      ]
+    },
+    "branches": [
+      {
+        "name": "Armée de Terre",
+        "type": "armed_service",
+        "sourceId": "s23",
+        "personnel": [
+          {"value": 110000, "unit": "military_personnel", "valueDate": "2026", "scope": "Présentation institutionnelle", "sourceId": "s23"},
+          {"value": 8000, "unit": "civilian_personnel", "valueDate": "2026", "scope": "Présentation institutionnelle", "sourceId": "s23"},
+          {"value": 29000, "unit": "reservists", "valueDate": "2026", "scope": "Réserve de l’Armée de Terre", "sourceId": "s23"},
+          {"value": 77000, "unit": "personnel", "valueDate": "2026", "scope": "Force opérationnelle terrestre", "sourceId": "s23"}
+        ],
+        "organizationNote": "90 régiments; 25 brigades, dont 7 interarmes, 7 spécialisées et 11 de soutien; un corps d’armée et deux divisions."
+      },
+      {"name": "Marine nationale", "type": "armed_service", "sourceId": "s20", "personnel": null},
+      {"name": "Armée de l’Air et de l’Espace", "type": "armed_service", "sourceId": "s20", "personnel": null},
+      {
+        "name": "Gendarmerie nationale",
+        "type": "armed_force_interior",
+        "sourceId": "s29",
+        "personnel": [
+          {"value": 140000, "unit": "active_and_reserve_personnel", "quantityQualifier": ">", "valueDate": "2026", "scope": "Ensemble actif et réserve; seuil officiel, pas effectif exact", "sourceId": "s29"},
+          {"value": 105616, "unit": "active_personnel", "valueDate": "2024-12-31", "scope": "100 299 militaires et 5 317 civils", "sourceId": "s30"},
+          {"value": 36400, "unit": "reservists", "quantityQualifier": "approximately", "valueDate": "2024-12-31", "scope": "Réserve de gendarmerie", "sourceId": "s30"}
+        ],
+        "organizationNote": "Environ 3 150 brigades territoriales; 116 escadrons de gendarmerie mobile regroupés en 18 groupements; la réserve représente 27 % de l’ensemble actif-réserve dans la publication 2026. Couverture annoncée: 96 % du territoire, 95 % des communes et 51 % de la population."
+      },
+      {
+        "name": "Commandement de l’Espace (CDE)",
+        "type": "joint_command",
+        "sourceId": "s26",
+        "personnel": [{"value": 500, "unit": "planned_personnel", "valueDate": "2030", "scope": "Objectif pour le quartier général de Toulouse; pas effectif actuel", "sourceId": "s26", "dataStatus": "official_target"}],
+        "organizationNote": "Créé en 2019 au sein de l’AAE. Commandement interarmes placé auprès du CEMA, avec commandement organique auprès du chef d’état-major de l’AAE; ce n’est pas une quatrième armée indépendante."
+      },
+      {"name": "Commandement des opérations spéciales", "type": "joint_command", "sourceId": "s20", "personnel": null},
+      {"name": "Commandement de la cyberdéfense", "type": "joint_command", "sourceId": "s20", "personnel": null},
+      {"name": "Service de santé des armées", "type": "joint_support", "sourceId": "s20", "personnel": null},
+      {"name": "Service du commissariat des armées", "type": "joint_support", "sourceId": "s20", "personnel": null},
+      {"name": "Service de l’énergie opérationnelle", "type": "joint_support", "sourceId": "s20", "personnel": null},
+      {"name": "Service interarmées des munitions", "type": "joint_support", "sourceId": "s20", "personnel": null},
+      {"name": "Service d’infrastructure de la défense", "type": "infrastructure", "sourceId": "s20", "personnel": null},
+      {"name": "Direction interarmées des réseaux d’infrastructure et des systèmes d’information", "type": "infrastructure", "sourceId": "s20", "personnel": null},
+      {"name": "Direction générale de l’armement", "type": "procurement", "sourceId": "s24", "personnel": null},
+      {"name": "Direction du renseignement militaire", "type": "intelligence", "sourceId": "s20", "personnel": null},
+      {
+        "name": "Direction générale de la sécurité extérieure (DGSE)",
+        "type": "intelligence",
+        "sourceId": "s31",
+        "personnel": [{"value": 6453, "unit": "ETPT_budget_ceiling", "valueDate": "2026", "scope": "Plafond d’emplois budgétaire, pas effectif réel", "sourceId": "s31", "dataStatus": "planned_budget_ceiling"}]
+      },
+      {
+        "name": "Direction du renseignement et de la sécurité de la défense (DRSD)",
+        "type": "intelligence",
+        "sourceId": "s31",
+        "personnel": [{"value": 1609, "unit": "ETPT_budget_ceiling", "valueDate": "2026", "scope": "Plafond d’emplois budgétaire, pas effectif réel", "sourceId": "s31", "dataStatus": "planned_budget_ceiling"}]
+      },
+      {"name": "Service de la justice militaire", "type": "joint_support", "sourceId": "s20", "personnel": null},
+      {
+        "name": "Réserves opérationnelles et réserve citoyenne",
+        "type": "reserve",
+        "sourceId": "s21",
+        "personnel": [
+          {"value": 80751, "unit": "persons", "valueDate": "2024-12-31", "scope": "Réserve opérationnelle de premier niveau, toutes armées et gendarmerie complète", "sourceId": "s21"},
+          {"value": 90996, "unit": "persons", "valueDate": "2024-12-31", "scope": "Deuxième niveau: 60 572 pour le ministère des Armées et 30 424 pour la gendarmerie", "sourceId": "s21"},
+          {"value": 7150, "unit": "persons", "valueDate": "2024-12-31", "scope": "Réserve citoyenne: 4 227 pour le ministère et 2 923 pour la gendarmerie", "sourceId": "s21"},
+          {"value": 297142, "unit": "ETPT", "valueDate": "2024-12-31", "scope": "Personnel militaire de l’ensemble des forces dans le rapport HCECM; périmètre distinct du total ministériel 2025", "sourceId": "s21"},
+          {"value": 44344, "unit": "persons_under_ESR", "valueDate": "2024-12", "scope": "Premier niveau du seul ministère des Armées, périmètre plus étroit que les 80 751 du HCECM", "sourceId": "s22"}
+        ],
+        "organizationNote": "Cible LPM: 80 000 réservistes opérationnels en 2030 et 105 000 au plus tard en 2035. Répartition du premier niveau HCECM: Terre 37,7 %, gendarmerie complète 32,5 % hors formations spécialisées, AAE 12,9 %, Marine 11,7 %, soutien et formations rattachées 4,5 %. Ces pourcentages ne sont pas convertis en effectifs précis."
+      }
+    ],
+    "equipment": [
+      {"recordType": "inventory", "service": "Armée de Terre", "category": "armoured_vehicle", "type": "Griffon", "quantity": 997, "quantityDate": "2026-end", "scope": "État capacitaire fin 2026", "sourceId": "s23", "statusNote": "Objectif de 1 900 en 2034; un extrait PDF distinct mentionnant 509 n’est pas retenu comme parc total."},
+      {"recordType": "inventory", "service": "Armée de Terre", "category": "armoured_reconnaissance_vehicle", "type": "Jaguar", "quantity": 158, "quantityDate": "2026-end", "scope": "État capacitaire fin 2026", "sourceId": "s23", "statusNote": "Objectif de 300."},
+      {"recordType": "inventory", "service": "Armée de Terre", "category": "self_propelled_mortar", "type": "MEPAC", "quantity": 8, "quantityDate": "2026-end", "scope": "État capacitaire fin 2026", "sourceId": "s23", "statusNote": "Objectif de 54 en 2028."},
+      {"recordType": "inventory", "service": "Armée de Terre", "category": "main_battle_tank", "type": "Leclerc", "quantity": 222, "quantityDate": "2026-end", "scope": "État capacitaire fin 2026", "sourceId": "s23", "statusNote": "La ligne est intitulée Char Leclerc rénové, mais il n’est pas démontré que les 222 exemplaires soient tous rénovés."},
+      {"recordType": "inventory", "service": "Armée de Terre", "category": "self_propelled_artillery", "type": "CAESAR", "quantity": 74, "quantityDate": "2026-end", "scope": "État capacitaire fin 2026", "sourceId": "s23", "statusNote": "Quantité de parc déclarée, sans donnée publique de disponibilité."},
+      {"recordType": "inventory", "service": "Armée de Terre", "category": "multiple_rocket_launcher", "type": "LRU", "quantity": 9, "quantityDate": "2026-end", "scope": "État capacitaire fin 2026", "sourceId": "s23", "statusNote": "Quantité de parc déclarée, sans donnée publique de disponibilité."},
+      {"recordType": "inventory", "service": "Armée de Terre", "category": "helicopters_all_types", "type": "Parc d’hélicoptères", "quantity": 261, "quantityDate": "2026-end", "scope": "État capacitaire fin 2026, tous types", "sourceId": "s23", "statusNote": "Aucune ventilation par modèle retenue."},
+      {"recordType": "inventory", "service": "Armée de Terre", "category": "armoured_vehicle", "type": "Serval", "quantity": null, "quantityDate": "2026-end", "scope": "État capacitaire fin 2026", "sourceId": "s23", "statusNote": "La page extraite affiche l465; 465 est incompatible avec la mention de 48 % d’un objectif de 2 000, donc aucune quantité n’est validée."},
+      {"recordType": "inventory", "service": "Armée de Terre", "category": "unmanned_aircraft_all_types", "type": "Drones", "quantity": 6500, "quantityDate": "2025", "scope": "Parc présenté par l’Armée de Terre", "sourceId": "s23", "statusNote": "Tous types confondus."},
+      {"recordType": "inventory", "service": "Armée de Terre", "category": "unmanned_aircraft_all_types", "type": "Drones", "quantity": 15000, "quantityQualifier": ">", "quantityDate": "2026", "scope": "Parc présenté par l’Armée de Terre", "sourceId": "s23", "statusNote": "Seuil officiel: plus de 15 000, tous types confondus."},
+      {"recordType": "inventory", "service": "Marine nationale", "category": "ballistic_missile_submarine", "type": "SNLE", "quantity": 4, "quantityDate": "2025-12-31", "scope": "Parc déclaré", "sourceId": "s20", "statusNote": "Ne renseigne pas la disponibilité opérationnelle individuelle."},
+      {"recordType": "inventory", "service": "Marine nationale", "category": "nuclear_attack_submarine", "type": "SNA en service", "quantity": 4, "quantityDate": "2025-12-31", "scope": "Bâtiments en service", "sourceId": "s20", "statusNote": "Un cinquième SNA était livré mais en vérification de caractéristiques; il n’est pas compté comme opérationnel."},
+      {"recordType": "inventory", "service": "Marine nationale", "category": "aircraft_carrier", "type": "Porte-avions", "quantity": 1, "quantityDate": "2025-12-31", "scope": "Parc déclaré", "sourceId": "s20", "statusNote": "Ne renseigne pas les périodes d’indisponibilité."},
+      {"recordType": "inventory", "service": "Marine nationale", "category": "amphibious_assault_ship", "type": "PHA", "quantity": 3, "quantityDate": "2025-12-31", "scope": "Parc déclaré", "sourceId": "s20", "statusNote": "Quantité de parc."},
+      {"recordType": "inventory", "service": "Marine nationale", "category": "first_rank_frigate", "type": "Frégates de premier rang", "quantity": 15, "quantityDate": "2025-12-31", "scope": "2 frégates de défense aérienne, 2 FREMM à capacité antiaérienne renforcée, 6 FREMM et 5 La Fayette dont 3 modernisées", "sourceId": "s20", "statusNote": "La répartition décrit les catégories, pas leur disponibilité."},
+      {"recordType": "inventory", "service": "Marine nationale", "category": "support_ship", "type": "BSAOM et BSAM", "quantity": 8, "quantityDate": "2025-12-31", "scope": "4 BSAOM et 4 BSAM", "sourceId": "s20", "statusNote": "Bâtiments de soutien."},
+      {"recordType": "inventory", "service": "Marine nationale", "category": "landing_craft", "type": "CTM", "quantity": 5, "quantityDate": "2025-12-31", "scope": "Engins de débarquement", "sourceId": "s20", "statusNote": "Quantité de parc."},
+      {"recordType": "inventory", "service": "Marine nationale", "category": "landing_craft", "type": "EDA-R", "quantity": 4, "quantityDate": "2025-12-31", "scope": "Engins de débarquement", "sourceId": "s20", "statusNote": "Quantité de parc."},
+      {"recordType": "inventory", "service": "Marine nationale", "category": "landing_craft", "type": "EDA-S", "quantity": 7, "quantityDate": "2025-12-31", "scope": "Engins de débarquement", "sourceId": "s20", "statusNote": "Quantité de parc."},
+      {"recordType": "inventory", "service": "Marine nationale", "category": "carrier_fighter_aircraft", "type": "Rafale Marine — total physique", "quantity": 42, "quantityDate": "2025-12-31", "scope": "Total comprenant un appareil chez Dassault pour développement", "sourceId": "s20", "statusNote": "Ne pas confondre avec les 41 à la disposition de la Marine."},
+      {"recordType": "inventory", "service": "Marine nationale", "category": "carrier_fighter_aircraft", "type": "Rafale Marine — à la disposition de la Marine", "quantity": 41, "quantityDate": "2025-12-31", "scope": "Appareils à la disposition de la Marine", "sourceId": "s20", "statusNote": "Un autre appareil est chez Dassault pour développement."},
+      {"recordType": "inventory_historical", "service": "Marine nationale", "category": "combat_and_support_ships", "type": "Ensemble des bâtiments de combat et de soutien", "quantity": 69, "quantityDate": "2024-12-31", "scope": "Catégorie agrégée de l’édition 2025, conservée avec sa date ancienne", "sourceId": "s22", "statusNote": "Ne pas additionner avec les catégories 2025 sans vérifier les doubles comptes."},
+      {"recordType": "inventory_historical", "service": "Marine nationale", "category": "patrol_frigate", "type": "Frégates de surveillance", "quantity": 6, "quantityDate": "2024-12-31", "scope": "Édition 2025", "sourceId": "s22", "statusNote": "Valeur historique."},
+      {"recordType": "inventory_historical", "service": "Marine nationale", "category": "ocean_patrol_vessel", "type": "Patrouilleurs océaniques", "quantity": 17, "quantityDate": "2024-12-31", "scope": "Édition 2025", "sourceId": "s22", "statusNote": "Valeur historique."},
+      {"recordType": "inventory_historical", "service": "Marine nationale", "category": "mine_countermeasure_vessel", "type": "Chasseurs de mines", "quantity": 8, "quantityDate": "2024-12-31", "scope": "Édition 2025", "sourceId": "s22", "statusNote": "Valeur historique."},
+      {"recordType": "inventory_historical", "service": "Marine nationale", "category": "replenishment_ship", "type": "Bâtiments ravitailleurs de forces", "quantity": 2, "quantityDate": "2024-12-31", "scope": "Édition 2025", "sourceId": "s22", "statusNote": "Valeur historique."},
+      {"recordType": "inventory_historical", "service": "Marine nationale / Gendarmerie maritime", "category": "patrol_boat", "type": "Bateaux et vedettes de la gendarmerie maritime", "quantity": 41, "quantityDate": "2024-12-31", "scope": "Édition 2025", "sourceId": "s22", "statusNote": "Valeur historique."},
+      {"recordType": "inventory_historical", "service": "Marine nationale", "category": "hydrographic_oceanographic_vessel", "type": "Bâtiments hydrographiques et océanographiques", "quantity": 4, "quantityDate": "2024-12-31", "scope": "Édition 2025", "sourceId": "s22", "statusNote": "Valeur historique."},
+      {"recordType": "inventory_historical", "service": "Marine nationale", "category": "diver_support_vessel", "type": "Bâtiments-base de plongeurs démineurs", "quantity": 7, "quantityDate": "2024-12-31", "scope": "Édition 2025", "sourceId": "s22", "statusNote": "Valeur historique."},
+      {"recordType": "inventory_historical", "service": "Marine nationale", "category": "sonar_towing_vessel", "type": "Remorqueurs de sonars", "quantity": 13, "quantityDate": "2024-12-31", "scope": "Édition 2025", "sourceId": "s22", "statusNote": "Valeur historique."},
+      {"recordType": "inventory_historical", "service": "Marine nationale", "category": "training_vessel", "type": "Bâtiments-écoles", "quantity": 13, "quantityDate": "2024-12-31", "scope": "Édition 2025", "sourceId": "s22", "statusNote": "Valeur historique."},
+      {"recordType": "inventory_historical", "service": "Marine nationale", "category": "trials_vessel", "type": "Bâtiments d’essais", "quantity": 3, "quantityDate": "2024-12-31", "scope": "Édition 2025", "sourceId": "s22", "statusNote": "Valeur historique."},
+      {"recordType": "inventory", "service": "Armée de l’Air et de l’Espace", "category": "combat_aircraft_total", "type": "Avions de combat", "quantity": 184, "quantityDate": "2025-12-31", "scope": "112 Rafale, 50 Mirage 2000D et 22 Mirage 2000-5F", "sourceId": "s20", "statusNote": "Les 7 Mirage 2000B d’entraînement sont présentés séparément et ne sont pas ajoutés au total de 184."},
+      {"recordType": "inventory", "service": "Armée de l’Air et de l’Espace", "category": "combat_aircraft", "type": "Rafale", "quantity": 112, "quantityDate": "2025-12-31", "scope": "Parc AAE", "sourceId": "s20", "statusNote": "Compris dans le total de 184."},
+      {"recordType": "inventory", "service": "Armée de l’Air et de l’Espace", "category": "combat_aircraft", "type": "Mirage 2000D", "quantity": 50, "quantityDate": "2025-12-31", "scope": "Parc AAE", "sourceId": "s20", "statusNote": "Compris dans le total de 184."},
+      {"recordType": "inventory", "service": "Armée de l’Air et de l’Espace", "category": "combat_aircraft", "type": "Mirage 2000-5F", "quantity": 22, "quantityDate": "2025-12-31", "scope": "Parc AAE", "sourceId": "s20", "statusNote": "Compris dans le total de 184."},
+      {"recordType": "inventory", "service": "Armée de l’Air et de l’Espace", "category": "training_aircraft", "type": "Mirage 2000B", "quantity": 7, "quantityDate": "2025-12-31", "scope": "Appareils d’entraînement présentés séparément", "sourceId": "s20", "statusNote": "Ne pas les ajouter une seconde fois aux 184 avions de combat."},
+      {"recordType": "inventory", "service": "Armée de l’Air et de l’Espace", "category": "transport_aircraft_total", "type": "Avions de transport", "quantity": 67, "quantityDate": "2025-12-31", "scope": "Total sans ventilation complète par modèle", "sourceId": "s20", "statusNote": "La répartition détaillée 2025 n’a pas été obtenue."},
+      {"recordType": "inventory_historical", "service": "Armée de l’Air et de l’Espace", "category": "combat_aircraft_total", "type": "Avions de combat", "quantity": 196, "quantityDate": "2023-12-31", "scope": "97 Rafale, 64 Mirage 2000D, 28 Mirage 2000-5F et 7 Mirage 2000B", "sourceId": "s25", "statusNote": "Valeur historique, non comparable sans tenir compte du changement de présentation des 2000B."},
+      {"recordType": "inventory_historical", "service": "Armée de l’Air et de l’Espace", "category": "transport_aircraft_total", "type": "Avions de transport", "quantity": 70, "quantityDate": "2023-12-31", "scope": "14 C-130H, 5 C-130J-30, 2 KC-130J, 27 CN235 et 22 A400M", "sourceId": "s25", "statusNote": "Valeur historique; ne remplace pas le total 2025 de 67."},
+      {"recordType": "inventory_historical", "service": "Armée de l’Air et de l’Espace", "category": "support_aircraft_total", "type": "Avions de soutien", "quantity": 24, "quantityDate": "2023-12-31", "scope": "3 C135FR/KC135, 12 A330 Phénix, 3 A330 ATS, 4 E-3F et 2 ALSR", "sourceId": "s25", "statusNote": "Valeur historique."},
+      {"recordType": "inventory_historical", "service": "Armée de l’Air et de l’Espace", "category": "liaison_government_aircraft_total", "type": "Avions de liaison et gouvernementaux", "quantity": 28, "quantityDate": "2023-12-31", "scope": "7 A330/Falcon et 21 TBM700/DHC6", "sourceId": "s25", "statusNote": "Valeur historique."},
+      {"recordType": "capability", "service": "Commandement de l’Espace", "category": "military_satellite_family", "type": "CERES", "quantity": null, "quantityDate": "2025-01-01", "scope": "Famille de satellites identifiée, sans quantité extraite", "sourceId": "s26", "statusNote": "Capacité de renseignement spatial; quantité non renseignée ici."},
+      {"recordType": "capability", "service": "Commandement de l’Espace", "category": "military_satellite_family", "type": "Syracuse", "quantity": null, "quantityDate": "2025-01-01", "scope": "Famille de satellites identifiée, sans quantité extraite", "sourceId": "s26", "statusNote": "Communications militaires; quantité non renseignée ici."},
+      {"recordType": "capability", "service": "Commandement de l’Espace", "category": "military_satellite_family", "type": "CSO", "quantity": null, "quantityDate": "2025-01-01", "scope": "Famille de satellites identifiée", "sourceId": "s26", "statusNote": "CSO-3 a été lancé en 2025, sans déduire ici un nombre total d’engins en orbite."},
+      {"recordType": "demonstrator", "service": "Commandement de l’Espace", "category": "space_demonstrator", "type": "Yoda", "quantity": null, "quantityDate": "2025-01-01", "scope": "Démonstrateur pour orbite géostationnaire", "sourceId": "s26", "statusNote": "Egide est présenté comme suite opérationnelle envisagée."},
+      {"recordType": "demonstrator", "service": "Commandement de l’Espace", "category": "space_demonstrator", "type": "Toutatis", "quantity": null, "quantityDate": "2025-01-01", "scope": "Démonstrateur d’actions en orbite basse", "sourceId": "s26", "statusNote": "Démonstrateur, pas capacité opérationnelle quantifiée."},
+      {"recordType": "delivery_2025", "service": "Armée de Terre", "category": "armoured_reconnaissance_vehicle", "type": "Jaguar", "quantity": 30, "quantityDate": "2025", "scope": "Livraisons de l’année 2025, pas parc total", "sourceId": "s24", "statusNote": "Flux annuel DGA."},
+      {"recordType": "delivery_2025", "service": "Armée de Terre", "category": "armoured_vehicle", "type": "Griffon", "quantity": 150, "quantityDate": "2025", "scope": "Livraisons de l’année 2025, pas parc total", "sourceId": "s24", "statusNote": "Flux annuel DGA."},
+      {"recordType": "delivery_2025", "service": "Armée de Terre", "category": "armoured_vehicle", "type": "Serval", "quantity": 113, "quantityDate": "2025", "scope": "Livraisons de l’année 2025, pas parc total", "sourceId": "s24", "statusNote": "Ne résout pas la quantité de parc illisible sur la page de l’Armée de Terre."},
+      {"recordType": "delivery_2025", "service": "Armée de Terre", "category": "self_propelled_mortar", "type": "MEPAC", "quantity": 10, "quantityDate": "2025", "scope": "Livraisons de l’année 2025, pas parc total", "sourceId": "s24", "statusNote": "Flux annuel DGA."},
+      {"recordType": "delivery_2025", "service": "Armée de Terre", "category": "main_battle_tank", "type": "Leclerc rénové", "quantity": 21, "quantityDate": "2025", "scope": "Exemplaires rénovés livrés en 2025", "sourceId": "s24", "statusNote": "Ne prouve pas que les 222 Leclerc du parc soient tous rénovés."},
+      {"recordType": "delivery_2025", "service": "Armée de l’Air et de l’Espace", "category": "combat_aircraft", "type": "Rafale", "quantity": 11, "quantityDate": "2025", "scope": "Livraisons AAE de l’année 2025, pas parc total", "sourceId": "s24", "statusNote": "Flux annuel DGA."},
+      {"recordType": "delivery_2025", "service": "Armée de l’Air et de l’Espace", "category": "tanker_transport_aircraft", "type": "A330 MRTT Phénix", "quantity": 1, "quantityDate": "2025", "scope": "Livraison de l’année 2025", "sourceId": "s24", "statusNote": "Flux annuel DGA."},
+      {"recordType": "delivery_2025", "service": "Armée de l’Air et de l’Espace", "category": "transport_aircraft", "type": "A400M", "quantity": 1, "quantityDate": "2025", "scope": "Livraison de l’année 2025", "sourceId": "s24", "statusNote": "Flux annuel DGA."},
+      {"recordType": "delivery_2025", "service": "Armée de l’Air et de l’Espace", "category": "helicopter", "type": "Caracal", "quantity": 2, "quantityDate": "2025", "scope": "Livraisons de l’année 2025", "sourceId": "s24", "statusNote": "Flux annuel DGA."},
+      {"recordType": "delivery_2025", "service": "Marine nationale", "category": "replenishment_ship", "type": "BRF Jacques Stosskopf", "quantity": 1, "quantityDate": "2025", "scope": "Premier de quatre BRF, livré en 2025", "sourceId": "s24", "statusNote": "Événement de livraison, pas total de la classe."},
+      {"recordType": "delivery_2025", "service": "Marine nationale", "category": "frigate", "type": "FDI Amiral Ronarc’h", "quantity": 1, "quantityDate": "2025", "scope": "Première FDI, livrée en 2025", "sourceId": "s24", "statusNote": "Événement de livraison; ne modifie pas mécaniquement les 15 frégates de premier rang au 2025-12-31 sans vérifier le calendrier comptable."},
+      {"recordType": "milestone_2025", "service": "Commandement de l’Espace", "category": "satellite_launch", "type": "CSO-3", "quantity": 1, "quantityDate": "2025", "scope": "Lancement effectué en 2025", "sourceId": "s24", "statusNote": "Jalon annuel, pas mesure du nombre total de satellites CSO."},
+      {"recordType": "milestone_2025", "service": "Forces nucléaires", "category": "submarine_launched_ballistic_missile", "type": "M51-3", "quantity": null, "quantityDate": "2025", "scope": "Mise en service opérationnel annoncée en 2025", "sourceId": "s24", "statusNote": "Aucun stock de missiles n’est déduit de cette annonce."},
+      {"recordType": "order_2025", "service": "Armée de l’Air et de l’Espace", "category": "airborne_early_warning_aircraft", "type": "GlobalEye", "quantity": 2, "quantityDate": "2025", "scope": "Deux premiers appareils commandés en 2025", "sourceId": "s24", "statusNote": "Commande, pas livraison ni parc en service."},
+      {"recordType": "order_2025", "service": "Marine nationale", "category": "unmanned_surface_vessel", "type": "Albatros", "quantity": 5, "quantityDate": "2025", "scope": "Cinq commandés sur douze envisagés", "sourceId": "s24", "statusNote": "Commande, pas livraison."},
+      {"recordType": "order_2025", "service": "Marine nationale", "category": "unmanned_aircraft", "type": "VSR700", "quantity": 6, "quantityDate": "2025", "scope": "Commandes de l’année 2025", "sourceId": "s24", "statusNote": "Commande, pas livraison."},
+      {"recordType": "order_2025", "service": "Marine nationale", "category": "frigate", "type": "FDI", "quantity": 1, "quantityDate": "2025", "scope": "Quatrième FDI commandée en 2025", "sourceId": "s24", "statusNote": "Commande, pas livraison."},
+      {"recordType": "program_milestone_2025", "service": "Marine nationale", "category": "future_aircraft_carrier", "type": "PA-NG", "quantity": null, "quantityDate": "2025", "scope": "Entrée en phase de réalisation", "sourceId": "s24", "statusNote": "Programme futur, pas bâtiment en service."}
+    ]
+  },
+  "economy": {
+    "macro": {
+      "observedIndicators": [
+        {"id": "gdp_real_qoq_2026q3", "value": -0.2, "unit": "percent_qoq", "valueDate": "2026-Q3", "scope": "France, PIB réel, données CVS-CJO", "sourceId": "s05", "dataStatus": "official_detailed_results", "note": "Après 0,0 % au trimestre précédent; remplace la première estimation de −0,1 % du 2026-10-30."},
+        {"id": "gdp_yoy_2026q3", "value": null, "unit": "percent_yoy", "valueDate": "2026-Q3", "scope": "France, PIB réel; taux annuel exact non établi", "sourceId": "s05", "dataStatus": "unresolved"},
+        {"id": "gdp_acquired_growth_2026q3", "value": 0.1, "unit": "percent_acquired_annual_growth", "valueDate": "2026-Q3", "scope": "France, croissance acquise à fin septembre 2026", "sourceId": "s05", "dataStatus": "official_detailed_results"},
+        {"id": "household_consumption_2026q3", "value": 0.3, "unit": "percent_qoq", "valueDate": "2026-Q3", "scope": "Consommation des ménages, CVS-CJO", "sourceId": "s05", "dataStatus": "official_detailed_results"},
+        {"id": "gfcf_2026q3", "value": -0.9, "unit": "percent_qoq", "valueDate": "2026-Q3", "scope": "Formation brute de capital fixe, CVS-CJO", "sourceId": "s05", "dataStatus": "official_detailed_results"},
+        {"id": "government_consumption_2026q3", "value": 0.3, "unit": "percent_qoq", "valueDate": "2026-Q3", "scope": "Consommation des administrations publiques, CVS-CJO", "sourceId": "s05", "dataStatus": "official_detailed_results"},
+        {"id": "domestic_final_demand_ex_inventories_contribution_2026q3", "value": 0.0, "unit": "percentage_points_qoq_GDP_contribution", "valueDate": "2026-Q3", "scope": "Demande intérieure finale hors stocks", "sourceId": "s05", "dataStatus": "official_detailed_results"},
+        {"id": "exports_2026q3", "value": -1.6, "unit": "percent_qoq", "valueDate": "2026-Q3", "scope": "Exportations, CVS-CJO", "sourceId": "s05", "dataStatus": "official_detailed_results"},
+        {"id": "imports_2026q3", "value": 0.1, "unit": "percent_qoq", "valueDate": "2026-Q3", "scope": "Importations, CVS-CJO", "sourceId": "s05", "dataStatus": "official_detailed_results"},
+        {"id": "foreign_trade_contribution_2026q3", "value": -0.6, "unit": "percentage_points_qoq_GDP_contribution", "valueDate": "2026-Q3", "scope": "Contribution du commerce extérieur", "sourceId": "s05", "dataStatus": "official_detailed_results"},
+        {"id": "inventories_contribution_2026q3", "value": 0.3, "unit": "percentage_points_qoq_GDP_contribution", "valueDate": "2026-Q3", "scope": "Contribution des variations de stocks", "sourceId": "s05", "dataStatus": "official_detailed_results"},
+        {"id": "household_saving_rate_2026q3", "value": 17.4, "unit": "percent_of_gross_disposable_income", "valueDate": "2026-Q3", "scope": "Taux d’épargne des ménages", "sourceId": "s05", "dataStatus": "official_detailed_results"},
+        {"id": "nonfinancial_corporations_margin_rate_2026q3", "value": 31.6, "unit": "percent_of_value_added", "valueDate": "2026-Q3", "scope": "Taux de marge des sociétés non financières", "sourceId": "s05", "dataStatus": "official_detailed_results"},
+        {"id": "unemployment_rate_2026q3", "value": 8.2, "unit": "percent_of_labour_force", "valueDate": "2026-Q3", "scope": "France entière, 15 ans ou plus, résidence ordinaire, moyenne trimestrielle CVS, sens du BIT", "sourceId": "s08", "dataStatus": "official_statistics", "note": "Marge d’incertitude d’environ ±0,3 point sur le niveau et sur la variation trimestrielle."},
+        {"id": "unemployed_persons_2026q3", "value": 2630000, "unit": "persons", "valueDate": "2026-Q3", "scope": "France entière, chômage au sens du BIT", "sourceId": "s08", "dataStatus": "official_statistics"},
+        {"id": "unemployment_qoq_change_2026q3", "value": -0.1, "unit": "percentage_points_qoq", "valueDate": "2026-Q3", "scope": "Variation du taux de chômage BIT; baisse de 47 000 personnes", "sourceId": "s08", "dataStatus": "official_statistics", "note": "Marge d’incertitude d’environ ±0,3 point."},
+        {"id": "unemployment_yoy_change_2026q3", "value": 0.4, "unit": "percentage_points_yoy", "valueDate": "2026-Q3", "scope": "Variation du taux de chômage BIT; hausse de 150 000 personnes sur un an", "sourceId": "s08", "dataStatus": "official_statistics"},
+        {"id": "long_term_unemployment_rate_2026q3", "value": 2.1, "unit": "percent_of_labour_force", "valueDate": "2026-Q3", "scope": "Chômage de longue durée, France entière", "sourceId": "s08", "dataStatus": "official_statistics"},
+        {"id": "long_term_unemployed_persons_2026q3", "value": 680000, "unit": "persons", "valueDate": "2026-Q3", "scope": "Chômage de longue durée, France entière", "sourceId": "s08", "dataStatus": "official_statistics"},
+        {"id": "employment_rate_15_64_2026q3", "value": 69.1, "unit": "percent_of_population_15_64", "valueDate": "2026-Q3", "scope": "Taux d’emploi des 15–64 ans", "sourceId": "s08", "dataStatus": "official_statistics"},
+        {"id": "cpi_yoy_2026_11", "value": 2.8, "unit": "percent_yoy", "valueDate": "2026-11", "scope": "IPC, résultats définitifs", "sourceId": "s09", "dataStatus": "final_official_statistics", "note": "Ne pas confondre avec l’IPCH ni avec l’estimation provisoire de 2,9 %."},
+        {"id": "cpi_mom_2026_11", "value": -0.7, "unit": "percent_mom", "valueDate": "2026-11", "scope": "IPC, résultats définitifs", "sourceId": "s09", "dataStatus": "final_official_statistics"},
+        {"id": "hicp_yoy_2026_11", "value": 3.1, "unit": "percent_yoy", "valueDate": "2026-11", "scope": "IPCH, résultats définitifs", "sourceId": "s09", "dataStatus": "final_official_statistics", "note": "Ne pas confondre avec l’IPC ni avec l’estimation provisoire de 3,2 %."},
+        {"id": "hicp_mom_2026_11", "value": -0.8, "unit": "percent_mom", "valueDate": "2026-11", "scope": "IPCH, résultats définitifs", "sourceId": "s09", "dataStatus": "final_official_statistics"},
+        {"id": "core_inflation_isj_yoy_2026_11", "value": 1.5, "unit": "percent_yoy", "valueDate": "2026-11", "scope": "Indice sous-jacent ISJ", "sourceId": "s09", "dataStatus": "final_official_statistics"},
+        {"id": "maastricht_debt_amount_2026q3", "value": 3631.2, "unit": "billion_EUR", "valueDate": "2026-Q3-end", "scope": "Dette des administrations publiques au sens de Maastricht, non CVS-CJO", "sourceId": "s10", "dataStatus": "official_revisable"},
+        {"id": "maastricht_debt_gdp_2026q3", "value": 119.6, "unit": "percent_of_GDP", "valueDate": "2026-Q3-end", "scope": "Dette APU au sens de Maastricht; après 118,9 % au trimestre précédent", "sourceId": "s10", "dataStatus": "official_revisable"},
+        {"id": "maastricht_debt_quarterly_change_2026q3", "value": 37.4, "unit": "billion_EUR_qoq_change", "valueDate": "2026-Q3", "scope": "Augmentation de la dette brute APU; ne pas assimiler au déficit", "sourceId": "s10", "dataStatus": "official_revisable"},
+        {"id": "net_public_debt_amount_2026q3", "value": 3409.8, "unit": "billion_EUR", "valueDate": "2026-Q3-end", "scope": "Dette nette des administrations publiques", "sourceId": "s10", "dataStatus": "official_revisable"},
+        {"id": "net_public_debt_gdp_2026q3", "value": 112.3, "unit": "percent_of_GDP", "valueDate": "2026-Q3-end", "scope": "Dette nette APU", "sourceId": "s10", "dataStatus": "official_revisable"},
+        {"id": "net_public_debt_quarterly_change_2026q3", "value": 44.7, "unit": "billion_EUR_qoq_change", "valueDate": "2026-Q3", "scope": "Augmentation de la dette nette; tient compte d’actifs et passifs financiers distincts", "sourceId": "s10", "dataStatus": "official_revisable"},
+        {"id": "public_deficit_2025", "value": 5.1, "unit": "percent_of_GDP", "valueDate": "2025", "scope": "Déficit des administrations publiques", "sourceId": "s11", "dataStatus": "official_annual_reference"},
+        {"id": "maastricht_debt_gdp_2025", "value": 115.6, "unit": "percent_of_GDP", "valueDate": "2025-end", "scope": "Dette APU au sens de Maastricht", "sourceId": "s11", "dataStatus": "official_annual_reference"},
+        {"id": "public_deficit_2026q3", "value": null, "unit": "percent_of_GDP_CVS_CJO", "valueDate": "2026-Q3", "scope": "Déficit trimestriel APU exact non établi", "sourceId": "s10", "dataStatus": "unresolved", "note": "Ne pas déduire le déficit de la variation de dette: la dette est non CVS-CJO, le déficit trimestriel est CVS-CJO et les actifs financiers diffèrent des passifs."}
+      ],
+      "forecasts": [
+        {"id": "bdf_real_gdp_growth_2026", "value": 0.2, "unit": "percent_annual_average_growth", "valueDate": "2026", "scope": "PIB réel, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_real_gdp_growth_2027", "value": 0.5, "unit": "percent_annual_average_growth", "valueDate": "2027", "scope": "PIB réel, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_real_gdp_growth_2028", "value": 1.0, "unit": "percent_annual_average_growth", "valueDate": "2028", "scope": "PIB réel, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_real_gdp_growth_2029", "value": 1.2, "unit": "percent_annual_average_growth", "valueDate": "2029", "scope": "PIB réel, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_hicp_2026", "value": 2.5, "unit": "percent_annual_average", "valueDate": "2026", "scope": "IPCH, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_hicp_2027", "value": 2.9, "unit": "percent_annual_average", "valueDate": "2027", "scope": "IPCH, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_hicp_2028", "value": 2.1, "unit": "percent_annual_average", "valueDate": "2028", "scope": "IPCH, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_hicp_2029", "value": 1.8, "unit": "percent_annual_average", "valueDate": "2029", "scope": "IPCH, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_hicp_ex_energy_food_2026", "value": 1.5, "unit": "percent_annual_average", "valueDate": "2026", "scope": "IPCH hors énergie et alimentation, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_hicp_ex_energy_food_2027", "value": 2.6, "unit": "percent_annual_average", "valueDate": "2027", "scope": "IPCH hors énergie et alimentation, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_hicp_ex_energy_food_2028", "value": 2.4, "unit": "percent_annual_average", "valueDate": "2028", "scope": "IPCH hors énergie et alimentation, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_hicp_ex_energy_food_2029", "value": 2.2, "unit": "percent_annual_average", "valueDate": "2029", "scope": "IPCH hors énergie et alimentation, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_public_deficit_2026", "value": 5.5, "unit": "percent_of_GDP", "valueDate": "2026", "scope": "Déficit APU, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_unemployment_peak_2027", "value": 8.4, "unit": "percent_of_labour_force", "valueDate": "2027", "scope": "Pic projeté du chômage, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true},
+        {"id": "bdf_unemployment_2029", "value": 8.0, "unit": "percent_of_labour_force", "valueDate": "2029", "scope": "Chômage projeté, scénario central Banque de France de décembre 2026", "sourceId": "s12", "dataStatus": "forecast", "forecast": true}
+      ],
+      "forecastAssumptions": "Hypothèses techniques de l’Eurosystème arrêtées au 2026-11-27. La projection tient compte des comptes détaillés du troisième trimestre et de l’inflation provisoire de novembre. Faute de budget adopté, les hypothèses budgétaires reposent sur les PLF/PLFSS 2027 initiaux. Risques identifiés: inflation à la hausse et activité à la baisse. Toutes les valeurs de forecasts sont des projections, pas des réalisations."
+    },
+    "energy": {
+      "indicators": [
+        {"id": "rte_electricity_generation_2025", "value": 547.5, "unit": "TWh", "valueDate": "2025", "scope": "France métropolitaine, périmètre RTE", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_electricity_generation_change_twh_2025", "value": 8.2, "unit": "TWh_yoy_change", "valueDate": "2025", "scope": "France métropolitaine, périmètre RTE", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_electricity_generation_change_percent_2025", "value": 1.5, "unit": "percent_yoy", "valueDate": "2025", "scope": "France métropolitaine, périmètre RTE", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_low_carbon_generation_2025", "value": 521.1, "unit": "TWh", "valueDate": "2025", "scope": "Nucléaire et renouvelables, France métropolitaine; record historique", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_decarbonised_share_2025", "value": 95.0, "unit": "percent_of_generation", "quantityQualifier": ">", "valueDate": "2025", "scope": "Part de production décarbonée, France métropolitaine", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_fossil_thermal_generation_2025", "value": 18.7, "unit": "TWh", "valueDate": "2025", "scope": "Production thermique fossile, France métropolitaine; minimum pour la deuxième année consécutive", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_fossil_generation_share_2025", "value": 4.0, "unit": "percent_of_generation", "quantityQualifier": "<", "valueDate": "2025", "scope": "Gaz, charbon et fioul, France métropolitaine", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_installed_capacity_2025", "value": 164.5, "unit": "GW", "valueDate": "2025-end", "scope": "Toutes filières, France métropolitaine, Flamanville 3 de 1,6 GW inclus", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_solar_capacity_2025", "value": 30.4, "unit": "GW", "valueDate": "2025-end", "scope": "France métropolitaine; puissance solaire supérieure pour la première fois à l’hydraulique", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_solar_capacity_additions_2025", "value": 5.9, "unit": "GW_added_during_year", "valueDate": "2025", "scope": "France métropolitaine", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_hydro_capacity_2025", "value": 25.7, "unit": "GW", "valueDate": "2025-end", "scope": "France métropolitaine", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_onshore_wind_capacity_2025", "value": 23.9, "unit": "GW", "valueDate": "2025-end", "scope": "France métropolitaine", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_onshore_wind_capacity_additions_2025", "value": 0.9, "unit": "GW_added_during_year", "valueDate": "2025", "scope": "France métropolitaine", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_offshore_wind_capacity_2025", "value": 1.9, "unit": "GW", "valueDate": "2025-end", "scope": "France métropolitaine", "sourceId": "s13", "dataStatus": "official_annual_balance", "corroboratingSourceId": "s16"},
+        {"id": "rte_offshore_wind_capacity_additions_2025", "value": 0.4, "unit": "GW_added_during_year", "valueDate": "2025", "scope": "France métropolitaine", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_new_capacity_all_sources_2025", "value": 8.7, "unit": "GW_added_during_year", "valueDate": "2025", "scope": "Toutes filières, France métropolitaine", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_fossil_thermal_capacity_change_2025", "value": -0.2, "unit": "GW_capacity_change", "valueDate": "2025", "scope": "Capacités thermiques fossiles, France métropolitaine", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_net_exports_december_2025", "value": 10.5, "unit": "TWh_net_exports_in_month", "valueDate": "2025-12", "scope": "Record mensuel d’exportations nettes, France métropolitaine", "sourceId": "s13", "dataStatus": "official_annual_balance"},
+        {"id": "rte_nuclear_generation_2025", "value": null, "unit": "TWh", "valueDate": "2025", "scope": "Production nucléaire distincte non extraite du texte vérifié", "sourceId": "s13", "dataStatus": "unresolved"},
+        {"id": "rte_renewable_generation_2025", "value": null, "unit": "TWh", "valueDate": "2025", "scope": "Production renouvelable agrégée distincte non extraite; ne pas calculer par soustraction sans nucléaire vérifié", "sourceId": "s13", "dataStatus": "unresolved"},
+        {"id": "rte_gross_exports_2025", "value": null, "unit": "TWh", "valueDate": "2025", "scope": "Exportations brutes annuelles non extraites", "sourceId": "s13", "dataStatus": "unresolved"},
+        {"id": "rte_gross_imports_2025", "value": null, "unit": "TWh", "valueDate": "2025", "scope": "Importations brutes annuelles non extraites", "sourceId": "s13", "dataStatus": "unresolved"},
+        {"id": "sdes_primary_energy_production_2025", "value": 1603, "unit": "TWh", "valueDate": "2025", "scope": "France métropolitaine et cinq DROM, données provisoires SDES", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_primary_energy_production_growth_2025", "value": 2.0, "unit": "percent_yoy", "valueDate": "2025", "scope": "France métropolitaine et cinq DROM, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_energy_independence_2025", "value": 62.7, "unit": "percent", "valueDate": "2025", "scope": "France métropolitaine et cinq DROM; maximum depuis 1970; le nucléaire est compté comme production nationale selon la convention statistique internationale malgré l’uranium importé", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_energy_independence_change_2025", "value": 1.7, "unit": "percentage_points_yoy", "valueDate": "2025", "scope": "France métropolitaine et cinq DROM, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_energy_bill_2025", "value": 45.8, "unit": "billion_EUR", "valueDate": "2025", "scope": "Facture énergétique, France métropolitaine et cinq DROM, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_energy_bill_change_2025", "value": -21.0, "unit": "percent_yoy", "valueDate": "2025", "scope": "Facture énergétique, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_final_energy_consumption_2025", "value": 1495, "unit": "TWh", "valueDate": "2025", "scope": "Consommation énergétique finale, France métropolitaine et cinq DROM, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_final_energy_consumption_change_2025", "value": -0.3, "unit": "percent_yoy", "valueDate": "2025", "scope": "Consommation finale sans correction climatique, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_climate_corrected_final_consumption_change_2025", "value": -1.6, "unit": "percent_yoy", "valueDate": "2025", "scope": "Consommation finale corrigée des variations climatiques, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_primary_energy_consumption_change_2025", "value": -0.8, "unit": "percent_yoy", "valueDate": "2025", "scope": "Consommation primaire, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_net_physical_energy_deficit_2025", "value": 1023, "unit": "TWh_net_physical_deficit", "valueDate": "2025", "scope": "Ampleur du déficit physique net des échanges d’énergie; France métropolitaine et cinq DROM, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics", "note": "Valeur positive exprimant la magnitude du déficit, et non un excédent."},
+        {"id": "sdes_net_physical_energy_deficit_change_2025", "value": -3.5, "unit": "percent_yoy", "valueDate": "2025", "scope": "Variation du déficit physique net, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_net_physical_energy_deficit_change_since_2022", "value": -23.4, "unit": "percent_change_since_2022", "valueDate": "2025", "scope": "Variation du déficit physique net par rapport à 2022, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_net_electricity_exports_2025", "value": 94, "unit": "TWh_net_exports", "valueDate": "2025", "scope": "Solde net des échanges d’électricité, périmètre SDES, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"},
+        {"id": "sdes_net_electricity_exports_2024", "value": 90, "unit": "TWh_net_exports", "valueDate": "2024", "scope": "Solde net des échanges d’électricité, comparaison publiée dans le bilan 2025", "sourceId": "s17", "dataStatus": "official_comparison"},
+        {"id": "sdes_net_electricity_exports_2023", "value": 50, "unit": "TWh_net_exports", "valueDate": "2023", "scope": "Solde net des échanges d’électricité, comparaison publiée dans le bilan 2025", "sourceId": "s17", "dataStatus": "official_comparison"},
+        {"id": "sdes_electricity_generation_2025", "value": 559, "unit": "TWh", "valueDate": "2025", "scope": "France métropolitaine et cinq DROM, périmètre SDES plus large que RTE, données provisoires corrigées", "sourceId": "s18", "dataStatus": "provisional_official_statistics_corrected"},
+        {"id": "sdes_electricity_generation_growth_2025", "value": 2.1, "unit": "percent_yoy", "valueDate": "2025", "scope": "Périmètre SDES, données provisoires", "sourceId": "s17", "dataStatus": "provisional_official_statistics"}
+      ],
+      "perimeterNote": "Les 547,5 TWh de RTE et les 559 TWh du SDES ne sont pas substituables: le premier porte sur la France métropolitaine et le second sur la métropole et les cinq DROM, avec des conventions statistiques propres. Les données SDES 2025 sont provisoires; celles de RTE sont le bilan annuel du gestionnaire de réseau."
+    },
+    "demography": {
+      "indicators": [
+        {"id": "population_total_2026_01_01", "value": 69082000, "unit": "persons", "valueDate": "2026-01-01", "scope": "France entière, estimation provisoire", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "population_metropolitan_2026_01_01", "value": 66800000, "unit": "persons_rounded", "valueDate": "2026-01-01", "scope": "France métropolitaine, valeur arrondie, estimation provisoire", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "population_five_overseas_departments_2026_01_01", "value": 2300000, "unit": "persons_rounded", "valueDate": "2026-01-01", "scope": "Cinq départements et régions d’outre-mer, valeur arrondie, estimation provisoire", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "population_share_65_plus_2026_01_01", "value": 22.2, "unit": "percent_of_population", "valueDate": "2026-01-01", "scope": "France entière, estimation provisoire", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "population_share_under_20_2026_01_01", "value": 22.5, "unit": "percent_of_population", "valueDate": "2026-01-01", "scope": "France entière, estimation provisoire", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "population_share_75_plus_2026_01_01", "value": 11.1, "unit": "percent_of_population", "valueDate": "2026-01-01", "scope": "France entière, estimation provisoire", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "population_growth_2025", "value": 0.25, "unit": "percent_annual_growth", "valueDate": "2025", "scope": "France entière, hors ajustement statistique, estimation provisoire", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "live_births_2025", "value": 645000, "unit": "persons", "valueDate": "2025", "scope": "Naissances vivantes, France entière, données provisoires", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "deaths_2025", "value": 651000, "unit": "persons", "valueDate": "2025", "scope": "Décès, France entière, données provisoires", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "natural_balance_2025", "value": -6000, "unit": "persons", "valueDate": "2025", "scope": "Solde naturel, France entière; premier solde négatif depuis la fin de la Seconde Guerre mondiale, données provisoires", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "net_migration_2025", "value": 176000, "unit": "persons", "valueDate": "2025", "scope": "Solde migratoire, France entière, estimation provisoire", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "statistical_adjustment_2025", "value": 60000, "unit": "persons", "valueDate": "2025", "scope": "Ajustement statistique, France entière, estimation provisoire; séparé du solde migratoire", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "total_fertility_rate_2025", "value": 1.56, "unit": "children_per_woman", "valueDate": "2025", "scope": "Indicateur conjoncturel de fécondité, France entière, données provisoires", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "total_fertility_rate_2024", "value": 1.61, "unit": "children_per_woman", "valueDate": "2024", "scope": "Valeur de comparaison publiée dans le bilan démographique 2025", "sourceId": "s01", "dataStatus": "official_comparison"},
+        {"id": "births_yoy_change_2025", "value": -2.1, "unit": "percent_yoy", "valueDate": "2025", "scope": "Naissances, France entière, données provisoires", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "births_change_since_2010_2025", "value": -24.0, "unit": "percent_change_since_2010", "valueDate": "2025", "scope": "Naissances, France entière, données provisoires", "sourceId": "s01", "dataStatus": "provisional_official_statistics"},
+        {"id": "life_expectancy_women_2025", "value": 85.9, "unit": "years", "valueDate": "2025", "scope": "Espérance de vie à la naissance des femmes, France entière, données provisoires", "sourceId": "s01", "dataStatus": "provisional_official_statistics", "corroboratingSourceId": "s04"},
+        {"id": "life_expectancy_men_2025", "value": 80.3, "unit": "years", "valueDate": "2025", "scope": "Espérance de vie à la naissance des hommes, France entière, données provisoires", "sourceId": "s01", "dataStatus": "provisional_official_statistics", "corroboratingSourceId": "s04"},
+        {"id": "infant_mortality_2025", "value": 4.0, "unit": "per_thousand_live_births", "valueDate": "2025", "scope": "Mortalité infantile, France entière, données provisoires", "sourceId": "s01", "dataStatus": "provisional_official_statistics"}
+      ]
+    }
+  },
+  "scenarioHooks": [
+    {
+      "id": "hook_01_space_synchronisation",
+      "title": "Perte de synchronisation CSO/Syracuse au-dessus de la zone d’opération",
+      "fictional": true,
+      "disclaimer": "Ceci est un élément de scénario fictif, ni une prévision ni un événement réel — это вымышленный сценарный элемент, не прогноз и не реальное событие.",
+      "hook": "Une désynchronisation fictive entre les fonctions d’observation CSO et de communications Syracuse impose de choisir entre continuité du commandement, ralentissement du cycle de décision et recours à des moyens alliés. Le dossier réel confirme seulement l’existence des familles CSO et Syracuse, pas une telle panne."
+    },
+    {
+      "id": "hook_02_kourou_grid",
+      "title": "Charge simultanée sur Kourou et le système énergétique local",
+      "fictional": true,
+      "disclaimer": "Ceci est un élément de scénario fictif, ni une prévision ni un événement réel — это вымышленный сценарный элемент, не прогноз и не реальное событие.",
+      "hook": "Une campagne fictive de lancements à Kourou coïncide avec une contrainte prolongée sur le réseau local, obligeant à arbitrer entre séquence spatiale, continuité des services civils et résilience logistique. Les chiffres RTE métropolitains ne doivent pas être appliqués à la Guyane."
+    },
+    {
+      "id": "hook_03_reserve_accounting",
+      "title": "Controverse sur la mobilisation de la réserve causée par des périmètres comptables différents",
+      "fictional": true,
+      "disclaimer": "Ceci est un élément de scénario fictif, ni une prévision ni un événement réel — это вымышленный сценарный элемент, не прогноз и не реальное событие.",
+      "hook": "Lors d’une mobilisation fictive, les acteurs utilisent indistinctement 44 344, 80 751 et les catégories de second niveau ou de réserve citoyenne; la crise porte sur la disponibilité réelle et la chaîne de commandement, non sur un simple total agrégé."
+    },
+    {
+      "id": "hook_04_carrier_indopacific",
+      "title": "Indisponibilité prolongée du porte-avions pendant des opérations indo-pacifiques",
+      "fictional": true,
+      "disclaimer": "Ceci est un élément de scénario fictif, ni une prévision ni un événement réel — это вымышленный сценарный элемент, не прогноз и не реальное событие.",
+      "hook": "L’unique porte-avions devient fictivement indisponible pendant une crise indo-pacifique, ce qui impose de reconfigurer escorte, aviation embarquée, soutien logistique et coopération avec des partenaires. Aucune indisponibilité réelle n’est affirmée."
+    },
+    {
+      "id": "hook_05_industry_energy",
+      "title": "Concurrence entre production de défense et consommation énergétique civile",
+      "fictional": true,
+      "disclaimer": "Ceci est un élément de scénario fictif, ni une prévision ni un événement réel — это вымышленный сценарный элемент, не прогноз и не реальное событие.",
+      "hook": "Une accélération fictive des programmes de munitions et de véhicules coïncide avec une pointe de consommation civile; le scénario teste les priorités d’allocation, les stocks et les délais industriels sans déduire une pénurie réelle du très faible taux fossile du mix électrique."
+    },
+    {
+      "id": "hook_06_political_mandate",
+      "title": "Crise politique modifiant le mandat de l’opération",
+      "fictional": true,
+      "disclaimer": "Ceci est un élément de scénario fictif, ni une prévision ni un événement réel — это вымышленный сценарный элемент, не прогноз и не реальное событие.",
+      "hook": "Une crise fictive entre l’exécutif et des coalitions parlementaires change le mandat, la durée et les règles d’engagement d’une opération; les totaux de groupes ne sont pas traités comme des blocs partisans monolithiques."
+    }
+  ],
+  "researchGaps": [
+    {"id": "gap_reserve_2025_table", "issue": "La table du ministère sur la réserve de décembre 2025 est une image dans le PDF et ses valeurs n’ont pas été extraites.", "consequence": "Les derniers totaux détaillés vérifiés restent ceux du HCECM au 2024-12-31 et le périmètre ministériel de décembre 2024."},
+    {"id": "gap_griffon_997_509", "issue": "La page de l’Armée de Terre donne 997 Griffon, tandis qu’un extrait PDF 2026 mentionne 509 GRIFFON, dont GRIFFON ART.", "consequence": "997 est conservé avec sa mention d’état capacitaire fin 2026; 509 n’est pas traité comme parc total, faute de périmètre clarifié."},
+    {"id": "gap_serval_corruption", "issue": "La page extraite affiche l465 pour le Serval et 48 % d’un objectif de 2 000, mentions arithmétiquement incompatibles.", "consequence": "La quantité de parc Serval reste null; les 113 livraisons de 2025 sont tenues séparément."},
+    {"id": "gap_leclerc_renove", "issue": "La ligne de 222 Leclerc est intitulée Char Leclerc rénové.", "consequence": "Il n’est pas affirmé que les 222 chars sont tous rénovés; seules les 21 livraisons rénovées de 2025 sont explicitement qualifiées."},
+    {"id": "gap_transport_aircraft_2025", "issue": "La ventilation complète des 67 avions de transport AAE au 2025-12-31 n’a pas été obtenue.", "consequence": "Le total est conservé sans répartition; la ventilation 2023 reste historique et ne le remplace pas."},
+    {"id": "gap_readiness_stocks_classified_staff", "issue": "La disponibilité opérationnelle, les stocks de munitions et les effectifs détaillés du renseignement et des forces spéciales ne sont pas publics dans les sources retenues.", "consequence": "Aucun taux de disponibilité, stock réel ou effectif classifié n’est estimé. Les nombres DGSE et DRSD sont seulement des plafonds ETPT 2026."},
+    {"id": "gap_asof_statistical_lag", "issue": "La date du dossier, 2026-12-26, est postérieure aux derniers vents statistiques disponibles: PIB, chômage et dette au troisième trimestre 2026, inflation en novembre 2026, énergie et démographie principalement en 2025.", "consequence": "Les valeurs ne sont pas présentées comme des observations simultanées au 2026-12-26."},
+    {"id": "gap_groups_not_parties", "issue": "Les groupes parlementaires ne coïncident pas nécessairement avec les partis ou coalitions.", "consequence": "Les sièges de groupe ne sont pas attribués automatiquement à un parti; l’UNT est une commune RN/UDR et non un parti national distinct."},
+    {"id": "gap_government_composition", "issue": "L’extraction de la page de composition du gouvernement est incomplète et sa structure éditoriale est incohérente pour établir un cabinet exhaustif.", "consequence": "Seuls le président et le Premier ministre sont retenus; aucune liste complète des ministres n’est reconstruite."},
+    {"id": "gap_2024_interior_results", "issue": "Aucune page officielle distincte du ministère de l’Intérieur donnant une synthèse vérifiée des élections législatives de 2024 n’a été retrouvée.", "consequence": "Aucun nombre de sièges par parti pour 2024 n’est inventé; les effectifs vivants des groupes au 2026-12-26 sont utilisés à la place."},
+    {"id": "gap_gdp_yoy_2026q3", "issue": "Le taux annuel exact du PIB au troisième trimestre 2026 n’a pas été établi à partir des tableaux accessibles.", "consequence": "La valeur reste null; seule la variation trimestrielle de −0,2 % et la croissance acquise de +0,1 % sont utilisées."},
+    {"id": "gap_public_deficit_2026q3", "issue": "Le déficit APU trimestriel CVS-CJO du troisième trimestre 2026 n’a pas été extrait.", "consequence": "La valeur reste null; la hausse de la dette n’est pas utilisée comme approximation du déficit."},
+    {"id": "gap_rte_generation_trade_breakdown", "issue": "La production nucléaire séparée, la production renouvelable agrégée et les exportations et importations brutes annuelles de RTE n’ont pas été extraites du texte vérifié.", "consequence": "Ces valeurs restent null; les renouvelables ne sont pas calculées par soustraction du total bas carbone sans production nucléaire vérifiée."},
+    {"id": "gap_rte_publication_date", "issue": "La date précise de publication du bilan électrique RTE 2025 n’a pas été confirmée.", "consequence": "publicationDate reste null pour s13, s14 et s15; le mois visible dans les URL n’est pas transformé en jour de publication."}
+  ]
+}

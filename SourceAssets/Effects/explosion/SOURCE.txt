@@ -1,0 +1,11 @@
+ORIGINAL EXPLOSION FLIPBOOK FRAMES
+
+explosion_00.png through explosion_09.png are original deterministic Pillow
+renderings made by game/tools/prepare_unit_art.py on 2026-12-26.
+No third-party images, textures or pixels are included.
+
+Format: 256x256 RGBA, transparent background, common centre (128,128).
+Sequence: flash, expansion, peak fire, smoke transition, dissipation.
+Suggested starting playback: 12-15 fps, one-shot; engine testing remains pending.
+
+Parent documentation: ../SOURCE.txt and game/design/art-sourcing.md

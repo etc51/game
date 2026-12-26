@@ -1,0 +1,1789 @@
+{
+  "country": {
+    "name": "China",
+    "officialName": "People's Republic of China",
+    "iso3": "CHN",
+    "observationDate": "2026-12-26",
+    "sourceRefs": [
+      "S-CONST"
+    ]
+  },
+  "iso3": "CHN",
+  "asOf": "2026-12-26",
+  "sources": [
+    {
+      "id": "S-CONST",
+      "title": "Constitution of the People's Republic of China",
+      "publisher": "The State Council of the People's Republic of China",
+      "url": "https://english.www.gov.cn/archive/lawsregulations/201911/20/content_WS5ed8856ec6d0b3f0e9499913.html",
+      "publicationDate": "2019-11-20",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Official consolidated text page; includes the amendment adopted on 2018-03-11."
+    },
+    {
+      "id": "S-PARTIES",
+      "title": "China's Political Party System: Cooperation and Consultation",
+      "publisher": "The State Council Information Office of the People's Republic of China",
+      "url": "https://english.www.gov.cn/archive/whitepaper/202106/25/content_WS60d68273c6d0df57f98dbea5.html",
+      "publicationDate": "2021-06-25",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Official description of the CPC and the eight other political parties; the CPPCC is not a political party."
+    },
+    {
+      "id": "S-PLA-2024",
+      "title": "Regular Press Conference: Information Support Force and the PLA service-arm structure",
+      "publisher": "Ministry of National Defense of the People's Republic of China",
+      "url": "http://eng.mod.gov.cn/xb/News_213114/NewsRelease/16302635.html",
+      "publicationDate": "2024-04-22",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Transcript of the 2024-04-19 briefing; authoritative baseline for four services and four arms."
+    },
+    {
+      "id": "S-NDWP-2019",
+      "title": "China's National Defense in the New Era",
+      "publisher": "The State Council Information Office of the People's Republic of China",
+      "url": "https://english.www.gov.cn/archive/whitepaper/201907/24/content_WS5d3941ddc6d08408f502283d.html",
+      "publicationDate": "2019-07-24",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Historical official baseline for theater commands, active and reserve components, the PAP and militia; the 2024 service-arm structure supersedes earlier organizational descriptions where they differ."
+    },
+    {
+      "id": "S-BUDGET-2026",
+      "title": "China's 2026 defense budget",
+      "publisher": "Ministry of National Defense of the People's Republic of China",
+      "url": "http://eng.mod.gov.cn/2025xb/P/16447711.html",
+      "publicationDate": "2026-03-10",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Separates the national general public budget defense figure from central government expenditure."
+    },
+    {
+      "id": "S-SIPRI-MILEX-2026",
+      "title": "Global military spending rise continues as European and Asian expenditures surge",
+      "publisher": "Stockholm International Peace Research Institute",
+      "url": "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge",
+      "publicationDate": "2026-04-27",
+      "accessDate": "2026-12-26",
+      "sourceType": "external_assessment",
+      "language": "en",
+      "notes": "SIPRI estimates use a different and broader methodology than China's official defense budget; figures are not directly comparable."
+    },
+    {
+      "id": "S-DOD-2025",
+      "title": "Military and Security Developments Involving the People's Republic of China 2025",
+      "publisher": "United States Department of Defense",
+      "url": "https://media.defense.gov/2025/Dec/23/2003849070/-1/-1/1/annual-report-to-congress-military-and-security-developments-involving-the-peoples-republic-of-china-2025.pdf",
+      "publicationDate": "2025-12-23",
+      "accessDate": "2026-12-26",
+      "sourceType": "external_assessment",
+      "language": "en",
+      "notes": "External assessment, not a Chinese disclosure. Used only for the nuclear-stockpile statements verified in the report."
+    },
+    {
+      "id": "S-SIPRI-NUCLEAR-2026",
+      "title": "Increasing focus on nuclear weapons amid heightened escalation risks — SIPRI Yearbook 2026",
+      "publisher": "Stockholm International Peace Research Institute",
+      "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now",
+      "publicationDate": "2026-06-08",
+      "accessDate": "2026-12-26",
+      "sourceType": "external_assessment",
+      "language": "en",
+      "notes": "External estimate for January 2026; related chapter: https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf"
+    },
+    {
+      "id": "S-USCC-2026",
+      "title": "2026 Report to Congress — Executive Summary",
+      "publisher": "United States-China Economic and Security Review Commission",
+      "url": "https://www.uscc.gov/sites/default/files/2026-11/2026_Executive_Summary.pdf",
+      "publicationDate": "2026-11-18",
+      "accessDate": "2026-12-26",
+      "sourceType": "external_assessment",
+      "language": "en",
+      "notes": "External threat and risk assessment; not a statement of Chinese official policy."
+    },
+    {
+      "id": "S-FUJIAN",
+      "title": "China commissions first aircraft carrier equipped with electromagnetic catapults",
+      "publisher": "The State Council of the People's Republic of China",
+      "url": "https://english.www.gov.cn/news/202511/07/content_WS690d990cc6d00ca5f9a0764d.html",
+      "publicationDate": "2025-11-07",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Commissioning ceremony held on 2025-11-05; aircraft displayed do not by themselves establish full air-wing operational readiness."
+    },
+    {
+      "id": "S-AIRSHOW-2022",
+      "title": "PLA Air Force displays aircraft and equipment at Airshow China 2022",
+      "publisher": "Ministry of National Defense of the People's Republic of China",
+      "url": "https://eng.mod.gov.cn/xb/MilitaryServices/News_213106/16071809.html",
+      "publicationDate": "2022-11-07",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Evidence of public display in 2022, not a current inventory or readiness assessment."
+    },
+    {
+      "id": "S-PCL181-2025",
+      "title": "PCL-181 self-propelled howitzers conduct live-fire training",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/M_251449/V_251467/16405134.html",
+      "publicationDate": "2025-08-27",
+      "accessDate": "2026-12-26",
+      "sourceType": "official_state_media",
+      "language": "en",
+      "notes": "Official PLA media report of an Eastern Theater Command training event."
+    },
+    {
+      "id": "S-PARADE-2025",
+      "title": "China displays strategic and conventional missile systems at the 2025 parade",
+      "publisher": "China Daily",
+      "url": "https://www.chinadaily.com.cn/a/202509/04/WS68b999d8a3108622abc9ee93.html",
+      "publicationDate": "2025-09-04",
+      "accessDate": "2026-12-26",
+      "sourceType": "official_state_media",
+      "language": "en",
+      "notes": "The parade occurred on 2025-09-03. Public display is not evidence of quantity, range, deployment status or readiness. Related report: https://www.chinadailyhk.com/hk/article/619111"
+    },
+    {
+      "id": "S-CRS-2025",
+      "title": "China Naval Modernization: Implications for U.S. Navy Capabilities",
+      "publisher": "Congressional Research Service",
+      "url": "https://www.congress.gov/crs_external_products/RL/PDF/RL33153/RL33153.284.pdf",
+      "publicationDate": "2025-04-10",
+      "accessDate": "2026-12-26",
+      "sourceType": "external_assessment",
+      "language": "en",
+      "notes": "Used only as external corroboration for Type 055 and Type 052D surface-combatant classes; no fleet count is inferred."
+    },
+    {
+      "id": "S-NBS-2025",
+      "title": "Statistical Communiqué of the People's Republic of China on the 2025 National Economic and Social Development",
+      "publisher": "National Bureau of Statistics of China",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html",
+      "publicationDate": "2026-02-28",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Annual 2025 figures are preliminary and exclude Hong Kong, Macao and Taiwan unless otherwise stated."
+    },
+    {
+      "id": "S-NBS-Q3-2026",
+      "title": "National Economy in the First Three Quarters of 2026",
+      "publisher": "National Bureau of Statistics of China",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202610/t20261019_1965619.html",
+      "publicationDate": "2026-10-19",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Official preliminary release for January-September 2026."
+    },
+    {
+      "id": "S-NBS-NOV-2026",
+      "title": "National Economy in November 2026",
+      "publisher": "National Bureau of Statistics of China",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html",
+      "publicationDate": "2026-12-15",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Latest verified monthly and January-November official activity release before the cutoff; it is not a full-year 2026 communiqué."
+    },
+    {
+      "id": "S-RD-2025",
+      "title": "Statistical Bulletin on National Science and Technology Funding Input in 2025",
+      "publisher": "National Bureau of Statistics, Ministry of Science and Technology, Ministry of Finance",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202610/t20261019_1965621.html",
+      "publicationDate": "2026-10-17",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Joint official bulletin; release date is 2026-10-17 although the website path carries 2026-10-19."
+    },
+    {
+      "id": "S-PBOC-Q3-2026",
+      "title": "China Monetary Policy Report, Third Quarter 2026",
+      "publisher": "People's Bank of China",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026111116292271519/index.html",
+      "publicationDate": "2026-11-11",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "zh",
+      "notes": "Official characterization of a moderately loose monetary policy stance and ample liquidity."
+    },
+    {
+      "id": "S-PBOC-NOV-2026",
+      "title": "Financial Statistics Report for November 2026",
+      "publisher": "People's Bank of China",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121415432414320/index.html",
+      "publicationDate": "2026-12-14",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "zh",
+      "notes": "Official money, credit and aggregate financing data through November 2026."
+    },
+    {
+      "id": "S-PBOC-LPR-2026",
+      "title": "Loan Prime Rate announcement of 21 December 2026",
+      "publisher": "People's Bank of China",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/2026122108221324472/index.html",
+      "publicationDate": "2026-12-21",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "zh",
+      "notes": "Rates remain effective until the next release."
+    },
+    {
+      "id": "S-IMF-A4-2026",
+      "title": "People's Republic of China: 2025 Article IV Consultation — Country Report No. 26/44",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1chnea2026001-source-pdf.pdf",
+      "publicationDate": "2026-02",
+      "accessDate": "2026-12-26",
+      "sourceType": "external_assessment",
+      "language": "en",
+      "notes": "Published in February 2026; no day is asserted. IMF recommendations and risks are not Chinese official positions."
+    },
+    {
+      "id": "S-WB-CEU-2026",
+      "title": "China Economic Update, December 2026",
+      "publisher": "World Bank",
+      "url": "https://openknowledge.worldbank.org/entities/publication/fce445cc-9c0a-4a1f-a5a0-d7231d8ce316",
+      "publicationDate": "2026-12-24",
+      "accessDate": "2026-12-26",
+      "sourceType": "external_assessment",
+      "language": "en",
+      "notes": "Repository metadata and indexed text support the qualitative assessment. Full-text retrieval returned HTTP 403; no unverified numerical forecast is included."
+    },
+    {
+      "id": "S-CNSA-TIANWEN2",
+      "title": "Tianwen-2 completes first asteroid sampling operation",
+      "publisher": "China National Space Administration",
+      "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10820726/content.html",
+      "publicationDate": "2026-12-05",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Civil scientific mission; launched on 2025-05-29, with sample return planned for April 2027."
+    },
+    {
+      "id": "S-BEIDOU",
+      "title": "BeiDou Navigation Satellite System officially commissioned",
+      "publisher": "The State Council of the People's Republic of China",
+      "url": "https://english.www.gov.cn/news/topnews/202008/01/content_WS5f24b0a4c6d029c1c26370d1.html",
+      "publicationDate": "2020-08-01",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Official commissioning of BeiDou-3 occurred on 2020-07-31."
+    },
+    {
+      "id": "S-TIANGONG",
+      "title": "China's space station enters application and development stage",
+      "publisher": "The State Council of the People's Republic of China",
+      "url": "https://english.www.gov.cn/news/topnews/202303/07/content_WS64069fb7c6d0a757729e7d0d.html",
+      "publicationDate": "2023-03-07",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Tiangong comprises Tianhe, Wentian and Mengtian; application and development stage began in late 2022."
+    },
+    {
+      "id": "S-SPACE-WP-2021",
+      "title": "China's Space Program: A 2021 Perspective",
+      "publisher": "The State Council Information Office of the People's Republic of China",
+      "url": "https://english.www.gov.cn/archive/whitepaper/202201/28/content_WS61f35b3dc6d09c94e48a467a.html",
+      "publicationDate": "2022-01-28",
+      "accessDate": "2026-12-26",
+      "sourceType": "official",
+      "language": "en",
+      "notes": "Civil space-program context. Civil CNSA assets and missions are not automatically assigned to the PLA Aerospace Force."
+    }
+  ],
+  "parties": [
+    {
+      "name": "Communist Party of China",
+      "abbreviation": "CPC",
+      "role": "Leadership and governing party; Article 1 of the Constitution states that leadership by the Communist Party of China is the defining feature of socialism with Chinese characteristics.",
+      "isOpposition": false,
+      "observationDate": "2021-06-25",
+      "sourceRefs": [
+        "S-PARTIES",
+        "S-CONST"
+      ]
+    },
+    {
+      "name": "Revolutionary Committee of the Chinese Kuomintang",
+      "abbreviation": "RCCK",
+      "role": "One of the eight other officially recognized parties; participates in state affairs under CPC leadership rather than acting as an opposition or out-of-power party.",
+      "isOpposition": false,
+      "observationDate": "2021-06-25",
+      "sourceRefs": [
+        "S-PARTIES"
+      ]
+    },
+    {
+      "name": "China Democratic League",
+      "abbreviation": "CDL",
+      "role": "One of the eight other officially recognized parties; participates in state affairs under CPC leadership rather than acting as an opposition or out-of-power party.",
+      "isOpposition": false,
+      "observationDate": "2021-06-25",
+      "sourceRefs": [
+        "S-PARTIES"
+      ]
+    },
+    {
+      "name": "China National Democratic Construction Association",
+      "abbreviation": "CNDCA",
+      "role": "One of the eight other officially recognized parties; participates in state affairs under CPC leadership rather than acting as an opposition or out-of-power party.",
+      "isOpposition": false,
+      "observationDate": "2021-06-25",
+      "sourceRefs": [
+        "S-PARTIES"
+      ]
+    },
+    {
+      "name": "China Association for Promoting Democracy",
+      "abbreviation": "CAPD",
+      "role": "One of the eight other officially recognized parties; participates in state affairs under CPC leadership rather than acting as an opposition or out-of-power party.",
+      "isOpposition": false,
+      "observationDate": "2021-06-25",
+      "sourceRefs": [
+        "S-PARTIES"
+      ]
+    },
+    {
+      "name": "Chinese Peasants and Workers Democratic Party",
+      "abbreviation": "CPWDP",
+      "role": "One of the eight other officially recognized parties; participates in state affairs under CPC leadership rather than acting as an opposition or out-of-power party.",
+      "isOpposition": false,
+      "observationDate": "2021-06-25",
+      "sourceRefs": [
+        "S-PARTIES"
+      ]
+    },
+    {
+      "name": "China Zhi Gong Party",
+      "abbreviation": "CZGP",
+      "role": "One of the eight other officially recognized parties; participates in state affairs under CPC leadership rather than acting as an opposition or out-of-power party.",
+      "isOpposition": false,
+      "observationDate": "2021-06-25",
+      "sourceRefs": [
+        "S-PARTIES"
+      ]
+    },
+    {
+      "name": "Jiusan Society",
+      "abbreviation": "JS",
+      "role": "One of the eight other officially recognized parties; participates in state affairs under CPC leadership rather than acting as an opposition or out-of-power party.",
+      "isOpposition": false,
+      "observationDate": "2021-06-25",
+      "sourceRefs": [
+        "S-PARTIES"
+      ]
+    },
+    {
+      "name": "Taiwan Democratic Self-Government League",
+      "abbreviation": "TDSL",
+      "role": "One of the eight other officially recognized parties; participates in state affairs under CPC leadership rather than acting as an opposition or out-of-power party.",
+      "isOpposition": false,
+      "observationDate": "2021-06-25",
+      "sourceRefs": [
+        "S-PARTIES"
+      ]
+    }
+  ],
+  "politicalSystem": {
+    "legislature": {
+      "name": "National People's Congress",
+      "role": "Highest organ of state power; the NPC and its Standing Committee exercise the legislative power of the state.",
+      "observationDate": "2019-11-20",
+      "sourceRefs": [
+        "S-CONST"
+      ]
+    },
+    "consultativeBody": {
+      "name": "Chinese People's Political Consultative Conference",
+      "abbreviation": "CPPCC",
+      "role": "Patriotic united-front organization and specialized consultative body; it is neither a ninth political party nor the legislature.",
+      "observationDate": "2021-06-25",
+      "sourceRefs": [
+        "S-PARTIES",
+        "S-CONST"
+      ]
+    },
+    "partyConsultationAndOversight": {
+      "description": "The eight other parties conduct political consultation, participate in the administration of state affairs and carry out democratic or consultative oversight under CPC leadership.",
+      "observationDate": "2021-06-25",
+      "sourceRefs": [
+        "S-PARTIES"
+      ]
+    }
+  },
+  "military": {
+    "name": "People's Liberation Army and other armed components",
+    "command": {
+      "authority": "Central Military Commission",
+      "description": "Under the Central Military Commission, the PLA has four services and four arms in the structure announced in April 2024.",
+      "observationDate": "2024-04-19",
+      "sourceRefs": [
+        "S-PLA-2024"
+      ]
+    },
+    "branches": {
+      "services": [
+        {
+          "name": "PLA Army",
+          "type": "service",
+          "description": "One of the four PLA services under the Central Military Commission.",
+          "observationDate": "2024-04-19",
+          "sourceRefs": [
+            "S-PLA-2024"
+          ]
+        },
+        {
+          "name": "PLA Navy",
+          "type": "service",
+          "description": "One of the four PLA services under the Central Military Commission.",
+          "observationDate": "2024-04-19",
+          "sourceRefs": [
+            "S-PLA-2024"
+          ]
+        },
+        {
+          "name": "PLA Air Force",
+          "type": "service",
+          "description": "One of the four PLA services under the Central Military Commission.",
+          "observationDate": "2024-04-19",
+          "sourceRefs": [
+            "S-PLA-2024"
+          ]
+        },
+        {
+          "name": "PLA Rocket Force",
+          "type": "service",
+          "description": "One of the four PLA services under the Central Military Commission.",
+          "observationDate": "2024-04-19",
+          "sourceRefs": [
+            "S-PLA-2024"
+          ]
+        }
+      ],
+      "arms": [
+        {
+          "name": "PLA Aerospace Force",
+          "type": "arm",
+          "description": "Responsible in the official description for safe entry to and exit from space, use of space, crisis management and space governance.",
+          "observationDate": "2024-04-19",
+          "sourceRefs": [
+            "S-PLA-2024"
+          ]
+        },
+        {
+          "name": "PLA Cyberspace Force",
+          "type": "arm",
+          "description": "Responsible in the official description for defending the cyber frontier, detecting and countering network intrusions, and safeguarding cyber sovereignty and information security.",
+          "observationDate": "2024-04-19",
+          "sourceRefs": [
+            "S-PLA-2024"
+          ]
+        },
+        {
+          "name": "PLA Information Support Force",
+          "type": "arm",
+          "description": "A new strategic arm and key underpinning for the coordinated development and application of the networked information system.",
+          "observationDate": "2024-04-19",
+          "sourceRefs": [
+            "S-PLA-2024"
+          ]
+        },
+        {
+          "name": "PLA Joint Logistics Support Force",
+          "type": "arm",
+          "description": "One of the four PLA arms under the Central Military Commission in the April 2024 structure.",
+          "observationDate": "2024-04-19",
+          "sourceRefs": [
+            "S-PLA-2024"
+          ]
+        }
+      ],
+      "theaterCommands": {
+        "names": [
+          "Eastern Theater Command",
+          "Southern Theater Command",
+          "Western Theater Command",
+          "Northern Theater Command",
+          "Central Theater Command"
+        ],
+        "description": "Five theater commands listed in the 2019 defense white paper; this is a historical official baseline, not a newly verified 2026 organizational order of battle.",
+        "observationDate": "2019-07-24",
+        "sourceRefs": [
+          "S-NDWP-2019"
+        ]
+      },
+      "activeAndReserveComponents": {
+        "description": "The 2019 white paper describes active and reserve components of the PLA.",
+        "observationDate": "2019-07-24",
+        "sourceRefs": [
+          "S-NDWP-2019"
+        ]
+      },
+      "otherArmedComponents": [
+        {
+          "name": "People's Armed Police",
+          "abbreviation": "PAP",
+          "relationshipToPLA": "Not part of the PLA, but part of China's broader armed forces in the 2019 official description.",
+          "components": [
+            "Internal security corps",
+            "Mobile corps",
+            "Coast guard"
+          ],
+          "observationDate": "2019-07-24",
+          "sourceRefs": [
+            "S-NDWP-2019"
+          ]
+        },
+        {
+          "name": "Militia",
+          "relationshipToPLA": "A separate component described in the 2019 defense white paper, not counted as a PLA service or arm.",
+          "components": null,
+          "observationDate": "2019-07-24",
+          "sourceRefs": [
+            "S-NDWP-2019"
+          ]
+        }
+      ]
+    },
+    "budgetAndExternalSpending": [
+      {
+        "metric": "National general public budget defense expenditure",
+        "period": "2026 budget year",
+        "value": 1.94,
+        "unit": "trillion RMB",
+        "change": "6.9% over the previous year's executed budget",
+        "observationDate": "2026-03-10",
+        "sourceRefs": [
+          "S-BUDGET-2026"
+        ]
+      },
+      {
+        "metric": "Central government defense expenditure",
+        "period": "2026 budget year",
+        "value": 1.91,
+        "unit": "trillion RMB",
+        "change": "7.0% over the previous year's executed budget",
+        "observationDate": "2026-03-10",
+        "sourceRefs": [
+          "S-BUDGET-2026"
+        ]
+      },
+      {
+        "metric": "Official defense-budget priorities",
+        "period": "2026 budget year",
+        "value": [
+          "Integration of mechanization, informatization and intelligentization",
+          "Joint operations",
+          "New-domain capabilities",
+          "Modern weapons, equipment and logistics",
+          "Training and personnel"
+        ],
+        "unit": null,
+        "change": null,
+        "observationDate": "2026-03-10",
+        "sourceRefs": [
+          "S-BUDGET-2026"
+        ]
+      },
+      {
+        "metric": "SIPRI estimated military expenditure",
+        "period": "2025 calendar year",
+        "value": 336,
+        "unit": "billion USD",
+        "change": "7.4% real growth; second largest globally; thirty-first consecutive annual increase",
+        "methodologyWarning": "SIPRI's estimate is methodologically different from and broader than China's official defense budget; do not compare the levels directly.",
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-SIPRI-MILEX-2026"
+        ]
+      }
+    ],
+    "strategicForces": [
+      {
+        "assessment": "China's operational nuclear warhead stockpile remained in the low 600s through 2024.",
+        "type": "external_estimate",
+        "observationDate": "2024-12-31",
+        "sourceRefs": [
+          "S-DOD-2025"
+        ]
+      },
+      {
+        "assessment": "The US Department of Defense projected that China could field more than 1,000 operational nuclear warheads by 2030.",
+        "type": "external_projection",
+        "observationDate": "2025-12-23",
+        "sourceRefs": [
+          "S-DOD-2025"
+        ]
+      },
+      {
+        "assessment": "SIPRI estimated approximately 620 Chinese nuclear warheads in January 2026.",
+        "type": "external_estimate",
+        "observationDate": "2026-01-01",
+        "sourceRefs": [
+          "S-SIPRI-NUCLEAR-2026"
+        ]
+      },
+      {
+        "assessment": "SIPRI reported hundreds of missiles loaded into three northern silo fields and construction of another 30 silos in the east; it also highlighted risks from nuclear-conventional entanglement.",
+        "type": "external_assessment",
+        "observationDate": "2026-06-08",
+        "sourceRefs": [
+          "S-SIPRI-NUCLEAR-2026"
+        ]
+      },
+      {
+        "assessment": "The USCC assessed growing PLA capabilities and pressure on Taiwan through military, coast-guard, cyber, information and economic instruments, with associated risks of miscalculation.",
+        "type": "external_assessment",
+        "observationDate": "2026-11-18",
+        "sourceRefs": [
+          "S-USCC-2026"
+        ]
+      }
+    ],
+    "equipment": [
+      {
+        "branch": "PLA Army",
+        "category": "155 mm wheeled self-propelled howitzer",
+        "systems": [
+          "PCL-181"
+        ],
+        "quantity": null,
+        "status": "officially_displayed",
+        "observationDate": "2025-08-27",
+        "sourceRefs": [
+          "S-PCL181-2025"
+        ],
+        "notes": "Observed in Eastern Theater Command live-fire training; no current inventory is inferred."
+      },
+      {
+        "branch": "PLA Navy",
+        "category": "Aircraft carrier",
+        "systems": [
+          "Fujian (pennant number 18)"
+        ],
+        "quantity": null,
+        "status": "commissioned",
+        "observationDate": "2025-11-05",
+        "sourceRefs": [
+          "S-FUJIAN"
+        ],
+        "notes": "China's first carrier with electromagnetic catapults and one of three carriers in service at commissioning. Full air-wing operational readiness is not asserted."
+      },
+      {
+        "branch": "PLA Navy carrier aviation",
+        "category": "Carrier-associated fixed-wing aircraft displayed at the Fujian commissioning",
+        "systems": [
+          "J-35",
+          "J-15T",
+          "KJ-600"
+        ],
+        "quantity": null,
+        "status": "officially_displayed",
+        "observationDate": "2025-11-05",
+        "sourceRefs": [
+          "S-FUJIAN"
+        ],
+        "notes": "Public display does not establish embarked quantities or full operational readiness."
+      },
+      {
+        "branch": "PLA Navy",
+        "category": "Large surface combatants",
+        "systems": [
+          "Type 055",
+          "Type 052D"
+        ],
+        "quantity": null,
+        "status": "externally_assessed",
+        "observationDate": "2025-04-10",
+        "sourceRefs": [
+          "S-CRS-2025"
+        ],
+        "notes": "Representative externally documented classes; no total fleet count is inferred."
+      },
+      {
+        "branch": "PLA Navy",
+        "category": "Sea-based strategic missile publicly shown at the 2025 parade",
+        "systems": [
+          "JL-3"
+        ],
+        "quantity": null,
+        "status": "officially_displayed",
+        "observationDate": "2025-09-03",
+        "sourceRefs": [
+          "S-PARADE-2025"
+        ],
+        "notes": "Public display only; range, deployed quantity and readiness are not asserted."
+      },
+      {
+        "branch": "PLA Air Force",
+        "category": "Combat, transport, tanker, airborne early-warning and bomber aircraft publicly displayed in 2022",
+        "systems": [
+          "J-20",
+          "Y-20",
+          "YY-20",
+          "KJ-500",
+          "H-6K",
+          "J-16"
+        ],
+        "quantity": null,
+        "status": "officially_displayed",
+        "observationDate": "2022-11-07",
+        "sourceRefs": [
+          "S-AIRSHOW-2022"
+        ],
+        "notes": "The YY-20 performed refueling demonstrations with J-20, J-16 and J-10C aircraft. This is not a current inventory."
+      },
+      {
+        "branch": "PLA Air Force",
+        "category": "MALE reconnaissance-strike unmanned aircraft",
+        "systems": [
+          "GJ-2"
+        ],
+        "quantity": null,
+        "status": "officially_displayed",
+        "observationDate": "2022-11-07",
+        "sourceRefs": [
+          "S-AIRSHOW-2022"
+        ],
+        "notes": "Publicly displayed at Airshow China 2022."
+      },
+      {
+        "branch": "PLA Air Force",
+        "category": "Surface-to-air missile system publicly displayed in 2022",
+        "systems": [
+          "HQ-9B"
+        ],
+        "quantity": null,
+        "status": "officially_displayed",
+        "observationDate": "2022-11-07",
+        "sourceRefs": [
+          "S-AIRSHOW-2022"
+        ],
+        "notes": "Publicly displayed at Airshow China 2022; no deployment quantity is inferred."
+      },
+      {
+        "branch": "PLA Air Force",
+        "category": "Air-based strategic missile publicly shown at the 2025 parade",
+        "systems": [
+          "JL-1 (Jinglei)"
+        ],
+        "quantity": null,
+        "status": "officially_displayed",
+        "observationDate": "2025-09-03",
+        "sourceRefs": [
+          "S-PARADE-2025"
+        ],
+        "notes": "Public display only; range, deployed quantity and readiness are not asserted."
+      },
+      {
+        "branch": "PLA Rocket Force",
+        "category": "Land-based missile systems publicly shown at the 2025 parade",
+        "systems": [
+          "DF-17",
+          "DF-26D",
+          "DF-31BJ",
+          "DF-61",
+          "DF-5C"
+        ],
+        "quantity": null,
+        "status": "officially_displayed",
+        "observationDate": "2025-09-03",
+        "sourceRefs": [
+          "S-PARADE-2025"
+        ],
+        "notes": "Public display only; no ranges, quantities or readiness levels are inferred."
+      },
+      {
+        "branch": "PLA Aerospace Force",
+        "category": "Specific operational systems inventory",
+        "systems": null,
+        "quantity": null,
+        "status": null,
+        "observationDate": "2026-12-26",
+        "sourceRefs": [
+          "S-PLA-2024"
+        ],
+        "notes": "Not publicly established by the cited organizational source; see researchGaps."
+      },
+      {
+        "branch": "PLA Cyberspace Force",
+        "category": "Specific operational systems inventory",
+        "systems": null,
+        "quantity": null,
+        "status": null,
+        "observationDate": "2026-12-26",
+        "sourceRefs": [
+          "S-PLA-2024"
+        ],
+        "notes": "Not publicly established by the cited organizational source; see researchGaps."
+      },
+      {
+        "branch": "PLA Information Support Force",
+        "category": "Specific operational systems inventory",
+        "systems": null,
+        "quantity": null,
+        "status": null,
+        "observationDate": "2026-12-26",
+        "sourceRefs": [
+          "S-PLA-2024"
+        ],
+        "notes": "Not publicly established by the cited organizational source; see researchGaps."
+      },
+      {
+        "branch": "PLA Joint Logistics Support Force",
+        "category": "Specific operational systems inventory",
+        "systems": null,
+        "quantity": null,
+        "status": null,
+        "observationDate": "2026-12-26",
+        "sourceRefs": [
+          "S-PLA-2024"
+        ],
+        "notes": "Not publicly established by the cited organizational source; see researchGaps."
+      }
+    ],
+    "equipmentTaxonomy": {
+      "description": "Representative categories for scenario modeling, not an inventory: Army — armor, infantry fighting vehicles, self-propelled artillery, multiple rocket launchers, army aviation, air defense and UAVs; Navy — carriers, destroyers or cruisers, frigates or corvettes, amphibious ships, submarines, auxiliaries and naval aviation; Air Force — fighters, bombers, transport and tanker aircraft, airborne early warning, UAVs and air defense; Rocket Force — short-, medium-, intermediate- and intercontinental-range ballistic missiles, cruise missiles and hypersonic glide vehicles.",
+      "quantity": null,
+      "observationDate": "2026-12-26",
+      "sourceRefs": [
+        "S-NDWP-2019",
+        "S-AIRSHOW-2022",
+        "S-FUJIAN",
+        "S-CRS-2025",
+        "S-PARADE-2025"
+      ],
+      "notes": "No category-level quantities or readiness claims are made."
+    }
+  },
+  "civilSpace": {
+    "attributionRule": {
+      "description": "CNSA and officially described civil space missions are not automatically attributed to the PLA Aerospace Force.",
+      "observationDate": "2026-12-26",
+      "sourceRefs": [
+        "S-SPACE-WP-2021",
+        "S-PLA-2024"
+      ]
+    },
+    "programs": [
+      {
+        "name": "Tianwen-2",
+        "description": "Completed its first sampling operation at asteroid 2016 HO3; launched on 2025-05-29, with return planned for April 2027.",
+        "classification": "civil_scientific_mission",
+        "observationDate": "2026-12-05",
+        "sourceRefs": [
+          "S-CNSA-TIANWEN2"
+        ]
+      },
+      {
+        "name": "BeiDou-3",
+        "description": "Officially commissioned on 2020-07-31.",
+        "classification": "official_navigation_satellite_program",
+        "observationDate": "2020-07-31",
+        "sourceRefs": [
+          "S-BEIDOU"
+        ]
+      },
+      {
+        "name": "Tiangong space station",
+        "description": "Tianhe, Wentian and Mengtian form the station; it entered the application and development stage in late 2022.",
+        "classification": "official_space_station_program",
+        "observationDate": "2023-03-07",
+        "sourceRefs": [
+          "S-TIANGONG"
+        ]
+      }
+    ]
+  },
+  "economy": {
+    "coverageNote": {
+      "description": "Annual 2025 NBS figures are preliminary and exclude Hong Kong, Macao and Taiwan unless stated otherwise. The latest verified 2026 activity release covers January-November, not the full year.",
+      "observationDate": "2026-12-26",
+      "sourceRefs": [
+        "S-NBS-2025",
+        "S-NBS-NOV-2026"
+      ]
+    },
+    "officialIndicators": [
+      {
+        "indicator": "Gross domestic product",
+        "period": "2025",
+        "value": 140187.9,
+        "unit": "billion RMB",
+        "realGrowthPercent": 5.0,
+        "status": "preliminary",
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-NBS-2025"
+        ]
+      },
+      {
+        "indicator": "Sector shares of GDP",
+        "period": "2025",
+        "value": {
+          "primary": 6.7,
+          "secondary": 35.6,
+          "tertiary": 57.7
+        },
+        "unit": "percent",
+        "sectorValueBillionRMB": {
+          "primary": 9334.7,
+          "secondary": 49965.3,
+          "tertiary": 80887.9
+        },
+        "status": "preliminary",
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-NBS-2025"
+        ]
+      },
+      {
+        "indicator": "Contributions to real GDP growth",
+        "period": "2025",
+        "value": {
+          "finalConsumption": 2.6,
+          "grossCapitalFormation": 0.8,
+          "netExports": 1.6
+        },
+        "unit": "percentage points",
+        "status": "preliminary",
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-NBS-2025"
+        ]
+      },
+      {
+        "indicator": "Quarterly year-on-year real GDP growth",
+        "period": "2025 Q1-Q4",
+        "value": {
+          "Q1": 5.4,
+          "Q2": 5.2,
+          "Q3": 4.8,
+          "Q4": 4.5
+        },
+        "unit": "percent",
+        "status": "preliminary",
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-NBS-2025"
+        ]
+      },
+      {
+        "indicator": "GDP per capita",
+        "period": "2025",
+        "value": 99665,
+        "unit": "RMB",
+        "realGrowthPercent": 5.1,
+        "status": "preliminary",
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-NBS-2025"
+        ]
+      },
+      {
+        "indicator": "Population and natural change",
+        "period": "End-2025 and full-year 2025",
+        "value": {
+          "populationMillion": 1404.89,
+          "annualChangeMillion": -3.39,
+          "urbanPopulationMillion": 953.8,
+          "birthsMillion": 7.92,
+          "deathsMillion": 11.31,
+          "naturalGrowthPerThousand": -2.41
+        },
+        "unit": "mixed; explicitly named in value keys",
+        "status": "preliminary",
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-NBS-2025"
+        ]
+      },
+      {
+        "indicator": "General public budget",
+        "period": "2025",
+        "value": {
+          "revenueBillionRMB": 21604.5,
+          "revenueGrowthPercent": -1.7,
+          "expenditureBillionRMB": 28739.5,
+          "expenditureGrowthPercent": 1.0
+        },
+        "unit": "mixed; explicitly named in value keys",
+        "status": "preliminary",
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-NBS-2025"
+        ]
+      },
+      {
+        "indicator": "M2 money supply",
+        "period": "End-2025",
+        "value": 340.3,
+        "unit": "trillion RMB",
+        "growthPercent": 8.5,
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-NBS-2025"
+        ]
+      },
+      {
+        "indicator": "Gross domestic product",
+        "period": "2026 Q1-Q3",
+        "value": 107107.1,
+        "unit": "billion RMB",
+        "realGrowthPercent": 4.6,
+        "quarterlyYearOnYearPercent": {
+          "Q1": 5.0,
+          "Q2": 4.3,
+          "Q3": 4.5
+        },
+        "q3QuarterOnQuarterPercent": 1.2,
+        "status": "preliminary",
+        "observationDate": "2026-09-30",
+        "sourceRefs": [
+          "S-NBS-Q3-2026"
+        ]
+      },
+      {
+        "indicator": "Industrial and manufacturing output",
+        "period": "2026 Q1-Q3",
+        "value": {
+          "industrialEnterprisesAboveDesignatedSizeGrowthPercent": 5.3,
+          "equipmentManufacturingGrowthPercent": 10.2,
+          "highTechManufacturingGrowthPercent": 14.3
+        },
+        "unit": "year-on-year percent",
+        "status": "preliminary",
+        "observationDate": "2026-09-30",
+        "sourceRefs": [
+          "S-NBS-Q3-2026"
+        ]
+      },
+      {
+        "indicator": "Consumption and investment",
+        "period": "2026 Q1-Q3",
+        "value": {
+          "retailSalesBillionRMB": 37000.1,
+          "retailSalesGrowthPercent": 1.1,
+          "fixedAssetInvestmentBillionRMB": 33411.5,
+          "fixedAssetInvestmentGrowthPercent": -7.2,
+          "realEstateDevelopmentInvestmentGrowthPercent": -20.6,
+          "privateInvestmentGrowthPercent": -10.4
+        },
+        "unit": "mixed; explicitly named in value keys",
+        "status": "preliminary",
+        "observationDate": "2026-09-30",
+        "sourceRefs": [
+          "S-NBS-Q3-2026"
+        ]
+      },
+      {
+        "indicator": "Goods trade growth",
+        "period": "2026 Q1-Q3",
+        "value": {
+          "exports": 16.4,
+          "imports": 22.3,
+          "totalTrade": 18.8
+        },
+        "unit": "year-on-year percent",
+        "status": "preliminary",
+        "observationDate": "2026-09-30",
+        "sourceRefs": [
+          "S-NBS-Q3-2026"
+        ]
+      },
+      {
+        "indicator": "Prices and employment",
+        "period": "2026 Q1-Q3",
+        "value": {
+          "consumerPriceIndexGrowthPercent": 0.9,
+          "averageUrbanSurveyedUnemploymentPercent": 5.2
+        },
+        "unit": "percent",
+        "status": "preliminary",
+        "observationDate": "2026-09-30",
+        "sourceRefs": [
+          "S-NBS-Q3-2026"
+        ]
+      },
+      {
+        "indicator": "Industrial and high-technology manufacturing output",
+        "period": "January-November 2026 and November 2026",
+        "value": {
+          "januaryNovemberIndustrialGrowthPercent": 5.2,
+          "novemberIndustrialYearOnYearPercent": 4.6,
+          "novemberHighTechManufacturingYearOnYearPercent": 18.3
+        },
+        "unit": "percent",
+        "status": "preliminary",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "indicator": "Retail sales of consumer goods",
+        "period": "January-November 2026 and November 2026",
+        "value": {
+          "januaryNovemberBillionRMB": 46056.0,
+          "januaryNovemberGrowthPercent": 1.0,
+          "novemberYearOnYearPercent": 0.5
+        },
+        "unit": "mixed; explicitly named in value keys",
+        "status": "preliminary",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "indicator": "Investment",
+        "period": "January-November 2026",
+        "value": {
+          "fixedAssetInvestmentBillionRMB": 39510.7,
+          "fixedAssetInvestmentGrowthPercent": -8.9,
+          "realEstateDevelopmentInvestmentGrowthPercent": -22.1,
+          "privateInvestmentGrowthPercent": -12.1
+        },
+        "unit": "mixed; explicitly named in value keys",
+        "status": "preliminary",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "indicator": "Commercial building sales",
+        "period": "January-November 2026",
+        "value": {
+          "newCommercialBuildingFloorAreaSalesGrowthPercent": -14.6,
+          "newCommercialBuildingSalesValueBillionRMB": 6347.9,
+          "newCommercialBuildingSalesValueGrowthPercent": -14.7,
+          "secondHandOnlineTransactionsGrowthPercent": 11.7
+        },
+        "unit": "mixed; explicitly named in value keys",
+        "status": "preliminary",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "indicator": "Goods trade",
+        "period": "January-November 2026",
+        "value": {
+          "totalTradeBillionRMB": 49800.8,
+          "totalTradeGrowthPercent": 20.8,
+          "exportsGrowthPercent": 18.1,
+          "importsGrowthPercent": 24.6
+        },
+        "unit": "mixed; explicitly named in value keys",
+        "status": "preliminary",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "indicator": "Consumer and producer prices",
+        "period": "January-November 2026 and November 2026",
+        "value": {
+          "januaryNovemberCPIGrowthPercent": 0.9,
+          "novemberCPIYearOnYearPercent": 0.6,
+          "januaryNovemberPPIGrowthPercent": 2.9,
+          "novemberPPIYearOnYearPercent": 5.3
+        },
+        "unit": "percent",
+        "status": "preliminary",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "indicator": "Urban surveyed unemployment",
+        "period": "January-November 2026 and November 2026",
+        "value": {
+          "januaryNovemberAveragePercent": 5.2,
+          "novemberPercent": 5.1
+        },
+        "unit": "percent",
+        "status": "preliminary",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "indicator": "Grain output",
+        "period": "2026",
+        "value": 1444.7,
+        "unit": "billion jin",
+        "growthPercent": 1.0,
+        "status": "preliminary",
+        "observationDate": "2026-12-15",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "indicator": "Research and experimental development expenditure",
+        "period": "2025",
+        "value": 3928.82,
+        "unit": "billion RMB",
+        "growthPercent": 8.2,
+        "gdpIntensityPercent": 2.8,
+        "gdpIntensityChangePercentagePoints": 0.11,
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-RD-2025"
+        ]
+      }
+    ],
+    "monetaryAndFinancial": [
+      {
+        "indicator": "Monetary policy stance and conditions",
+        "period": "2026 Q3 report",
+        "value": {
+          "stance": "moderately loose",
+          "liquidity": "ample",
+          "socialFinancingConditions": "relatively favorable",
+          "financingCosts": "low"
+        },
+        "unit": "official qualitative assessment",
+        "observationDate": "2026-11-11",
+        "sourceRefs": [
+          "S-PBOC-Q3-2026"
+        ]
+      },
+      {
+        "indicator": "Aggregate financing and money at end-September 2026",
+        "period": "End-September 2026",
+        "value": {
+          "aggregateFinancingToRealEconomyStockGrowthPercent": 7.1,
+          "m2GrowthPercent": 7.2,
+          "newCorporateLoanRateSeptemberPercentApproximateUpperBound": 3.0,
+          "newMortgageRateSeptemberPercentApproximate": 3.1
+        },
+        "unit": "percent; corporate loan rate was slightly below 3.0 and mortgages around 3.1",
+        "observationDate": "2026-09-30",
+        "sourceRefs": [
+          "S-PBOC-Q3-2026"
+        ]
+      },
+      {
+        "indicator": "Aggregate financing to the real economy",
+        "period": "End-November and January-November 2026",
+        "value": {
+          "stockTrillionRMB": 470.67,
+          "stockGrowthPercent": 7.0,
+          "januaryNovemberFlowTrillionRMB": 30.21,
+          "flowYearOnYearDifferenceTrillionRMB": -3.18
+        },
+        "unit": "mixed; explicitly named in value keys",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-PBOC-NOV-2026"
+        ]
+      },
+      {
+        "indicator": "Money and loans",
+        "period": "End-November and January-November 2026",
+        "value": {
+          "m2TrillionRMB": 361.04,
+          "m2GrowthPercent": 7.1,
+          "m1TrillionRMB": 117.67,
+          "m1GrowthPercent": 4.2,
+          "rmbLoanStockTrillionRMB": 283.55,
+          "rmbLoanStockGrowthPercent": 4.6,
+          "newRmbLoansJanuaryNovemberTrillionRMB": 11.64,
+          "householdLoanChangeJanuaryNovemberTrillionRMB": -1.8,
+          "enterpriseAndInstitutionLoanChangeJanuaryNovemberTrillionRMB": 12.8
+        },
+        "unit": "mixed; explicitly named in value keys",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-PBOC-NOV-2026"
+        ]
+      },
+      {
+        "indicator": "Government bonds in aggregate financing stock",
+        "period": "End-November 2026",
+        "value": {
+          "stockTrillionRMB": 107.71,
+          "growthPercent": 14.3,
+          "sharePercent": 22.9,
+          "shareChangePercentagePoints": 1.5
+        },
+        "unit": "mixed; explicitly named in value keys",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-PBOC-NOV-2026"
+        ]
+      },
+      {
+        "indicator": "Loan Prime Rates",
+        "period": "Effective from 2026-12-21 until the next release",
+        "value": {
+          "oneYearPercent": 3.0,
+          "fiveYearAndAbovePercent": 3.5
+        },
+        "unit": "percent",
+        "observationDate": "2026-12-21",
+        "sourceRefs": [
+          "S-PBOC-LPR-2026"
+        ]
+      }
+    ],
+    "strengths": [
+      {
+        "description": "Large economic scale: preliminary 2025 GDP of RMB 140,187.9 billion with 5.0% real growth.",
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-NBS-2025"
+        ]
+      },
+      {
+        "description": "Manufacturing and high-technology momentum: high-tech manufacturing grew 14.3% in Q1-Q3 2026 and 18.3% year on year in November.",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-Q3-2026",
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "description": "R&D expenditure reached RMB 3,928.82 billion in 2025, equivalent to 2.80% of GDP.",
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-RD-2025"
+        ]
+      },
+      {
+        "description": "Goods exports grew 18.1% year on year in January-November 2026.",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "description": "Grain output increased 1.0% to 1,444.7 billion jin in 2026.",
+        "observationDate": "2026-12-15",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "description": "The central bank described liquidity as ample and financing costs as low in its Q3 2026 report.",
+        "observationDate": "2026-11-11",
+        "sourceRefs": [
+          "S-PBOC-Q3-2026"
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "description": "Property contraction: real-estate development investment fell 22.1% and new commercial-building sales value fell 14.7% in January-November 2026.",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "description": "Investment weakness: fixed-asset investment fell 8.9% and private investment fell 12.1% in January-November 2026.",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-NOV-2026"
+        ]
+      },
+      {
+        "description": "Subdued consumption: retail sales grew only 1.0% in January-November and 0.5% year on year in November 2026; the NBS identified insufficient domestic demand in its Q3 release.",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-NBS-NOV-2026",
+          "S-NBS-Q3-2026"
+        ]
+      },
+      {
+        "description": "Demographic contraction: the population fell by 3.39 million in 2025 and natural population growth was minus 2.41 per thousand.",
+        "observationDate": "2025-12-31",
+        "sourceRefs": [
+          "S-NBS-2025"
+        ]
+      },
+      {
+        "description": "Household borrowing contracted by RMB 1.8 trillion in January-November 2026 while enterprise and institutional borrowing expanded.",
+        "observationDate": "2026-11-30",
+        "sourceRefs": [
+          "S-PBOC-NOV-2026"
+        ]
+      },
+      {
+        "description": "The PBOC identified strong supply with weak demand, structural differentiation and external shocks as economic problems.",
+        "observationDate": "2026-11-11",
+        "sourceRefs": [
+          "S-PBOC-Q3-2026"
+        ]
+      }
+    ],
+    "externalAssessments": [
+      {
+        "publisher": "International Monetary Fund",
+        "assessment": "The main domestic downside risk is a deeper property-sector contraction combined with high debt, weak demand, entrenched deflation and export dependence; escalating trade tensions are a key external risk.",
+        "recommendations": [
+          "Support consumption and the property sector",
+          "Undertake medium-term fiscal and tax reform",
+          "Restructure local-government financing vehicle debt"
+        ],
+        "observationDate": "2026-02",
+        "sourceRefs": [
+          "S-IMF-A4-2026"
+        ],
+        "attributionWarning": "These are IMF assessments and recommendations, not official Chinese policy commitments."
+      },
+      {
+        "publisher": "World Bank",
+        "assessment": "The December 2026 China Economic Update described subdued domestic demand and the need to resolve local-government debt and pursue fiscal reforms; no numerical forecast is included because the full text could not be verified.",
+        "recommendations": [
+          "Resolve local-government debt",
+          "Pursue fiscal reforms"
+        ],
+        "observationDate": "2026-12-24",
+        "sourceRefs": [
+          "S-WB-CEU-2026"
+        ],
+        "attributionWarning": "This is an external World Bank assessment; the full-text repository request returned HTTP 403."
+      }
+    ]
+  },
+  "scenarioHooks": [
+    {
+      "id": "SCN-TW-QUARANTINE",
+      "title": "Limited Taiwan Strait quarantine crisis",
+      "fictional": true,
+      "timeHorizon": "2027-2030",
+      "premise": "A fictional short-notice inspection and exclusion regime around selected Taiwanese ports triggers a limited crisis without an initial amphibious invasion.",
+      "actors": [
+        "PLA Eastern Theater Command",
+        "PLA Navy, Air Force and Rocket Force",
+        "China Coast Guard within the PAP",
+        "Taiwanese authorities and armed forces",
+        "External navies, shipping firms and insurers"
+      ],
+      "constraints": [
+        "Ambiguous thresholds between law-enforcement and military action",
+        "Risk of miscalculation and nuclear-conventional entanglement",
+        "Commercial shipping and insurance reactions",
+        "No assumption of full carrier-air-wing readiness"
+      ],
+      "escalation": "A collision, boarding fatality or strike on an escort leads to wider exclusion zones and counter-deployment.",
+      "deEscalation": "Hotlines, geographically bounded inspection rules, verified stand-down periods and third-party humanitarian corridors.",
+      "observableIndicators": [
+        "Maritime and air notices",
+        "Coast-guard and naval concentration",
+        "Changes in commercial routes and insurance premiums",
+        "Cyber and information operations",
+        "Public mobilization and logistics activity"
+      ],
+      "factualBasisRefs": [
+        "S-PLA-2024",
+        "S-NDWP-2019",
+        "S-FUJIAN",
+        "S-SIPRI-NUCLEAR-2026",
+        "S-USCC-2026"
+      ]
+    },
+    {
+      "id": "SCN-SCS-COLLISION",
+      "title": "South China Sea collision and compartmented escalation",
+      "fictional": true,
+      "timeHorizon": "2027-2030",
+      "premise": "A fictional collision during a close-interception episode causes casualties and competing blockades around one disputed feature.",
+      "actors": [
+        "PLA Southern Theater Command",
+        "PLA Navy and Air Force",
+        "China Coast Guard within the PAP",
+        "One or more regional claimant states",
+        "External treaty allies and commercial shipping"
+      ],
+      "constraints": [
+        "Disputed tactical facts and compressed decision time",
+        "Need to separate local command incidents from national intent",
+        "Sea-lane disruption and alliance signaling",
+        "Unverified fleet-level readiness and inventory"
+      ],
+      "escalation": "Additional coast-guard and naval deployments, cyber disruption and a limited air-defense exclusion announcement follow an unsuccessful rescue or recovery operation.",
+      "deEscalation": "Joint incident investigation, temporary separation distances, restoration of communications and a monitored salvage operation.",
+      "observableIndicators": [
+        "Rescue and salvage deployments",
+        "Local maritime exclusion notices",
+        "Air and naval alert activity",
+        "Diplomatic protests and alliance consultations",
+        "Port and shipping delays"
+      ],
+      "factualBasisRefs": [
+        "S-NDWP-2019",
+        "S-PLA-2024",
+        "S-CRS-2025",
+        "S-USCC-2026"
+      ]
+    },
+    {
+      "id": "SCN-PROPERTY-LGFV",
+      "title": "Protracted property and local-debt resolution",
+      "fictional": true,
+      "timeHorizon": "2027-2030",
+      "premise": "A fictional multi-year program swaps selected local-government financing vehicle obligations and restructures developers while attempting to stabilize household confidence.",
+      "actors": [
+        "Central government and fiscal authorities",
+        "People's Bank of China",
+        "Local governments and LGFVs",
+        "Banks and asset-management entities",
+        "Property developers and households"
+      ],
+      "constraints": [
+        "Weak domestic demand and private investment",
+        "Falling property sales and development investment",
+        "Household loan contraction",
+        "Intergovernmental fiscal incentives and moral hazard"
+      ],
+      "escalation": "A failed restructuring triggers renewed price declines, household retrenchment and pressure on smaller financial institutions.",
+      "deEscalation": "Transparent loss allocation, credible housing completion, medium-term fiscal reform and targeted household support stabilize expectations.",
+      "observableIndicators": [
+        "New and second-hand home sales",
+        "Property and private fixed-asset investment",
+        "Household and enterprise loan growth",
+        "Government-bond share of aggregate financing",
+        "LPR and local refinancing terms"
+      ],
+      "factualBasisRefs": [
+        "S-NBS-NOV-2026",
+        "S-PBOC-NOV-2026",
+        "S-PBOC-LPR-2026",
+        "S-IMF-A4-2026",
+        "S-WB-CEU-2026"
+      ]
+    },
+    {
+      "id": "SCN-TECH-SUPPLY-SHOCK",
+      "title": "Technology controls and critical supply-chain shock",
+      "fictional": true,
+      "timeHorizon": "2027-2030",
+      "premise": "A fictional new round of foreign export controls and licensing disputes interrupts a narrow but critical set of high-technology inputs, followed by reciprocal restrictions.",
+      "actors": [
+        "Chinese industrial and technology authorities",
+        "High-technology manufacturers and R&D institutions",
+        "Foreign regulators and suppliers",
+        "Export-dependent firms and logistics operators"
+      ],
+      "constraints": [
+        "Strong high-technology manufacturing growth but external trade exposure",
+        "Uneven substitutability across components",
+        "Inventory opacity and firm-level concentration",
+        "Risk of broader trade escalation"
+      ],
+      "escalation": "Controls spread from one component class to adjacent equipment, software and downstream goods, causing production delays and redirected trade.",
+      "deEscalation": "Time-limited licenses, verified end-use arrangements and technical working groups restore selected flows without removing all controls.",
+      "observableIndicators": [
+        "High-technology manufacturing output",
+        "Export and import growth by partner and product",
+        "Licensing announcements",
+        "Lead times and inventories where disclosed",
+        "R&D spending and substitution announcements"
+      ],
+      "factualBasisRefs": [
+        "S-NBS-Q3-2026",
+        "S-NBS-NOV-2026",
+        "S-RD-2025",
+        "S-IMF-A4-2026"
+      ]
+    },
+    {
+      "id": "SCN-CYBER-SPACE-ATTRIBUTION",
+      "title": "Cyber-space incident with uncertain attribution",
+      "fictional": true,
+      "timeHorizon": "2027-2030",
+      "premise": "A fictional simultaneous disruption of satellite services and terrestrial networks produces conflicting attribution claims while a separate civil scientific mission must be protected from escalation.",
+      "actors": [
+        "PLA Aerospace Force",
+        "PLA Cyberspace Force",
+        "PLA Information Support Force",
+        "Civil space agencies and commercial operators",
+        "Foreign state and non-state actors"
+      ],
+      "constraints": [
+        "Uncertain attribution and incomplete public technical evidence",
+        "Civil and military systems must not be conflated",
+        "Cross-domain escalation and nuclear-conventional entanglement",
+        "Classified capabilities and unknown system inventories"
+      ],
+      "escalation": "Retaliatory disruption based on premature attribution expands to additional networks and space services.",
+      "deEscalation": "Preservation of telemetry and logs, confidential technical exchanges, service restoration and explicit exclusion of civil scientific assets from targeting.",
+      "observableIndicators": [
+        "Satellite and network outage patterns",
+        "Official attribution language",
+        "Cyber and space-force alerts where publicly visible",
+        "Civil mission schedule changes",
+        "Emergency diplomatic and technical contacts"
+      ],
+      "factualBasisRefs": [
+        "S-PLA-2024",
+        "S-CNSA-TIANWEN2",
+        "S-SPACE-WP-2021",
+        "S-SIPRI-NUCLEAR-2026",
+        "S-USCC-2026"
+      ]
+    },
+    {
+      "id": "SCN-CLIMATE-LOGISTICS",
+      "title": "Climate-energy shock and joint-logistics mobilization",
+      "fictional": true,
+      "timeHorizon": "2027-2030",
+      "premise": "A fictional compound flood and heat event disrupts power generation, ports and inland transport across multiple provinces, requiring military support to civilian relief and grain distribution.",
+      "actors": [
+        "PLA Joint Logistics Support Force",
+        "PLA Army, Navy and Air Force",
+        "People's Armed Police and militia",
+        "Civilian emergency, transport and energy authorities",
+        "Local governments and food distributors"
+      ],
+      "constraints": [
+        "Competing military and civilian transport priorities",
+        "Regional infrastructure damage",
+        "Food and energy distribution bottlenecks",
+        "Unpublished detailed logistics inventory and readiness"
+      ],
+      "escalation": "Secondary infrastructure failures and uneven relief create broader shortages and prolonged mobilization.",
+      "deEscalation": "Unified civilian-military prioritization, restored transport corridors, transparent allocation and a staged return to civilian control.",
+      "observableIndicators": [
+        "Joint-logistics and transport deployments",
+        "Port, rail and power outages",
+        "Grain and emergency-stock movements",
+        "PAP and militia relief activity",
+        "Regional price and employment disruptions"
+      ],
+      "factualBasisRefs": [
+        "S-PLA-2024",
+        "S-NDWP-2019",
+        "S-NBS-NOV-2026",
+        "S-PBOC-Q3-2026"
+      ]
+    }
+  ],
+  "researchGaps": [
+    {
+      "topic": "Full-year 2026 national accounts and December 2026 activity data",
+      "value": null,
+      "reason": "The cutoff is 2026-12-26; the latest verified NBS activity release covers January-November and was published on 2026-12-15.",
+      "requiredEvidence": "NBS December 2026 release and the full-year 2026 statistical communiqué or quarterly national-accounts release.",
+      "sourceRefs": [
+        "S-NBS-NOV-2026"
+      ]
+    },
+    {
+      "topic": "Final verified 2025 GDP and related annual national-account revisions",
+      "value": null,
+      "reason": "The 2025 statistical communiqué labels annual figures preliminary; no later final verification of 2025 GDP was verified by the cutoff.",
+      "requiredEvidence": "NBS final verification announcement for 2025 GDP and any revised sector and per-capita figures.",
+      "sourceRefs": [
+        "S-NBS-2025"
+      ]
+    },
+    {
+      "topic": "Current PLA and other armed-component personnel by service, arm and theater command",
+      "value": null,
+      "reason": "The cited organizational sources do not provide a complete current personnel table.",
+      "requiredEvidence": "Dated official personnel disclosures or a clearly identified external estimate with methodology and uncertainty.",
+      "sourceRefs": [
+        "S-PLA-2024",
+        "S-NDWP-2019"
+      ]
+    },
+    {
+      "topic": "Complete current equipment inventory, unit assignments, munitions stocks and operational readiness",
+      "value": null,
+      "reason": "Public displays and commissioning reports establish the existence of selected systems, not full quantities, deployment or readiness.",
+      "requiredEvidence": "Dated official inventories or methodologically transparent external order-of-battle and readiness assessments.",
+      "sourceRefs": [
+        "S-AIRSHOW-2022",
+        "S-PARADE-2025",
+        "S-FUJIAN",
+        "S-CRS-2025"
+      ]
+    },
+    {
+      "topic": "Fujian embarked air-wing composition and full operational readiness",
+      "value": null,
+      "reason": "The commissioning report confirms the ship and displayed aircraft but does not establish embarked quantities or full air-wing readiness.",
+      "requiredEvidence": "Official operational certification or a dated, evidence-based external readiness assessment.",
+      "sourceRefs": [
+        "S-FUJIAN"
+      ]
+    },
+    {
+      "topic": "Specific systems and inventories of the Aerospace, Cyberspace, Information Support and Joint Logistics Support Forces",
+      "value": null,
+      "reason": "The April 2024 announcement defines missions and organizational position but not detailed operational systems or quantities.",
+      "requiredEvidence": "Official system disclosures or rigorously sourced external documentation that distinguishes confirmed, assessed and speculative claims.",
+      "sourceRefs": [
+        "S-PLA-2024"
+      ]
+    },
+    {
+      "topic": "Exact nuclear-warhead, missile, launcher and silo inventories and alert status",
+      "value": null,
+      "reason": "Available figures are external estimates or projections, not comprehensive Chinese official disclosures; estimates differ by date and methodology.",
+      "requiredEvidence": "Official disclosures or updated external assessments with explicit definitions, counting rules and uncertainty ranges.",
+      "sourceRefs": [
+        "S-DOD-2025",
+        "S-SIPRI-NUCLEAR-2026"
+      ]
+    },
+    {
+      "topic": "Total PLA Navy battle-force ship count, including any figure above 370 ships",
+      "value": null,
+      "reason": "No ship-count figure was verified in the accessible evidence used for this dossier; it is therefore not asserted.",
+      "requiredEvidence": "A directly accessible dated source with a stated counting methodology and ship-category definition.",
+      "sourceRefs": [
+        "S-DOD-2025",
+        "S-CRS-2025"
+      ]
+    },
+    {
+      "topic": "Reported future or unconfirmed platforms including H-20, Type 096, J-36 and J-50",
+      "value": null,
+      "reason": "These platforms were not confirmed by the cited official sources as fielded systems at the cutoff and must not be presented as established equipment facts.",
+      "requiredEvidence": "Official unveiling, commissioning or service-entry evidence, or clearly labeled external assessments separated from confirmed inventory.",
+      "sourceRefs": [
+        "S-AIRSHOW-2022",
+        "S-FUJIAN",
+        "S-PARADE-2025"
+      ]
+    },
+    {
+      "topic": "Full text and numerical forecasts in the World Bank December 2026 China Economic Update",
+      "value": null,
+      "reason": "Repository metadata and indexed qualitative text were available, but full-text retrieval returned HTTP 403; a secondary numerical forecast was not imported.",
+      "requiredEvidence": "Directly accessible official World Bank PDF or press release with the numerical forecast table.",
+      "sourceRefs": [
+        "S-WB-CEU-2026"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+RESEARCH PREVIEW — NOT A FINAL GAME ASSET
+
+File: oga_explosion_preview.png
+Work: Explosion
+Author: BenHickling
+Original page: https://opengameart.org/content/explosion-7
+License: CC0 explicitly listed on the OpenGameArt page.
+Source description: transparent PNG sprite sheet, 50 frames, 100x100 per frame.
+Preview bytes were fetched from the image URL returned while reading the OGA page.
+Stored only to document visual sourcing review on 2026-12-26.
+No pixels from this preview are used in final explosion frames or sheets.

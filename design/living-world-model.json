@@ -1,0 +1,715 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "title": "SOVEREIGN VECTOR: EARTH 2026",
+    "model_id": "living_world_graphics",
+    "document_role": "Нормативная машинно-читаемая модель среды, графики и её стратегических модификаторов",
+    "companion_document": "design/living-world-graphics.md",
+    "language": "ru",
+    "status": "DESIGN_CONTRACT_NOT_IMPLEMENTED_NOT_PROFILED",
+    "engine": {
+      "unity": "6000.3.29f1",
+      "render_pipeline": "URP 17.3 Universal 2D",
+      "color_space": "Linear",
+      "camera": "orthographic",
+      "map_projection": "equirectangular_2_5d_xz",
+      "reference_resolution": [1920, 1080],
+      "additional_resolutions": [[1280, 800], [1280, 720], [2560, 1080]]
+    }
+  },
+  "scope": {
+    "vertical_slice_required": [
+      "one_finished_global_earth_map",
+      "existing_nasa_day_night",
+      "authored_cloud_deck",
+      "one_telegraphed_storm_episode",
+      "six_stylized_ocean_current_lanes",
+      "bounded_route_economy_launch_modifiers",
+      "earth_departure",
+      "lunar_transfer_orbit_landing",
+      "lunar_success_and_failure_telemetry",
+      "low_gpu_and_reduced_motion"
+    ],
+    "after_core_slice": [
+      "optional_sv_26a_asteroid_episode",
+      "additional_authored_weather_episodes"
+    ],
+    "campaign_templates_only": ["mars", "titan", "europa"],
+    "not_in_scope": [
+      "full_physical_earth_simulation",
+      "numerical_weather_prediction",
+      "current_weather_forecast",
+      "hydrodynamic_ocean_simulation",
+      "real_orbital_mechanics",
+      "real_asteroid_prediction",
+      "volumetric_clouds",
+      "physics_based_destruction",
+      "human_casualty_simulation",
+      "completed_mars_titan_europa_acts_in_vertical_slice"
+    ],
+    "data_classes": {
+      "existing_visual_sources": "NASA day/night уже имеются; Black Marble является историческим визуальным слоем.",
+      "environment": "STYLIZED_SCENARIO_DATA_NOT_CURRENT_FORECAST",
+      "balance": "GAME_PARAMETER_NOT_OBSERVED_MEASUREMENT",
+      "asteroid": "FICTIONAL_ALTERNATE_HISTORY_OBJECT"
+    }
+  },
+  "visual_language": {
+    "styles": ["Cold Steel", "Ember", "Night Watch"],
+    "priority_order": ["orders_and_selection", "labels_and_numbers", "hazard_contours", "routes", "surface_detail", "decorative_motion"],
+    "palette": {
+      "void": "#03060D",
+      "ink": "#071018",
+      "panel": "#101C26E8",
+      "ocean_deep": "#081A27",
+      "ocean_shelf": "#123243",
+      "steel": "#354D5E",
+      "steel_edge": "#708A98",
+      "primary_text": "#E7EEF2",
+      "secondary_text": "#8EA6B3",
+      "vector_cyan": "#62D6E8",
+      "current_teal": "#3FA7A0",
+      "ember": "#F0A44B",
+      "risk_coral": "#EF6A62",
+      "success": "#72C99A",
+      "cloud_day": "#D9E2E5",
+      "cloud_night": "#536776",
+      "moon_soil": "#777A7D",
+      "moon_light": "#B9BDC0",
+      "moon_shadow": "#24282D",
+      "earthshine": "#6B9BC3",
+      "mars": "#B65C43",
+      "titan": "#C99352",
+      "europa": "#B7D8DE"
+    },
+    "accessibility": {
+      "color_redundant_with_shape_hatch_text": true,
+      "weather_may_not_hide_selection_or_labels": true,
+      "selected_country_cloud_alpha_multiplier": 0.65,
+      "capital_label_local_cloud_alpha_max_fraction": 0.15,
+      "ui_receives_bloom": false,
+      "flashes_toggle": true,
+      "camera_shake_toggle": true,
+      "particle_intensity_setting": true,
+      "skip_all_vignettes": true
+    }
+  },
+  "map_contract": {
+    "controller": "WorldMapController",
+    "position_function": "GeoToWorld(longitude, latitude, height)",
+    "world_units_per_degree_default": 0.1,
+    "base_size_world_units": [36.0, 18.0],
+    "axes": {"longitude": "X", "latitude": "Z", "height": "Y"},
+    "uv": {
+      "u": "(longitude + 180) / 360",
+      "v": "(latitude + 90) / 180",
+      "u_wrap": "Repeat",
+      "v_wrap": "Clamp",
+      "verify_v_orientation": true
+    },
+    "antimeridian": "Использовать существующую кратчайшую интерполяцию долготы и контрольный кадр шва.",
+    "return_view_restores": ["camera_center", "orthographic_size", "selected_iso3", "active_layers", "night_mode"],
+    "zoom_levels": [
+      {
+        "id": "L0_strategic",
+        "orthographic_size": "> 6.0",
+        "visible": ["day_night", "countries", "macro_clouds", "three_storm_signs_max", "six_major_currents", "asteroid_sign"],
+        "hidden_or_aggregated": ["small_cloud_cells", "secondary_ports", "individual_current_arrows", "minor_routes"]
+      },
+      {
+        "id": "L1_theater",
+        "orthographic_size": "3.0..6.0",
+        "visible": ["storm_contour", "forecast_corridor", "major_ports", "arteries", "current_direction"],
+        "aggregation": "Близкие события объединяются по существующей сетке 12 градусов."
+      },
+      {
+        "id": "L2_operational",
+        "orthographic_size": "< 3.0",
+        "visible": ["weather_sectors", "route_exposure", "launch_site", "numeric_risk", "existing_event_actors"],
+        "event_actor_cap": 12,
+        "manual_weather_control": false
+      }
+    ],
+    "zoom_hysteresis_fraction": 0.1,
+    "layer_order": [
+      {"order": 0, "id": "backdrop", "implementation": "opaque_quad_or_color"},
+      {"order": 10, "id": "nasa_day_night_ocean", "implementation": "single_unlit_material"},
+      {"order": 20, "id": "baked_relief_coast", "implementation": "baked_masks_no_realtime_terrain_shadow"},
+      {"order": 30, "id": "countries", "implementation": "existing_meshes"},
+      {"order": 40, "id": "currents", "implementation": "spline_ribbons_static_or_uv_strokes"},
+      {"order": 50, "id": "clouds", "implementation": "single_xz_quad_coverage_mask"},
+      {"order": 60, "id": "storms", "implementation": "maximum_six_quad_impostors"},
+      {"order": 70, "id": "borders_selection", "implementation": "existing_materials_above_weather"},
+      {"order": 80, "id": "routes_exposure", "implementation": "lines_and_hatched_risk"},
+      {"order": 90, "id": "markers", "implementation": "constant_screen_size_sprites"},
+      {"order": 100, "id": "conflict_effects", "implementation": "existing_pools"},
+      {"order": "UI", "id": "hud", "implementation": "unbloomed_screen_space_overlay_or_equivalent"}
+    ]
+  },
+  "environment_visuals": {
+    "day_night": {
+      "existing_nasa_textures": true,
+      "crossfade_seconds": 0.35,
+      "reduced_motion_crossfade_seconds": 0.0,
+      "cinematic_terminator_required": false,
+      "night_lights_claimed_current": false
+    },
+    "ocean": {
+      "bathymetry_tint": "baked_art_mask",
+      "high_ripple_masks_max": 2,
+      "ripple_opacity_max": 0.12,
+      "low_ripple_masks": 0,
+      "ssr_refraction_reflection_probes": false
+    },
+    "clouds": {
+      "data_source": "authored_tick_keyframes",
+      "mask_high": [2048, 1024],
+      "mask_low": [1024, 512],
+      "uv_drift_per_second_max": 0.003,
+      "presentation_interpolation_changes_gameplay": false,
+      "reduced_motion": "static_representative_frame",
+      "user_layer_toggle": true
+    },
+    "storms": {
+      "phases": ["forecast", "active", "decaying", "resolved"],
+      "spiral_mask": [512, 512],
+      "global_impostor_cap": 6,
+      "strategic_sign_cap": 3,
+      "telegraph_ticks_min": 1,
+      "lightning_per_visible_storm_per_4_seconds_max": 1,
+      "full_screen_white_flash": false,
+      "low": "static_spiral_contour_and_numeric_sign",
+      "reduced_motion": "no_rotation_no_lightning_no_pulsing"
+    },
+    "currents": {
+      "data_source": "authored_polylines_and_route_alignment",
+      "major_lane_cap": 6,
+      "high": "solid_base_plus_sparse_uv_strokes",
+      "low_reduced_motion": "static_arrows_every_48_to_72_screen_px",
+      "physical_water_velocity": false,
+      "route_creation_or_teleport": false
+    },
+    "regional_hazards": {
+      "types": ["precipitation_flood", "sea_ice", "drought_heat"],
+      "presentation": "flat_mask_icon_hatch_and_card",
+      "full_screen_particles": false,
+      "instant_resource_zeroing": false
+    }
+  },
+  "rendering": {
+    "shader_compatibility": {
+      "graph_target": "URP_Unlit",
+      "shared_material_per_class": true,
+      "material_property_block": true,
+      "base_map_texture_samples_max": 4,
+      "effect_texture_samples_max": 2,
+      "forbidden": [
+        "builtin_surface_shader",
+        "hdrp_only_node",
+        "GrabPass",
+        "SceneColor_refraction",
+        "geometry_shader",
+        "tessellation",
+        "compute_dependency",
+        "volumetric_raymarch",
+        "multi_octave_unbounded_noise"
+      ],
+      "full_screen_shader_graph_pass_required": false,
+      "full_screen_pass_rule": "Только после отдельной проверки Universal 2D; обязателен off-fallback.",
+      "missing_effect_fallback": "existing_vector_marker_or_disable_only_optional_layer",
+      "magenta_material_acceptable": false
+    },
+    "materials": [
+      {"id": "MapEnvironment", "surface": "XZ quad", "features": ["day_night_blend", "bathymetry_tint", "cloud_mask"], "forbidden": ["scene_color", "refraction"]},
+      {"id": "MapCurrent", "surface": "transparent ribbon", "features": ["uv_stroke", "static_arrow_fallback"]},
+      {"id": "MapStorm", "surface": "transparent quad", "features": ["polar_uv", "single_spiral_mask", "risk_contour"]},
+      {"id": "SpaceBody", "surface": "disc_or_light_mesh", "features": ["albedo", "baked_terminator", "rim", "simple_matcap"], "realtime_gi": false},
+      {"id": "SpaceTrail", "surface": "line_or_quad", "features": ["uv_fade", "dashed_risk"], "gpu_physics": false}
+    ],
+    "postprocessing": {
+      "volume_profiles": ["earth", "space"],
+      "profiles_simultaneously_active": 1,
+      "color_adjustments": {"saturation_range": [-10, -5], "contrast_range": [5, 10], "requires_frame_review": true},
+      "vignette": {"intensity_range": [0.10, 0.14], "low": "off", "animated": false},
+      "bloom": {"required": false, "threshold_min": 1.1, "intensity_range": [0.08, 0.15], "low": "off", "ui_excluded": true},
+      "fxaa": "optional",
+      "tonemapping": "Neutral_only_when_HDR_enabled",
+      "always_disabled": ["depth_of_field", "motion_blur", "ssr", "ssao", "volumetric_fog"]
+    },
+    "lighting": {
+      "earth": "unlit_baked; one directional maximum for compatible actors plus ambient",
+      "moon_high": "baked_terminator_plus_one_directional_and_blob_shadow",
+      "moon_low": "unlit_baked",
+      "realtime_point_shadows": false,
+      "earth_and_moon_rendered_simultaneously": false
+    }
+  },
+  "space_acts": [
+    {
+      "id": "moon",
+      "vertical_slice_complete_target": true,
+      "scene_states": [
+        {"id": "earth_departure", "max_seconds": 2.5, "required": ["abstract_rocket", "sprite_smoke", "departure_line", "launch_result_reason"]},
+        {"id": "transfer", "max_seconds": 2.0, "required": ["earth_layer", "moon_layer", "craft_arc", "remaining_ticks"]},
+        {"id": "lunar_orbit", "max_seconds": 2.0, "interactive_pause_allowed": true, "required": ["baked_terminator", "cyan_orbit", "craft_marker", "arrival_forecast"]},
+        {"id": "landing", "max_seconds": 2.5, "required": ["xz_surface", "three_relief_layers", "landing_ellipse", "blob_shadow", "arrival_result"]},
+        {"id": "science_result", "forced_timer": false, "required": ["panorama", "telemetry", "science", "prestige", "heritage", "return_to_map"]}
+      ],
+      "failure_visual": "loss_of_signal_and_telemetry; explosion_optional_never_required",
+      "physical_debris": false
+    },
+    {
+      "id": "mars",
+      "vertical_slice_complete_target": false,
+      "template": {"transition": "cold_moon_to_rust_disc", "environment": "flat_dust_veil", "strategy": "windows_and_autonomy"}
+    },
+    {
+      "id": "titan",
+      "vertical_slice_complete_target": false,
+      "template": {"transition": "rust_to_amber_haze", "environment": "baked_atmosphere_layers", "strategy": "far_autonomous_science"}
+    },
+    {
+      "id": "europa",
+      "vertical_slice_complete_target": false,
+      "template": {"transition": "amber_to_ice_cyan", "environment": "ice_cracks_and_abstract_radiation_contour", "strategy": "protection_reliability_heritage"}
+    }
+  ],
+  "space_transition": {
+    "states": ["requested", "preload", "ready", "entering", "active", "exiting", "completed", "cancelled"],
+    "loaded_act_cap": 1,
+    "outcome_resolved_before_request": true,
+    "skippable": true,
+    "skip_changes_gameplay": false,
+    "map_dim_alpha": 0.30,
+    "map_dim_seconds": 0.25,
+    "decorative_parallax_frame_fraction_max": 0.06,
+    "reduced_motion_crossfade_seconds_range": [0.10, 0.15],
+    "reduced_motion_parallax": false,
+    "return_view_required": true
+  },
+  "asteroid_visual_event": {
+    "object_id": "SV-26A",
+    "fiction": true,
+    "major_crisis_policy": "replace_one_existing_slot_not_add_an_extra_major_crisis",
+    "required_for_lunar_victory": false,
+    "phases": ["detection", "tracking", "decision", "intercept", "resolved"],
+    "decision_ticks_min": 2,
+    "visuals": {
+      "sprite_size_px": [128, 256],
+      "high_flipbook_frames_max": 8,
+      "low_reduced_motion": "static_view",
+      "uncertainty": "ellipse_hatch_and_numeric_risk_band",
+      "intercept": "cold_telemetry_ring_and_track_delta",
+      "nuclear_flash": false,
+      "earth_destruction": false,
+      "vignette_max_seconds": 2.5,
+      "vignettes_per_tick_max": 1
+    },
+    "choices": [
+      {"id": "scientific_deflection", "uses": ["one_existing_directive", "one_launch_vehicle", "one_launch_slot", "8_CU"]},
+      {"id": "protective_logistics", "uses": ["existing_logistics_reserve_action"]},
+      {"id": "decline_intercept", "always_available": true}
+    ]
+  },
+  "dto_contracts": {
+    "conventions": {
+      "number": "finite IEEE number; NaN and Infinity invalid",
+      "normalized": "number in inclusive range 0..1",
+      "GeoPoint": {"longitude": "number, -180..180", "latitude": "number, -90..90"},
+      "TickRange": {"start_tick": "integer >=1", "end_tick": "integer >= start_tick"},
+      "id": "stable nonempty snake_case string",
+      "serialization": "snake_case JSON; C# DTO may use PascalCase properties with explicit mapping"
+    },
+    "LivingWorldDefinition": {
+      "required": ["schema_version", "scenario_id", "data_class", "root_seed", "tick_unit", "keyframes", "hazards"],
+      "fields": {
+        "schema_version": "string",
+        "scenario_id": "id",
+        "data_class": "const STYLIZED_SCENARIO_DATA_NOT_CURRENT_FORECAST",
+        "root_seed": "integer",
+        "tick_unit": "const month",
+        "keyframes": "array<LivingWorldSnapshot>",
+        "hazards": "array<HazardDefinition>"
+      }
+    },
+    "LivingWorldSnapshot": {
+      "required": ["snapshot_id", "tick", "scenario_id", "snapshot_hash", "clouds", "storms", "currents", "launch_weather", "asteroid"],
+      "fields": {
+        "snapshot_id": "id",
+        "tick": "integer >=1",
+        "scenario_id": "id",
+        "snapshot_hash": "string; gameplay input hash before presentation",
+        "clouds": "array<CloudDeckState>",
+        "storms": "array<StormState>",
+        "currents": "array<CurrentState>",
+        "launch_weather": "array<LaunchWeatherState>",
+        "asteroid": "AsteroidEventState|null"
+      }
+    },
+    "CloudDeckState": {
+      "required": ["id", "mask_id", "coverage", "opacity", "drift_vector", "bounds"],
+      "fields": {
+        "id": "id",
+        "mask_id": "id",
+        "coverage": "normalized",
+        "altitude_class": "low|middle|high|mixed",
+        "opacity": "normalized",
+        "drift_vector": "tuple<number,number>, UV per second",
+        "bounds": "GeoBounds"
+      }
+    },
+    "StormState": {
+      "required": ["id", "phase", "center", "radius_deg", "severity", "confidence", "forecast_ticks", "affected_route_ids", "affected_country_ids"],
+      "fields": {
+        "id": "id",
+        "phase": "forecast|active|decaying|resolved",
+        "center": "GeoPoint",
+        "radius_deg": "number >0 and <=30",
+        "severity": "normalized",
+        "severity_range": "tuple<normalized,normalized>|null",
+        "confidence": "normalized",
+        "forecast_ticks": "integer >=0",
+        "affected_route_ids": "array<id>",
+        "affected_country_ids": "array<ISO3>"
+      }
+    },
+    "CurrentState": {
+      "required": ["id", "polyline", "direction", "visual_speed", "route_alignment"],
+      "fields": {
+        "id": "id",
+        "polyline": "array<GeoPoint>, minimum 2",
+        "direction": "forward|reverse",
+        "visual_speed": "number >=0; presentation only",
+        "route_alignment": "array<RouteAlignment>"
+      }
+    },
+    "RouteAlignment": {
+      "required": ["route_id", "kind", "strength"],
+      "fields": {"route_id": "id", "kind": "favorable|adverse|neutral", "strength": "normalized"}
+    },
+    "RouteEnvironmentState": {
+      "required": ["route_id", "tick", "storm_exposure", "ice_exposure", "current_alignment", "multiplier", "cause_ids"],
+      "fields": {
+        "route_id": "id",
+        "tick": "integer >=1",
+        "storm_exposure": "normalized",
+        "ice_exposure": "normalized",
+        "current_alignment": "number, -1..1; positive favorable",
+        "multiplier": "number, 0.35..1.08 before domain cap",
+        "cause_ids": "array<id>"
+      }
+    },
+    "LaunchWeatherState": {
+      "required": ["site_id", "tick", "high_wind", "lightning", "precipitation", "cloud_cover", "risk", "penalty", "status"],
+      "fields": {
+        "site_id": "id",
+        "tick": "integer >=1",
+        "high_wind": "normalized",
+        "lightning": "normalized",
+        "precipitation": "normalized",
+        "cloud_cover": "normalized; visual unless separately configured",
+        "risk": "normalized",
+        "penalty": "number, 0..0.12",
+        "status": "go|caution|scrubbed"
+      }
+    },
+    "EnvironmentModifier": {
+      "required": ["event_id", "target_type", "target_id", "operation", "value", "start_tick", "end_tick", "cause_ids"],
+      "fields": {
+        "event_id": "id; deduplication key",
+        "target_type": "route_capacity|military_logistics_capacity|energy_log_shock|food_log_shock|launch_probability|science|prestige",
+        "target_id": "id or WORLD",
+        "operation": "multiply|add|add_clamped",
+        "value": "finite number",
+        "start_tick": "integer >=1",
+        "end_tick": "integer >=start_tick",
+        "cause_ids": "array<id>"
+      }
+    },
+    "AsteroidEventState": {
+      "required": ["object_id", "phase", "risk_band", "decision_deadline", "window", "outcome"],
+      "fields": {
+        "object_id": "const SV-26A",
+        "phase": "detection|tracking|decision|intercept|resolved",
+        "risk_band": "low|elevated|high|resolved",
+        "decision_deadline": "integer tick",
+        "window": "TickRange",
+        "outcome": "pending|deflected|mitigated|unmitigated_disruption|null"
+      }
+    },
+    "SpaceTransitionRequest": {
+      "required": ["transition_id", "mission_id", "destination", "resolved_outcome", "skippable", "return_view"],
+      "fields": {
+        "transition_id": "id",
+        "mission_id": "id",
+        "destination": "moon|mars|titan|europa",
+        "resolved_outcome": "immutable simulation result object",
+        "skippable": "const true",
+        "return_view": "MapViewState"
+      }
+    },
+    "GraphicsQualityState": {
+      "required": ["preset", "render_scale", "reduced_motion", "flashes", "camera_shake", "particle_intensity"],
+      "fields": {
+        "preset": "high|balanced|low",
+        "render_scale": "number, 0.70..1.0",
+        "reduced_motion": "boolean",
+        "flashes": "boolean",
+        "camera_shake": "boolean",
+        "particle_intensity": "normalized"
+      }
+    },
+    "HazardDefinition": {
+      "required": ["id", "type", "telegraph_ticks", "active_range", "severity", "affected_targets", "counterplay_ids"],
+      "fields": {
+        "id": "id",
+        "type": "storm|flood|sea_ice|drought_heat|asteroid",
+        "telegraph_ticks": "integer >=1",
+        "active_range": "TickRange",
+        "severity": "normalized or authored normalized range",
+        "affected_targets": "array<id>",
+        "counterplay_ids": "array<id>"
+      }
+    }
+  },
+  "event_contracts": [
+    {"id": "LivingWorldForecastPrepared", "timing": "before_planning", "payload": ["tick", "snapshot_id", "hazard_previews", "affected_targets"], "gameplay_mutation_by_presentation": false},
+    {"id": "HazardTelegraphed", "timing": "at_least_one_tick_before_active", "payload": ["hazard_id", "start_tick", "severity_range", "confidence", "counterplay_ids"]},
+    {"id": "LivingWorldSnapshotCommitted", "timing": "planning_lock", "payload": ["snapshot", "snapshot_hash", "root_seed"], "immutable": true},
+    {"id": "EnvironmentModifiersResolved", "timing": "before_domain_resolvers", "payload": ["modifier_batch_id", "modifiers", "clamps_applied"], "deduplication_key": "modifier_batch_id"},
+    {"id": "LaunchConditionsChanged", "timing": "forecast_or_lock_change", "payload": ["site_id", "base_probability", "penalty", "adjusted_probability", "status"]},
+    {"id": "HazardStarted", "timing": "after_simulation_result", "payload": ["hazard_id", "tick", "result_id"]},
+    {"id": "HazardResolved", "timing": "after_simulation_result", "payload": ["hazard_id", "tick", "result_id"]},
+    {"id": "AsteroidPhaseChanged", "timing": "after_simulation_phase_change", "payload": ["object_id", "from_phase", "to_phase", "tick"]},
+    {"id": "SpaceTransitionRequested", "timing": "after_resolved_outcome", "payload_dto": "SpaceTransitionRequest"},
+    {"id": "SpaceTransitionCompleted", "timing": "after_show_or_skip", "payload": ["transition_id", "skipped", "presentation_ms"]},
+    {"id": "GraphicsQualityChanged", "timing": "after_quality_applied", "payload": ["quality_state", "reason"], "changes_simulation_hash": false}
+  ],
+  "strategy_model": {
+    "general": {
+      "chain": ["scenario_keyframe", "telegraphed_forecast", "player_decision", "locked_snapshot", "bounded_modifier", "existing_domain_resolver", "result", "presentation"],
+      "hidden_post_lock_weather_roll": false,
+      "presentation_interpolation_creates_modifiers": false,
+      "one_hazard_duplicate_through_visual_cells": false,
+      "past_result_mutation": false,
+      "maximum_environment_logistics_loss_fraction_per_tick": 0.45
+    },
+    "route_logistics": {
+      "input_ranges": {"storm_severity": [0, 1], "storm_exposure": [0, 1], "ice_severity": [0, 1], "ice_exposure": [0, 1], "current_alignment": [-1, 1]},
+      "formula": "route_multiplier = clamp(1 - 0.45*storm_severity*storm_exposure - 0.12*ice_severity*ice_exposure + 0.08*max(current_alignment,0) - 0.10*max(-current_alignment,0), 0.35, 1.08)",
+      "route_multiplier_bounds": [0.35, 1.08],
+      "military_capacity": "weighted_by_route_share_then_clamped",
+      "military_capacity_multiplier_bounds": [0.55, 1.05],
+      "trade": "same route capacity multiplier before bilateral rationing; not a tariff or direct money subtraction",
+      "stock_or_demand_retroactive_change": false,
+      "report": ["storm_percent", "ice_percent", "current_percent", "reserve_compensation", "cause_ids"]
+    },
+    "economy": {
+      "existing_targets": ["energy_shock", "food_shock", "effect_queue"],
+      "energy_formula": "energy_environment_delta = clamp(sum(hazard.energy_log_delta), -0.12, 0.08)",
+      "food_formula": "food_environment_delta = clamp(sum(hazard.food_log_delta), -0.12, 0.08)",
+      "per_regular_storm_log_delta_abs_max": 0.06,
+      "per_extreme_authored_event_log_delta_abs_max": 0.12,
+      "application_phase": "before supply_and_demand",
+      "effect_actor": "WORLD",
+      "affected_country_or_route_required": true,
+      "global_damage_to_all_countries_forbidden": true,
+      "double_counting_rule": "Интегратор заменяет соответствующий старый weather RNG канал либо исключает его вклад; один и тот же эпизод нельзя складывать дважды.",
+      "parallel_market": false
+    },
+    "launch": {
+      "inputs": ["high_wind", "lightning", "precipitation", "cloud_cover", "risk"],
+      "cloud_cover_direct_probability_effect": false,
+      "penalty_formula": "min(0.12, 0.05*high_wind + 0.04*lightning + 0.03*precipitation)",
+      "probability_formula": "P_launch_adjusted = clamp(P_launch_base - launch_weather_penalty, 0.10, 0.98)",
+      "penalty_bounds": [0, 0.12],
+      "scrub_risk_min": 0.85,
+      "scrub": {
+        "vehicle_preserved": true,
+        "program_preserved": true,
+        "launch_cost_charged": false,
+        "current_slot_consumed": true,
+        "next_window_shown": true,
+        "new_gameplay_roll_created": false
+      },
+      "pre_lock_postpone": {"slot_consumed": false, "extra_cost": 0},
+      "transit_probability_changed_by_earth_weather": false,
+      "arrival_probability_changed_by_earth_weather": false,
+      "ui_required": ["base_probability", "weather_penalty", "adjusted_probability", "status", "next_window"],
+      "post_scrub_moon_attempt_must_remain": true
+    },
+    "asteroid_strategy": {
+      "candidate_major_crisis_slot": 16,
+      "detection_tick": 14,
+      "tracking_ticks": [15, 16],
+      "decision_deadline_tick": 16,
+      "intercept_tick": 18,
+      "resolved_tick": 19,
+      "scientific_deflection": {
+        "existing_directive_cost": 1,
+        "launch_vehicle_cost": 1,
+        "launch_slot_cost": 1,
+        "cu_cost": 8,
+        "probability_formula": "clamp(0.50 + 0.05*reliability_level + 0.04*autonomy_level + 0.03*environmental_protection_level + 0.025*tests, 0.15, 0.95)",
+        "success": {"science_delta": 15, "prestige_delta": 0.08, "logistics_disruption": false},
+        "failure": {"science_delta": 4, "prestige_delta": 0.0, "outcome": "mitigation_still_available"}
+      },
+      "protective_logistics": {"action_id": "logistics_reserve", "unmitigated_capacity_multiplier_becomes": 0.95},
+      "decline_or_failed_without_mitigation": {"military_capacity_multiplier": 0.85, "duration_ticks": 1, "affected_targets": "authored_scenario_targets_only", "casualty_model": false},
+      "lunar_victory_required": false,
+      "extra_ap_or_directive_beyond_existing_resolver": false
+    }
+  },
+  "tick_integration": [
+    {"order": 0, "phase": "forecast", "operation": "Load authored keyframe and publish hazard previews before planning."},
+    {"order": 1, "phase": "planning", "operation": "Show affected routes, economy ranges, launch penalty and legal counterplay."},
+    {"order": 2, "phase": "lock", "operation": "Commit immutable LivingWorldSnapshot and hash; no visual RNG."},
+    {"order": 3, "phase": "keyed_shocks", "operation": "Resolve named environment streams and eliminate duplicate legacy weather channel."},
+    {"order": 4, "phase": "modifier_resolution", "operation": "Deduplicate event_id, aggregate exposures and apply route/economy clamps."},
+    {"order": 5, "phase": "existing_domain_resolvers", "operation": "Run logistics, trade, supply, demand, operations and launch using existing order."},
+    {"order": 6, "phase": "report", "operation": "Publish resolved results and up to three primary causes."},
+    {"order": 7, "phase": "presentation", "operation": "Play or skip visuals without advancing gameplay state or RNG."},
+    {"order": 8, "phase": "transition", "operation": "Persist modifiers, shown presentation ids and prepare next forecast."}
+  ],
+  "randomness_and_save": {
+    "gameplay_streams": ["living_world_storm", "living_world_launch", "living_world_asteroid"],
+    "key_format": "root_seed|tick|system|actor|serial|draw",
+    "keyframe_defined_outcome_extra_roll_forbidden": true,
+    "presentation_rng": "stateless_hash_of_event_id_only",
+    "presentation_advances_gameplay_rng_cursor": false,
+    "save_fields": ["scenario_id", "schema_version", "root_seed", "tick", "committed_snapshot", "snapshot_hash", "active_modifier_intervals", "asteroid_phase", "shown_presentation_ids"],
+    "determinism_independent_of": ["fps", "quality_preset", "reduced_motion", "vignette_skip", "language", "camera_position"]
+  },
+  "quality_presets": {
+    "high": {"resolution": [1920, 1080], "target_fps": 60, "render_scale": 1.0, "day_night": [4096, 2048], "cloud_mask": [2048, 1024], "storm_impostors": 6, "currents": "6_animated", "stars": 1024, "bloom": "optional", "shadow": "one_1024_optional", "particles_max": 256},
+    "balanced": {"resolution": [1600, 900], "target_fps_range": [45, 60], "render_scale_range": [0.85, 1.0], "day_night": [4096, 2048], "cloud_mask": [1024, 512], "storm_impostors": 4, "currents": "6_half_update_rate", "stars": 640, "bloom": "optional_weak", "shadow": "blob_only", "particles_max": 128},
+    "low": {"resolution": [1280, 720], "target_fps": 30, "render_scale_range": [0.70, 0.85], "day_night": [2048, 1024], "cloud_mask": [1024, 512], "cloud_animation": false, "storm_signs": 3, "selected_storm_impostors": 1, "currents": "6_static", "stars": 384, "bloom": "off", "shadow": "blob_or_off", "particles_max": 64},
+    "reduced_motion": {"orthogonal_to_presets": true, "cloud_uv_drift": false, "current_uv_drift": false, "storm_spin": false, "star_parallax": false, "asteroid_rotation": false, "camera_travel": false, "scale_travel": false, "lightning": false, "pulsing": false, "camera_shake": false, "crossfade_seconds_max": 0.15, "hazard_information_preserved": true}
+  },
+  "performance_budgets": {
+    "measurement_status": "TARGETS_ONLY_UNTIL_BUILT_PLAYER_PROFILING",
+    "low_reference": {"gpu": "Intel UHD 620 or comparable", "system_ram_gb": 8, "guarantee_for_all_devices": false},
+    "global_map": {"frame_p95_ms_high": 16.7, "cpu_main_p95_ms": 6, "gpu_p95_ms_high": 12, "draw_calls_max": 250, "visible_triangles_max": 40000, "transparent_fullscreen_layers_max": 2, "process_memory_gb_max": 1.5},
+    "lunar_act": {"frame_p95_ms_high": 16.7, "cpu_main_p95_ms": 8, "gpu_p95_ms_high": 12, "draw_calls_max": 300, "visible_triangles_max": 120000, "transparent_fullscreen_layers_max": 2, "loaded_acts_max": 1},
+    "low": {"frame_p95_ms": 33.3, "cpu_main_p95_ms": 8, "gpu_p95_ms": 20, "loaded_texture_memory_mb_target": 192, "process_memory_gb_max": 1.5},
+    "all_loaded_texture_memory_mb_max": 256,
+    "additional_environment_texture_memory_mb": {"earth_max": 64, "space_max": 48, "low_max": 32},
+    "ui_native_resolution_under_dynamic_scaling": true,
+    "adaptive_degradation_order": ["disable_bloom", "stop_decorative_uv_motion", "reduce_particles", "disable_optional_shadow", "render_scale_steps_0_1_down_to_0_7"],
+    "degrade_after_over_budget_seconds": 5,
+    "upgrade_only_between_ticks_after_stable_seconds": 30,
+    "soak": {"minutes": 10, "ordinary_events_min": 20, "lunar_transition_repeats": 10, "low_frame_p95_ms_max": 33.3, "memory_growth_after_repeats": false}
+  },
+  "authored_vertical_slice_example": {
+    "scenario_id": "sv_living_world_01",
+    "data_class": "STYLIZED_SCENARIO_DATA_NOT_CURRENT_FORECAST",
+    "root_seed": 20261226,
+    "tick_unit": "month",
+    "ticks": 24,
+    "storm": {
+      "id": "storm_north_atlantic_04",
+      "telegraph_tick": 3,
+      "active_ticks": [4, 5],
+      "resolved_tick": 6,
+      "center": {"longitude": -42.0, "latitude": 52.0},
+      "radius_deg": 11.0,
+      "severity": 0.72,
+      "severity_range": [0.60, 0.80],
+      "confidence": 0.80,
+      "affected_route_ids": ["route_north_atlantic"],
+      "affected_country_ids": [],
+      "counterplay_ids": ["logistics_reserve", "delay_launch", "alternate_authored_route"]
+    },
+    "current": {
+      "id": "current_north_atlantic_drift",
+      "polyline": [{"longitude": -75.0, "latitude": 35.0}, {"longitude": -45.0, "latitude": 48.0}, {"longitude": -15.0, "latitude": 55.0}],
+      "direction": "forward",
+      "visual_speed": 0.02,
+      "route_alignment": [{"route_id": "route_north_atlantic", "kind": "favorable", "strength": 0.5}]
+    },
+    "launch_weather_tick_6": {
+      "site_id": "site_equatorial",
+      "tick": 6,
+      "high_wind": 0.35,
+      "lightning": 0.20,
+      "precipitation": 0.30,
+      "cloud_cover": 0.55,
+      "risk": 0.35,
+      "penalty": 0.0345,
+      "status": "caution"
+    },
+    "route_tick_4_example": {
+      "route_id": "route_north_atlantic",
+      "tick": 4,
+      "storm_exposure": 0.60,
+      "ice_exposure": 0.0,
+      "current_alignment": 0.50,
+      "calculation": "clamp(1 - 0.45*0.72*0.60 + 0.08*0.50, 0.35, 1.08)",
+      "multiplier": 0.8456,
+      "cause_ids": ["storm_north_atlantic_04", "current_north_atlantic_drift"]
+    },
+    "balance_guards": {
+      "mandatory_post_scrub_moon_window_available": true,
+      "asteroid_replaces_major_crisis_slot": 16,
+      "global_untargeted_damage": false,
+      "same_episode_legacy_weather_rng_stacked": false
+    }
+  },
+  "debug_contract": {
+    "implementation": "uGUI overlay; no OnGUI",
+    "toggle": "F1",
+    "proposed_future_shortcuts": {"F2": "cycle_quality", "F3": "reduced_motion", "F4": "day_night", "F5": "authored_debug_keyframe"},
+    "fields": ["scenario_id", "schema_version", "tick", "root_seed", "snapshot_id", "simulation_hash", "presentation_hash", "quality_preset", "render_scale", "reduced_motion", "active_hazards", "severity", "confidence", "start_end_ticks", "route_exposures", "route_multiplier", "cause_ids", "launch_base_probability", "launch_penalty", "launch_adjusted_probability", "launch_status", "asteroid_phase", "decision_deadline", "outcome_id", "active_modifiers", "clamps_applied", "draw_calls", "triangles", "particles", "cpu_gpu_p95_if_available", "estimated_texture_mb", "last_transition_id", "skipped", "presentation_ms"],
+    "debug_generates_gameplay_rng": false,
+    "required_cause_text_example": "Шторм: −19,4 %; попутное течение: +4,0 %; итог маршрута: ×0,8456."
+  },
+  "acceptance_frames": [
+    {"id": "LW-F01", "state": "L0_day_1920x1080", "pass": "No dateline seam, no magenta; geography and selection readable without weather."},
+    {"id": "LW-F02", "state": "L1_night_storm", "pass": "Selection, capital, danger corridor and HUD readable; bloom does not obscure text."},
+    {"id": "LW-F03", "state": "L2_route_current", "pass": "Direction, exposure, multiplier and cause are visible."},
+    {"id": "LW-F04", "state": "launch_planning_adverse_weather", "pass": "Base probability, penalty, adjusted probability and postpone choice shown together."},
+    {"id": "LW-F05", "state": "automatic_weather_scrub", "pass": "Vehicle preserved, no launch cost, slot consumed, next window visible."},
+    {"id": "LW-F06", "state": "asteroid_tracking", "pass": "Ellipse, deadline, risk band and counterplay readable without color."},
+    {"id": "LW-F07", "state": "earth_moon_transfer", "pass": "One space root and no simultaneous heavy conflict vignette."},
+    {"id": "LW-F08", "state": "lunar_orbit", "pass": "Terminator, orbit, craft and telemetry readable."},
+    {"id": "LW-F09", "state": "lunar_success", "pass": "Landing, science, prestige and restored map view verified."},
+    {"id": "LW-F10", "state": "lunar_failure", "pass": "Failure phase and heritage explained; explosion not required."},
+    {"id": "LW-F11", "state": "low_1280x720", "pass": "No animated-only information; native-resolution readable UI."},
+    {"id": "LW-F12", "state": "reduced_motion_same_seed", "pass": "All LW-F02 through LW-F06 information preserved without motion."},
+    {"id": "LW-F13", "state": "1280x800_and_2560x1080", "pass": "No OFFSCREEN, OVERFLOW or NOFONT; map aspect not distorted."},
+    {"id": "LW-F14", "state": "save_load_replay", "pass": "Gameplay hash identical across fps, quality preset and vignette skip."}
+  ],
+  "acceptance_tests": [
+    {"id": "LW-D01", "test": "Repeat identical inputs with high/low, reduced motion on/off, 30/60/uncapped fps and skipped vignettes.", "pass": "All gameplay state hashes and RNG cursors match exactly."},
+    {"id": "LW-L01", "test": "Extreme route inputs and 24-tick run.", "pass": "Route multiplier remains 0.35..1.08; military multiplier 0.55..1.05; environment logistics loss <=45%; no NaN or Infinity."},
+    {"id": "LW-E01", "test": "Apply one storm to energy/food while legacy weather channel is enabled.", "pass": "Integration explicitly prevents duplicate contribution; affected targets and modifier intervals are logged."},
+    {"id": "LW-S01", "test": "Set launch risk to 0.85 after lock.", "pass": "Scrub preserves vehicle/program, charges zero launch cost, consumes current slot and creates no new roll."},
+    {"id": "LW-S02", "test": "Run every mandatory authored scrub in the 24-tick slice.", "pass": "At least one legal moon attempt remains after each mandatory scrub sequence."},
+    {"id": "LW-A01", "test": "Decline asteroid intercept and complete peaceful lunar line.", "pass": "Lunar victory remains possible; asteroid is not an added mandatory major crisis."},
+    {"id": "LW-V01", "test": "Disable all optional environment visuals.", "pass": "Forecast, modifiers, decisions, reports and lunar results remain fully usable."},
+    {"id": "LW-P01", "test": "Low-reference 10-minute soak with 20 ordinary events and 10 lunar transitions.", "pass": "Frame p95 <=33.3 ms and no memory growth after repeats; measurement recorded, not assumed."},
+    {"id": "LW-U01", "test": "Inspect all 14 required frames at target aspect ratios.", "pass": "No OFFSCREEN, OVERFLOW, NOFONT, missing material, invisible hazard or unreadable selected state."}
+  ],
+  "production_gates": [
+    {"id": "A", "deliver": "one_finished_global_map", "steps": ["nasa_uv_antimeridian", "bathymetry_baked_relief", "static_currents", "one_cloud_mask_one_storm"], "required_frames": ["LW-F01", "LW-F02", "LW-F03"], "gate": "Map is compositionally complete even with weather hidden."},
+    {"id": "B", "deliver": "strategy_connection", "steps": ["immutable_snapshot", "one_route_one_launch_site", "economy_adapter_without_double_count", "forecast_scrub_report_save"], "required_frames": ["LW-F04", "LW-F05", "LW-F06"], "gate": "Every penalty is explainable and has at least one legal response."},
+    {"id": "C", "deliver": "lunar_act", "steps": ["departure_transfer_orbit_landing", "single_preloaded_root", "skip_return_failure_reduced_motion"], "required_frames": ["LW-F07", "LW-F08", "LW-F09", "LW-F10"], "gate": "Lunar success/failure understandable with animation disabled."},
+    {"id": "D", "deliver": "post_slice_expansion", "steps": ["additional_asteroid_branches", "mars_titan_europa_separate_acts"], "gate": "Start only after Gates A-C and two-hour playtest; each act requires separate performance acceptance."}
+  ],
+  "invariants": [
+    "Presentation never mutates gameplay state or advances gameplay RNG.",
+    "Every environment modifier has stable event_id, target, interval and cause_ids.",
+    "All numeric state is finite; normalized values remain within 0..1.",
+    "No hazard damages all countries without explicit affected targets.",
+    "No weather effect retroactively changes a resolved snapshot or past result.",
+    "No route multiplier is below 0.35 or above 1.08 before domain caps.",
+    "No launch weather penalty exceeds 0.12 or changes transit/arrival probability.",
+    "Weather scrub never destroys a vehicle or charges launch cost.",
+    "Reduced motion and low preset preserve all strategic information.",
+    "Only one space act and one major crisis presentation are active at once.",
+    "Asteroid SV-26A is fictional, optional and never required for lunar victory.",
+    "Mars, Titan and Europa remain templates until separately produced and accepted.",
+    "Performance numbers are targets until measured in the built player.",
+    "No implementation of this specification is claimed by the existence of these design files."
+  ]
+}

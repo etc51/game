@@ -1,0 +1,1320 @@
+{
+  "country": "Германия",
+  "officialName": "Bundesrepublik Deutschland",
+  "iso3": "DEU",
+  "asOf": "2026-12-26",
+  "methodology": {
+    "purpose": "Исследовательское досье для SOVEREIGN VECTOR: EARTH 2026.",
+    "language": "Русский; официальные немецкие названия организаций, соединений и партий сохранены.",
+    "temporalRule": "2026 год ещё не завершён. Закрытые годовые факты преимущественно относятся к 2025 году; последние доступные срезы 2026 года приведены отдельно. Каждый факт имеет собственный asOf.",
+    "evidenceRule": "Официальные запасы, открытые оценки и заказы разделены через quantityStatus. Количество единиц техники не означает боеготовность. Прогнозы и демографические проекции не смешаны с наблюдаемыми фактами.",
+    "unknownRule": "Неподтверждённые количества обозначены null; ограничения вынесены в researchGaps.",
+    "parliamentRule": "Электоральные места даны по окончательному результату выборов 2025 года. Текущий расклад дан по фракциям; единственный мандат SSW входит в группу из трёх fraktionslos. CDU и CSU перечислены отдельно, но образуют общую фракцию CDU/CSU."
+  },
+  "geography": {
+    "area": {
+      "value": 353260,
+      "unit": "км²",
+      "asOf": "2025",
+      "sourceIds": ["S07"]
+    }
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Bundestagswahl 2025: Ergebnisse Bund",
+      "publisher": "Die Bundeswahlleiterin",
+      "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html",
+      "publishedDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S02",
+      "title": "Endgültiges Ergebnis der Bundestagswahl 2025",
+      "publisher": "Die Bundeswahlleiterin",
+      "url": "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html",
+      "publishedDate": "2025-03-14",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S03",
+      "title": "Sitzverteilung des 21. Deutschen Bundestages",
+      "publisher": "Deutscher Bundestag",
+      "url": "https://www.bundestag.de/parlament/plenum/sitzverteilung",
+      "publishedDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S04",
+      "title": "Regierungserklärung von Bundeskanzler Friedrich Merz",
+      "publisher": "Die Bundesregierung",
+      "url": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/bk-regierungserklaerung-2446604",
+      "publishedDate": "2026-07-09",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S05",
+      "title": "Verteidigungshaushalt",
+      "publisher": "Bundesministerium der Verteidigung",
+      "url": "https://www.bmvg.de/de/themen/verteidigungshaushalt",
+      "publishedDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S06",
+      "title": "Verteidigungshaushalt 2026: aktuelle Soll-Werte",
+      "publisher": "Deutscher Bundestag",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw37-de-verteidigung-1194766",
+      "publishedDate": "2026-09-09",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S07",
+      "title": "Germany: EU Member State profile",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/Europa/EN/Country/EU-Member-States/Germany.html",
+      "publishedDate": "2026-09-01",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S08",
+      "title": "Gross domestic product: third quarter of 2026",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/EN/Press/2026/11/PE26_409_811.html",
+      "publishedDate": "2026-11-25",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S09",
+      "title": "Monthly Report December 2026",
+      "publisher": "Deutsche Bundesbank",
+      "url": "https://publikationen.bundesbank.de/publikationen-en/reports-studies/monthly-reports/monthly-report-december-2026-1017854",
+      "publishedDate": "2026-12-22",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S10",
+      "title": "The Bundesbank’s forecast for Germany: German economy in an upswing",
+      "publisher": "Deutsche Bundesbank",
+      "url": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410",
+      "publishedDate": "2026-12-22",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S11",
+      "title": "Arbeitsmarkt im November 2026",
+      "publisher": "Bundesagentur für Arbeit",
+      "url": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026",
+      "publishedDate": "2026-11-27",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S12",
+      "title": "Bevölkerung 2025: endgültige Ergebnisse",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_203_124.html",
+      "publishedDate": "2026-06-16",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S13",
+      "title": "Anstieg der Zahl älterer Menschen",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/DE/Themen/Querschnitt/Demografischer-Wandel/Aeltere-Menschen/anstieg-aeltere.html",
+      "publishedDate": "2026-08-18",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S14",
+      "title": "Life expectancy: Germany, male",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/EN/Themes/Society-Environment/Population/Deaths-Life-Expectancy/Tables/life-expectancy-laender-male.html",
+      "publishedDate": "2026-07-07",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S15",
+      "title": "Life expectancy: Germany, female",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/EN/Themes/Society-Environment/Population/Deaths-Life-Expectancy/Tables/life-expectancy-laender-female.html",
+      "publishedDate": "2026-07-07",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S16",
+      "title": "Geburten: monatliche Geburtenzahlen und Geburtenziffer 2025",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Geburten/geburten-aktuell.html",
+      "publishedDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S17",
+      "title": "16th coordinated population projection",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/EN/Themes/Society-Environment/Population/Population-Projection/cpp_16.html",
+      "publishedDate": "2026-07-06",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S18",
+      "title": "Bevölkerungsvorausberechnung: Alterung bis 2035 und 2038",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/12/PD25_446_12.html",
+      "publishedDate": "2025-12-11",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S19",
+      "title": "Erneuerbare Energien: Dossier",
+      "publisher": "Bundesministerium für Wirtschaft und Energie (BMWE)",
+      "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/erneuerbare-energien.html",
+      "publishedDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S20",
+      "title": "Bruttostromerzeugung nach Energieträgern",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Energie/Erzeugung/Tabellen/bruttostromerzeugung.html",
+      "publishedDate": "2026-10-21",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S21",
+      "title": "Stromeinspeisung 2025: Erneuerbare und konventionelle Energien",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_073_43312.html",
+      "publishedDate": "2026-03-06",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S22",
+      "title": "Stromeinspeisung im dritten Quartal 2026",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+      "publishedDate": "2026-12-04",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S23",
+      "title": "Jahresrückblick Gas 2025",
+      "publisher": "Bundesnetzagentur",
+      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260109_JahresRueckblickGAS.html",
+      "publishedDate": "2026-01-12",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S24",
+      "title": "FAQ Kohleausstiegsgesetz",
+      "publisher": "Bundesministerium für Wirtschaft und Energie (BMWE)",
+      "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/FAQ/Kohleausstiegsgesetz/faq-kohleausstiegsgesetz.html",
+      "publishedDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S25",
+      "title": "Exports and imports in 2025",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/EN/Press/2026/02/PE26_042_51.html",
+      "publishedDate": "2026-02-06",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S26",
+      "title": "Germany's trading partners in 2025",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/EN/Press/2026/02/PE26_056_51.html",
+      "publishedDate": "2026-02-20",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S27",
+      "title": "Exports and imports in October 2026",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/EN/Press/2026/12/PE26_427_51.html",
+      "publishedDate": "2026-12-09",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S28",
+      "title": "Gross value added and expenditure components in 2025",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/EN/Press/2026/01/PE26_017_811.html",
+      "publishedDate": "2026-01-15",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S29",
+      "title": "Organisation der Bundeswehr",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation",
+      "publishedDate": "2026-12-14",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S30",
+      "title": "Umbau der Bundeswehr beginnt: Verteidigungsfähigkeit als Maßstab",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/meldungen/umbau-bundeswehr-beginnt-verteidigungsfaehigkeit-massstab-5843472",
+      "publishedDate": "2024-10-01",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S31",
+      "title": "Unterstützungsbereich",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/unterstuetzungsbereich",
+      "publishedDate": "2026-02-10",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S32",
+      "title": "Operatives Führungskommando der Bundeswehr",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/operatives-fuehrungskommando-der-bundeswehr",
+      "publishedDate": "2025-04-01",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S33",
+      "title": "Landeskommandos der Bundeswehr",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/operatives-fuehrungskommando-der-bundeswehr/landeskommando",
+      "publishedDate": "2025-03-27",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S34",
+      "title": "Operationsplan Deutschland",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/operatives-fuehrungskommando-der-bundeswehr/auftrag-und-aufgaben/operationsplan-deutschland",
+      "publishedDate": "2025-10-10",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S35",
+      "title": "Pistorius-Interview: Bilanz 2026 und Brigade Litauen",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/meldungen/pistorius-interview-bilanz-2026-brigade-litauen",
+      "publishedDate": "2026-12-10",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S36",
+      "title": "Kommando und Organisation des Cyber- und Informationsraums",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/cyber-und-informationsraum/kommando-und-organisation-cir",
+      "publishedDate": "2025-04-23",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S37",
+      "title": "Organisation der Luftwaffe",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/luftwaffe/organisation-",
+      "publishedDate": "2025-05-15",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S38",
+      "title": "Weltraumkommando der Bundeswehr",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/luftwaffe/organisation-/weltraumkommando-der-bundeswehr",
+      "publishedDate": "2026-08-19",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S39",
+      "title": "Weltraumlagezentrum der Bundeswehr in Uedem",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/luftwaffe/aktuelles/das-weltraumlagezentrum-der-bundeswehr-5448482",
+      "publishedDate": "2022-06-15",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S40",
+      "title": "Sicherheitsforschung im DLR: SARah",
+      "publisher": "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
+      "url": "https://www.dlr.de/de/forschung-und-transfer/themen/sicherheitsforschung-im-dlr",
+      "publishedDate": "2025-02-26",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S41",
+      "title": "Airbus A400M",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/airbus-a400m",
+      "publishedDate": "2026-04-17",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S42",
+      "title": "1. Ubootgeschwader: U-Boote der Klasse 212A",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/marine/struktur/einsatzflottille-1/1-ubootgeschwader",
+      "publishedDate": "2022-07-26",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S43",
+      "title": "Kampfpanzer Leopard 2",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/landsysteme-bundeswehr/leopard-2",
+      "publishedDate": null,
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S44",
+      "title": "Schützenpanzer Puma",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/landsysteme-bundeswehr/schuetzenpanzer-puma",
+      "publishedDate": "2026-10-06",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S45",
+      "title": "Mittleres Artillerieraketensystem MARS II",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/landsysteme-bundeswehr/mars-2",
+      "publishedDate": "2024-03-11",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S46",
+      "title": "Leopard 2 A8 Kampfpanzer",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/beschaffung/leopard2-a8-kampfpanzer-6040490",
+      "publishedDate": "2025-11-20",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S47",
+      "title": "2027 World Air Forces directory",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/defence/2026/11/2027-world-air-forces-directory/",
+      "publishedDate": "2026-11-10",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S48",
+      "title": "Europe military aircraft fleets 2027: UK comparison",
+      "publisher": "ADS Advance",
+      "url": "https://www.adsadvance.co.uk/europe-military-aircraft-fleets-2027-uk-comparison/",
+      "publishedDate": "2026-12-25",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S49",
+      "title": "Brandenburg-Klasse F123 Fregatte",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/seesysteme-bundeswehr/brandenburg-klasse-f123-fregatte",
+      "publishedDate": "2019-11-14",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S50",
+      "title": "Baden-Württemberg-Klasse F125 Fregatten",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/seesysteme-bundeswehr/baden-wuerttemberg-klasse-f125-fregatten",
+      "publishedDate": "2023-03-22",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S51",
+      "title": "Korvette K130",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/seesysteme-bundeswehr/korvette-k130",
+      "publishedDate": "2019-11-05",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S52",
+      "title": "Foreign Military Sales: P-8A Poseidon",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/ausruestung-baainbw/aktuelles/foreign-military-sales-p-8a-poseidon-6001372",
+      "publishedDate": "2025-10-02",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S53",
+      "title": "Duty done: how national retirements trimmed the World Air Forces fleet total",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/defence/2026/11/duty-done-how-national-retirements-trimmed-our-world-air-forces-fleet-total/",
+      "publishedDate": "2026-11-17",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S54",
+      "title": "1. Panzerdivision",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/heer/struktur/1-panzerdivision",
+      "publishedDate": "2025-08-12",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S55",
+      "title": "10. Panzerdivision",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/heer/struktur/10-panzerdivision",
+      "publishedDate": "2026-10-13",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S56",
+      "title": "10. Panzerdivision: Übung in Litauen",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/heer/aktuelles/10-panzerdivision-uebung-litauen-6172330",
+      "publishedDate": "2026-11-13",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S57",
+      "title": "Drohnenregiment der 10. Panzerdivision",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/heer/struktur/10-panzerdivision/drohnenregiment",
+      "publishedDate": "2026-10-13",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S58",
+      "title": "Marinekommando",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/marine/struktur/marinekommando",
+      "publishedDate": "2025-05-07",
+      "accessedDate": "2026-12-26"
+    },
+    {
+      "id": "S59",
+      "title": "Struktur der Marine",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/marine/struktur",
+      "publishedDate": null,
+      "accessedDate": "2026-12-26"
+    }
+  ],
+  "politics": {
+    "government": {
+      "chancellor": "Friedrich Merz",
+      "coalitionParties": ["CDU", "CSU", "SPD"],
+      "status": "действующее федеральное правительство",
+      "asOf": "2026-07-09",
+      "sourceIds": ["S04"]
+    },
+    "election2025": {
+      "type": "факт",
+      "totalSeats": 630,
+      "turnoutPercent": 82.5,
+      "thresholdNote": "SSW освобождён от пятипроцентного барьера как партия национального меньшинства.",
+      "asOf": "2025-03-14",
+      "sourceIds": ["S01", "S02"]
+    },
+    "currentParliament": {
+      "type": "факт",
+      "totalSeats": 630,
+      "factionSeats": {
+        "CDU/CSU": 208,
+        "AfD": 150,
+        "SPD": 120,
+        "Bündnis 90/Die Grünen": 85,
+        "Die Linke": 64,
+        "fraktionslos": 3
+      },
+      "note": "Три fraktionslos включают единственный мандат SSW и два мандата вне фракций; их нельзя прибавлять к партийным местам SSW повторно.",
+      "asOf": "2026-12-26",
+      "sourceIds": ["S03"]
+    },
+    "governingCoalition": {
+      "type": "факт",
+      "parties": ["CDU", "CSU", "SPD"],
+      "seats": 328,
+      "calculation": "164 CDU + 44 CSU + 120 SPD = 328",
+      "asOf": "2026-12-26",
+      "sourceIds": ["S03", "S04"]
+    },
+    "extraParliamentaryInclusionRule": {
+      "criterion": "Все партии вне Bundestag, получившие не менее 3 % вторых голосов на выборах 2025 года.",
+      "includedParties": ["Bündnis Sahra Wagenknecht", "Freie Demokratische Partei"],
+      "asOf": "2025-03-14",
+      "sourceIds": ["S02"]
+    }
+  },
+  "parties": [
+    {
+      "name": "Christlich Demokratische Union Deutschlands",
+      "shortName": "CDU",
+      "represented": true,
+      "sharedFaction": "CDU/CSU",
+      "election2025": {"seats": 164, "secondVotePercent": 22.6, "asOf": "2025-03-14", "sourceIds": ["S01", "S02"]},
+      "currentSeats": 164,
+      "inGovernment": true,
+      "asOf": "2026-12-26",
+      "sourceIds": ["S03", "S04"]
+    },
+    {
+      "name": "Christlich-Soziale Union in Bayern",
+      "shortName": "CSU",
+      "represented": true,
+      "sharedFaction": "CDU/CSU",
+      "election2025": {"seats": 44, "secondVotePercent": 6.0, "asOf": "2025-03-14", "sourceIds": ["S01", "S02"]},
+      "currentSeats": 44,
+      "inGovernment": true,
+      "asOf": "2026-12-26",
+      "sourceIds": ["S03", "S04"]
+    },
+    {
+      "name": "Alternative für Deutschland",
+      "shortName": "AfD",
+      "represented": true,
+      "sharedFaction": null,
+      "election2025": {"seats": 152, "secondVotePercent": 20.8, "asOf": "2025-03-14", "sourceIds": ["S01", "S02"]},
+      "currentSeats": 150,
+      "inGovernment": false,
+      "asOf": "2026-12-26",
+      "sourceIds": ["S03"]
+    },
+    {
+      "name": "Sozialdemokratische Partei Deutschlands",
+      "shortName": "SPD",
+      "represented": true,
+      "sharedFaction": null,
+      "election2025": {"seats": 120, "secondVotePercent": 16.4, "asOf": "2025-03-14", "sourceIds": ["S01", "S02"]},
+      "currentSeats": 120,
+      "inGovernment": true,
+      "asOf": "2026-12-26",
+      "sourceIds": ["S03", "S04"]
+    },
+    {
+      "name": "Bündnis 90/Die Grünen",
+      "shortName": "Grüne",
+      "represented": true,
+      "sharedFaction": null,
+      "election2025": {"seats": 85, "secondVotePercent": 11.6, "asOf": "2025-03-14", "sourceIds": ["S01", "S02"]},
+      "currentSeats": 85,
+      "inGovernment": false,
+      "asOf": "2026-12-26",
+      "sourceIds": ["S03"]
+    },
+    {
+      "name": "Die Linke",
+      "shortName": "Die Linke",
+      "represented": true,
+      "sharedFaction": null,
+      "election2025": {"seats": 64, "secondVotePercent": 8.8, "asOf": "2025-03-14", "sourceIds": ["S01", "S02"]},
+      "currentSeats": 64,
+      "inGovernment": false,
+      "asOf": "2026-12-26",
+      "sourceIds": ["S03"]
+    },
+    {
+      "name": "Südschleswigscher Wählerverband",
+      "shortName": "SSW",
+      "represented": true,
+      "sharedFaction": null,
+      "election2025": {"seats": 1, "secondVotePercent": 0.2, "asOf": "2025-03-14", "sourceIds": ["S01", "S02"]},
+      "currentSeats": 1,
+      "currentParliamentaryNote": "Единичный мандат учитывается в группе fraktionslos, а не как отдельная фракция.",
+      "inGovernment": false,
+      "minorityExemption": true,
+      "asOf": "2026-12-26",
+      "sourceIds": ["S01", "S03"]
+    },
+    {
+      "name": "Bündnis Sahra Wagenknecht",
+      "shortName": "BSW",
+      "represented": false,
+      "sharedFaction": null,
+      "election2025": {"seats": 0, "secondVotePercent": 4.981, "asOf": "2025-03-14", "sourceIds": ["S02"]},
+      "currentSeats": 0,
+      "inGovernment": false,
+      "inclusionReason": "Внепарламентская партия с не менее 3 % вторых голосов; использовано окончательное значение 4,981 %, а не предварительное 4,97 %.",
+      "asOf": "2026-12-26",
+      "sourceIds": ["S02"]
+    },
+    {
+      "name": "Freie Demokratische Partei",
+      "shortName": "FDP",
+      "represented": false,
+      "sharedFaction": null,
+      "election2025": {"seats": 0, "secondVotePercent": 4.3, "asOf": "2025-03-14", "sourceIds": ["S01", "S02"]},
+      "currentSeats": 0,
+      "inGovernment": false,
+      "inclusionReason": "Внепарламентская партия с не менее 3 % вторых голосов.",
+      "asOf": "2026-12-26",
+      "sourceIds": ["S02"]
+    }
+  ],
+  "military": {
+    "personnel": {
+      "activeMilitary": {
+        "value": 191000,
+        "unit": "военнослужащих",
+        "precision": "округлённо",
+        "asOf": "2026-10",
+        "sourceIds": ["S35"]
+      },
+      "newServiceModel": {
+        "name": "Neue Wehrdienst",
+        "status": "начал действовать в 2026 году",
+        "asOf": "2026-12-10",
+        "sourceIds": ["S35"]
+      }
+    },
+    "budget2026": {
+      "type": "факт",
+      "regularBudget": {"id": "Einzelplan 14", "value": 82.69, "unit": "млрд евро", "asOf": "2026", "sourceIds": ["S05", "S06"]},
+      "specialFund": {"id": "Sondervermögen Bundeswehr", "value": 25.51, "unit": "млрд евро", "asOf": "2026", "sourceIds": ["S05", "S06"]},
+      "total": {"value": 108.20, "unit": "млрд евро", "calculation": "82.69 + 25.51", "asOf": "2026", "sourceIds": ["S05", "S06"]},
+      "note": "Парламентская публикация округляет компоненты до 82,7 и 25,5 млрд евро. Значения 2027 года не использованы.",
+      "asOf": "2026-12-26",
+      "sourceIds": ["S05", "S06"]
+    },
+    "organization": {
+      "teilstreitkraefte": ["Heer", "Marine", "Luftwaffe", "Cyber- und Informationsraum (CIR)"],
+      "separateSupportArea": "Unterstützungsbereich",
+      "civilianAreas": ["Personal", "Ausrüstung, Informationstechnik und Nutzung (AIN)", "Infrastruktur, Umweltschutz und Dienstleistungen (IUD)"],
+      "otherElements": ["Rechtspflege", "Militärseelsorge"],
+      "directlySubordinateToBMVg": ["Operatives Führungskommando der Bundeswehr", "Führungsakademie der Bundeswehr", "Zentrum Innere Führung", "Bundesamt für den Militärischen Abschirmdienst"],
+      "asOf": "2026-12-14",
+      "sourceIds": ["S29"]
+    },
+    "reform": {
+      "startDate": "2024-10-01",
+      "fullOperationalReadinessDate": "2025-04-01",
+      "created": ["Operatives Führungskommando der Bundeswehr", "Unterstützungskommando der Bundeswehr"],
+      "structuralChange": "Streitkräftebasis и Zentraler Sanitätsdienst более не являются отдельными Teilstreitkräfte или организационными областями.",
+      "asOf": "2025-04-01",
+      "sourceIds": ["S30"]
+    },
+    "operationalCommand": {
+      "name": "Operatives Führungskommando der Bundeswehr (OpFüKdo)",
+      "commander": "Alexander Sollfrank",
+      "additionalRole": "Nationaler Territorialer Befehlshaber",
+      "territorialCommands": {"count": 16, "name": "Landeskommandos", "asOf": "2025-03-27", "sourceIds": ["S33"]},
+      "oplanDeu": {"name": "Operationsplan Deutschland (OPLAN DEU)", "lengthPages": ">1000", "classificationNote": "Детали засекречены; открытая страница подтверждает наличие и масштаб плана, но не раскрывает дислокации и сроки.", "asOf": "2025-10-10", "sourceIds": ["S34"]},
+      "asOf": "2025-04-01",
+      "sourceIds": ["S32"]
+    },
+    "supportArea": {
+      "name": "Unterstützungsbereich",
+      "personnelApprox": 55000,
+      "personnelIncludes": "военнослужащие и гражданский персонал",
+      "functions": ["медицина", "логистика", "Feldjäger", "Wachbataillon", "ABC-Abwehr", "CIMIC", "Planungsamt", "Streitkräfteamt", "полигоны", "военная музыка", "спорт", "резерв"],
+      "asOf": "2026-02-10",
+      "sourceIds": ["S31"]
+    },
+    "branches": [
+      {
+        "id": "heer",
+        "name": "Heer",
+        "category": "Teilstreitkraft",
+        "scopeNote": "Ниже перечислены ключевые дивизии и подчинённые крупные соединения, а не исчерпывающий список всех батальонов Heer.",
+        "majorFormations": [
+          {
+            "name": "1. Panzerdivision",
+            "subordinateBrigades": ["Panzerlehrbrigade 9", "Panzerbrigade 21", "Panzergrenadierbrigade 41", "43 Gemechaniseerde Brigade (Нидерланды)"],
+            "divisionalUnits": ["Artillerielehrbataillon 325", "Fernmeldebataillon 610", "schweres Pionierbataillon 901", "Sicherungsbataillon 1", "Aufstellungsstab Heeresflugabwehrverband"],
+            "asOf": "2025-08-12",
+            "sourceIds": ["S54"]
+          },
+          {
+            "name": "10. Panzerdivision",
+            "personnelApprox": 24000,
+            "reinforcementCapacityUpTo": 8000,
+            "subordinateBrigades": ["Panzerbrigade 12", "Panzergrenadierbrigade 37", "Panzerbrigade 45 „Litauen“", "13 Lichte Brigade (Нидерланды)", "Deutsch-Französische Brigade"],
+            "lithuaniaSnapshot": {"exerciseParticipantsApprox": 6000, "exerciseDate": "2026-11", "brigade45FullReadinessTarget": "2027-12", "brigade45TargetMilitary": 4800, "brigade45TargetCivilian": 200, "asOf": "2026-11-13", "sourceIds": ["S56"]},
+            "uxsRegiment": {"name": "Drohnenregiment / UxS-Regiment", "announcedDate": "2026-10-01", "status": "формируется; не считается полностью развёрнутым", "asOf": "2026-10-13", "sourceIds": ["S57"]},
+            "asOf": "2026-10-13",
+            "sourceIds": ["S55"]
+          }
+        ],
+        "brigadeLithuaniaReadiness": {
+          "postsFilledPercent": 84,
+          "fullFormationExpected": "2027-12",
+          "asOf": "2026-12-10",
+          "sourceIds": ["S35"]
+        },
+        "asOf": "2026-12-10",
+        "sourceIds": ["S35", "S54", "S55", "S56", "S57"]
+      },
+      {
+        "id": "marine",
+        "name": "Marine",
+        "category": "Teilstreitkraft",
+        "highestCommand": "Marinekommando",
+        "commandDepartments": ["Operation", "Einsatzunterstützung", "Planung/Konzeption", "Marinesanitätsdienst", "Personal/Ausbildung/Organisation"],
+        "operationalSubordination": ["Einsatzflottille 1", "Einsatzflottille 2", "Marinefliegerkommando", "Maritime Operations Center Glücksburg"],
+        "majorFleetFormationsCount": 3,
+        "additionalStructure": ["Seebataillon", "Kampfschwimmer", "школы", "Einsatzausbildungszentrum Schadensabwehr", "техническая и логистическая поддержка", "NATO COE CSW", "Marineschifffahrtleitung"],
+        "asOf": "2025-05-07",
+        "sourceIds": ["S58", "S59"]
+      },
+      {
+        "id": "luftwaffe",
+        "name": "Luftwaffe",
+        "category": "Teilstreitkraft",
+        "militaryPersonnelApprox": 28000,
+        "topLevel": ["Kommando Luftwaffe", "Air Component Command", "Luftwaffentruppenkommando", "Weltraumkommando"],
+        "airComponentCommand": ["Einsatzführungsbereiche 2 und 3", "Führungsunterstützungszentrum", "Zentrum Simulations- und Navigationsunterstützung Fliegende Waffensysteme", "компоненты EATC", "NATO ISR Force Sigonella", "NAEW&CF Geilenkirchen", "DACCC"],
+        "tacticalWings": {
+          "eurofighter": ["Taktisches Luftwaffengeschwader 31 „Boelcke“", "Taktisches Luftwaffengeschwader 71 „Richthofen“", "Taktisches Luftwaffengeschwader 73 „Steinhoff“", "Taktisches Luftwaffengeschwader 74"],
+          "tornado": ["Taktisches Luftwaffengeschwader 33", "Taktisches Luftwaffengeschwader 51 „Immelmann“"]
+        },
+        "otherUnits": ["Flugabwehrraketengeschwader 1", "Lufttransportgeschwader 62", "Hubschraubergeschwader 64", "Flugbereitschaft BMVg", "бинациональная эскадра Rhin/Rhein", "Objektschutzregiment „Friesland“", "медицинский центр", "школы и учебные подразделения", "Waffensystemunterstützungszentren 1 und 2"],
+        "separateBodies": ["Luftfahrtamt der Bundeswehr", "CAMO"],
+        "asOf": "2025-05-15",
+        "sourceIds": ["S37"]
+      },
+      {
+        "id": "cir",
+        "name": "Cyber- und Informationsraum",
+        "shortName": "CIR",
+        "category": "Teilstreitkraft",
+        "personnelApprox": 15000,
+        "units": ["Kommando CIR", "Kommando Informationstechnik-Services der Bundeswehr", "Informationstechnikbataillone 281, 282, 292, 293, 381 und 383", "немецкий компонент 1st NATO Signal Battalion", "Kommando Aufklärung und Wirkung", "Bataillone Elektronische Kampfführung 911, 912, 931 und 932", "Fernmeldeaufklärungszentrale NORD/SÜD", "Zentrale Abbildende Aufklärung", "Zentrale Untersuchungsstelle für Technische Aufklärung", "Zentrum Cyber-Operationen", "Ausbildungszentrum CIR", "Zentrum für Cyber-Sicherheit", "Zentrum Digitalisierung", "Zentrum für Geoinformationswesen", "Zentrum Operative Kommunikation"],
+        "asOf": "2025-04-23",
+        "sourceIds": ["S36"]
+      }
+    ],
+    "space": {
+      "name": "Weltraumkommando der Bundeswehr",
+      "parent": "Luftwaffe",
+      "role": "Центральный орган планирования и ведения военных космических операций.",
+      "spaceSituationDepartment": "Abteilung Weltraumlage ведёт круглосуточное наблюдение, отслеживает угрозы спутникам и космическую погоду.",
+      "operationsDepartmentStatus": "Abteilung Planen & Führen von Weltraumoperationen на дату страницы формировалась.",
+      "militaryCivilianCenter": "Weltraumlagezentrum в Uedem, сотрудничество с DLR.",
+      "asOf": "2026-08-19",
+      "sourceIds": ["S38", "S39"]
+    },
+    "equipment": [
+      {
+        "id": "a400m",
+        "branch": "Luftwaffe",
+        "type": "Airbus A400M",
+        "category": "военно-транспортный самолёт",
+        "quantity": 53,
+        "quantityStatus": "officialStock",
+        "note": "Последний самолёт поставлен 17 апреля 2026 года. Наличный парк не равен числу боеготовых машин.",
+        "asOf": "2026-04-17",
+        "sourceIds": ["S41"]
+      },
+      {
+        "id": "eurofighter",
+        "branch": "Luftwaffe",
+        "type": "Eurofighter",
+        "category": "многоцелевой истребитель",
+        "quantity": 127,
+        "quantityStatus": "openSourceEstimate",
+        "methodNote": "Вторичная сводка ADS Advance по FlightGlobal World Air Forces 2027 / Cirium; сбор данных в сентябре 2026, обновления до 27 октября 2026. Хранение и модернизация исключены. Первичная немецкая таблица напрямую не извлечена.",
+        "asOf": "2026-10-27",
+        "sourceIds": ["S47", "S48"]
+      },
+      {
+        "id": "tornado-ids",
+        "branch": "Luftwaffe",
+        "type": "Tornado IDS",
+        "category": "ударный самолёт",
+        "quantity": 60,
+        "quantityStatus": "openSourceEstimate",
+        "methodNote": "Оценка активного парка по открытой сводке, а не официальный остаток и не показатель боеготовности.",
+        "asOf": "2026-10-27",
+        "sourceIds": ["S47", "S48"]
+      },
+      {
+        "id": "tornado-ecr",
+        "branch": "Luftwaffe",
+        "type": "Tornado ECR",
+        "category": "самолёт радиоэлектронной борьбы и подавления ПВО",
+        "quantity": 21,
+        "quantityStatus": "openSourceEstimate",
+        "methodNote": "Оценка активного парка по открытой сводке, а не официальный остаток и не показатель боеготовности.",
+        "asOf": "2026-10-27",
+        "sourceIds": ["S47", "S48"]
+      },
+      {
+        "id": "p8a",
+        "branch": "Marine",
+        "type": "P-8A Poseidon",
+        "category": "базовый патрульный самолёт",
+        "quantity": null,
+        "quantityStatus": null,
+        "note": "Официальная публикация 2025 года подтверждает передачу первой машины BAAINBw и подготовку к прибытию в Nordholz, но не даёт актуальный парк на 26 декабря 2026 года. P-3C выведены из эксплуатации; текущий переходный парк P-8A не угадывается.",
+        "asOf": "2026-12-26",
+        "sourceIds": ["S52", "S53"]
+      },
+      {
+        "id": "type-212a",
+        "branch": "Marine",
+        "type": "Type 212A",
+        "category": "подводная лодка",
+        "quantity": 6,
+        "quantityStatus": "officialStock",
+        "note": "Официальное число на старой странице 2022 года; не подтверждено как полный исправный парк на конец 2026 года.",
+        "asOf": "2022-07-26",
+        "sourceIds": ["S42"]
+      },
+      {
+        "id": "f123",
+        "branch": "Marine",
+        "type": "Brandenburg-Klasse (F123)",
+        "category": "фрегат",
+        "quantity": 4,
+        "quantityStatus": "officialStock",
+        "note": "Число кораблей класса по официальной странице; не оценка оперативной доступности.",
+        "asOf": "2019-11-14",
+        "sourceIds": ["S49"]
+      },
+      {
+        "id": "f125",
+        "branch": "Marine",
+        "type": "Baden-Württemberg-Klasse (F125)",
+        "category": "фрегат",
+        "quantity": 4,
+        "quantityStatus": "officialStock",
+        "note": "Число кораблей класса по официальной странице; не оценка оперативной доступности.",
+        "asOf": "2023-03-22",
+        "sourceIds": ["S50"]
+      },
+      {
+        "id": "k130",
+        "branch": "Marine",
+        "type": "Korvette K130",
+        "category": "корвет",
+        "quantity": null,
+        "quantityStatus": null,
+        "note": "Официальная страница подтверждает тип, но извлечённые данные не дают надёжного актуального остатка.",
+        "asOf": "2019-11-05",
+        "sourceIds": ["S51"]
+      },
+      {
+        "id": "leopard-2-current",
+        "branch": "Heer",
+        "type": "Leopard 2 A5/A6M/A7V",
+        "category": "основной боевой танк",
+        "quantity": null,
+        "quantityStatus": null,
+        "note": "Официально подтверждены варианты, но не установлен единый актуальный открытый остаток.",
+        "asOf": "2026-12-26",
+        "sourceIds": ["S43"]
+      },
+      {
+        "id": "puma",
+        "branch": "Heer",
+        "type": "Puma",
+        "category": "боевая машина пехоты",
+        "quantity": null,
+        "quantityStatus": null,
+        "note": "Актуальный наличный и боеготовый парк в проверенном официальном источнике не указан.",
+        "asOf": "2026-10-06",
+        "sourceIds": ["S44"]
+      },
+      {
+        "id": "mars-ii",
+        "branch": "Heer",
+        "type": "MARS II",
+        "category": "реактивная система залпового огня",
+        "quantity": null,
+        "quantityStatus": null,
+        "note": "Тип подтверждён официально; актуальное количество не установлено.",
+        "asOf": "2024-03-11",
+        "sourceIds": ["S45"]
+      },
+      {
+        "id": "leopard-2a8-order",
+        "branch": "Heer",
+        "type": "Leopard 2 A8",
+        "category": "основной боевой танк",
+        "quantity": 123,
+        "quantityStatus": "orderedNotDelivered",
+        "deliveryStart": "2027",
+        "completionTarget": "2030",
+        "firstRecipient": "Panzerbrigade 45",
+        "note": "Заказ не прибавлен к наличному парку Leopard 2.",
+        "asOf": "2025-11-20",
+        "sourceIds": ["S46"]
+      },
+      {
+        "id": "sarah",
+        "branch": "Luftwaffe / Weltraumkommando",
+        "type": "SARah",
+        "category": "спутниковая радарная разведка",
+        "quantity": 3,
+        "quantityStatus": "officialStock",
+        "note": "Система из трёх спутников, замена SAR-Lupe; количество спутников не означает непрерывную доступность всех возможностей.",
+        "asOf": "2025-02-26",
+        "sourceIds": ["S40"]
+      }
+    ]
+  },
+  "economy": {
+    "annualFacts2025": {
+      "type": "факт",
+      "nominalGdp": {"value": 4530, "unit": "млрд евро", "asOf": "2025", "sourceIds": ["S07"]},
+      "realGdpGrowthPercent": {"value": 0.2, "unit": "% г/г", "asOf": "2025", "sourceIds": ["S07"]},
+      "hicpPercent": {"value": 2.3, "unit": "%", "asOf": "2025", "sourceIds": ["S07"]},
+      "generalGovernmentDeficitPercentGdp": {"value": -2.7, "unit": "% ВВП", "asOf": "2025", "sourceIds": ["S07"]},
+      "generalGovernmentDebtPercentGdp": {"value": 63.5, "unit": "% ВВП", "asOf": "2025", "sourceIds": ["S07"]},
+      "employmentAverageMillions": {"value": 46.0, "unit": "млн человек", "asOf": "2025", "sourceIds": ["S28"]},
+      "asOf": "2025",
+      "sourceIds": ["S07", "S28"]
+    },
+    "latestQuarter2026": {
+      "type": "факт",
+      "quarter": "2026-Q3",
+      "realGdpQuarterOnQuarterAdjustedPercent": 0.1,
+      "realGdpYearOnYearUnadjustedPercent": 1.2,
+      "realGdpYearOnYearCalendarAdjustedPercent": 1.1,
+      "nominalGdpBillionEur": 1186.88,
+      "exportsQuarterOnQuarterPercent": -1.0,
+      "importsQuarterOnQuarterPercent": -1.4,
+      "manufacturingGvaQuarterOnQuarterPercent": -0.3,
+      "employmentMillionsApprox": 45.7,
+      "employmentYearOnYearChangeThousands": -222,
+      "employmentYearOnYearPercent": -0.5,
+      "quarterlyRealGdpPath": [
+        {"quarter": "2026-Q1", "growthPercent": 0.4},
+        {"quarter": "2026-Q2", "growthPercent": 0.3},
+        {"quarter": "2026-Q3", "growthPercent": 0.1}
+      ],
+      "asOf": "2026-Q3",
+      "sourceIds": ["S08"]
+    },
+    "industryAndDemand2025": {
+      "type": "факт",
+      "realGvaChangePercent": {
+        "manufacturing": -1.3,
+        "construction": -3.6,
+        "tradeTransportAccommodationFood": 1.2,
+        "informationCommunication": 1.3,
+        "businessServices": -0.8,
+        "publicServicesEducationHealth": 1.4
+      },
+      "investmentChangePercent": {"machineryEquipment": -2.3, "construction": -0.9},
+      "exportsGoodsServicesPercent": -0.3,
+      "importsGoodsServicesPercent": 3.6,
+      "asOf": "2025",
+      "sourceIds": ["S28"]
+    },
+    "goodsTrade2025": {
+      "type": "факт",
+      "valuation": "без сезонной и календарной корректировки",
+      "exportsBillionEur": 1562.9,
+      "importsBillionEur": 1362.5,
+      "balanceBillionEur": 200.4,
+      "exportsYearOnYearPercent": 0.9,
+      "importsYearOnYearPercent": 4.3,
+      "largestPartnersByTurnover": [
+        {"rank": 1, "country": "Китай", "turnoverBillionEur": 251.8},
+        {"rank": 2, "country": "США", "turnoverBillionEur": 240.5},
+        {"rank": 3, "country": "Нидерланды", "turnoverBillionEur": 209.1}
+      ],
+      "asOf": "2025",
+      "sourceIds": ["S25", "S26"]
+    },
+    "latestTrade2026": {
+      "type": "факт",
+      "month": "2026-10",
+      "monthlyValuation": "сезонно и календарно скорректированные значения",
+      "exportsBillionEur": 138.2,
+      "importsBillionEur": 126.3,
+      "balanceBillionEur": 11.9,
+      "januaryOctoberExportsBillionEur": 1372.0,
+      "januaryOctoberExportsYearOnYearPercent": 4.3,
+      "januaryOctoberImportsBillionEur": 1209.2,
+      "januaryOctoberImportsYearOnYearPercent": 5.4,
+      "largestExportDestination": {"country": "США", "valueBillionEur": 13.5},
+      "largestImportOrigin": {"country": "Китай", "valueBillionEur": 17.4},
+      "asOf": "2026-10",
+      "sourceIds": ["S27"]
+    },
+    "labourMarketNovember2026": {
+      "type": "факт",
+      "unemployedMillions": 2.936,
+      "nationalUnemploymentRatePercent": 6.2,
+      "monthlyChangeThousands": -19,
+      "yearOnYearChangeThousands": 51,
+      "vacanciesThousands": 646,
+      "methodNote": "Национальная статистика Bundesagentur für Arbeit; не смешивать со ставкой Eurostat.",
+      "asOf": "2026-11",
+      "sourceIds": ["S11"]
+    },
+    "bundesbankForecast": {
+      "type": "прогноз",
+      "publishedDate": "2026-12-22",
+      "calendarAdjustedRealGdpGrowthPercent": {"2026": 1.0, "2027": 1.1, "2028": 1.0, "2029": 0.9},
+      "unadjustedRealGdpGrowthPercent": {"2026": 1.3, "2027": 1.2, "2028": 0.8, "2029": 0.8},
+      "hicpPercent": {"2026": 2.7, "2027": 3.2, "2028": 2.6, "2029": 2.1},
+      "coreInflationPercent": {"2026": 2.5, "2027": 3.1, "2028": 2.4, "2029": 2.3},
+      "potentialGrowthPercentPerYearApprox": 0.4,
+      "generalGovernmentDeficitPercentGdp": {"2026": 4.1, "2029": 5.2},
+      "generalGovernmentDebtPercentGdp": {"2029": 71.4},
+      "warning": "Это прогноз Bundesbank, а не наблюдаемые итоги 2026–2029 годов.",
+      "asOf": "2026-12-22",
+      "sourceIds": ["S09", "S10"]
+    }
+  },
+  "energy": {
+    "renewablesDossier2025": {
+      "type": "факт",
+      "renewableGenerationTWh": 290,
+      "renewableShareGrossConsumptionPercent": ">55",
+      "windGenerationTWh": 133.7,
+      "onshoreWindGenerationTWh": 107.2,
+      "offshoreWindGenerationTWh": 26.5,
+      "windShareGenerationPercentApprox": 27,
+      "solarGenerationTWh": 91.6,
+      "solarShareGenerationPercent": ">18",
+      "coalShareGenerationPercentApprox": 21,
+      "gasShareGenerationPercentApprox": 17,
+      "onshoreWindCapacityGwEndYear": 68.1,
+      "offshoreWindCapacityGwEndYear": 9.7,
+      "renewableTarget2030Percent": ">=80",
+      "renewableFinalConsumptionHeatingCoolingPercent": 19.0,
+      "renewableFinalConsumptionTransportPercent": 8.0,
+      "asOf": "2025",
+      "sourceIds": ["S19"]
+    },
+    "grossElectricityGeneration2025": {
+      "type": "факт",
+      "totalTWh": 509.8,
+      "solarTWh": 92.2,
+      "solarPercent": 18.1,
+      "biomassTWh": 42.3,
+      "biomassPercent": 8.3,
+      "otherEnergySourcesTWh": 23.5,
+      "otherEnergySourcesPercent": 4.6,
+      "methodNote": "Валовая генерация Destatis; не смешивать без поправки на методику с 290 ТВт·ч производства ВИЭ в досье BMWE.",
+      "asOf": "2025",
+      "sourceIds": ["S20"]
+    },
+    "electricityFedIntoGrid2025": {
+      "type": "факт",
+      "totalTWh": 438.2,
+      "renewablesTWh": 256.9,
+      "renewablesPercent": 58.6,
+      "conventionalTWh": 181.3,
+      "conventionalPercent": 41.4,
+      "availableInGermanGridIncludingTradeTWh": 457.6,
+      "netImportStatus": "Германия является нетто-импортёром электроэнергии с 2023 года по годовому показателю.",
+      "asOf": "2025",
+      "sourceIds": ["S21"]
+    },
+    "latestQuarter2026": {
+      "type": "факт",
+      "quarter": "2026-Q3",
+      "fedIntoGridTWh": 109.1,
+      "yearOnYearPercent": 10.5,
+      "renewablesPercent": 65.4,
+      "exportsYearOnYearPercent": 28.7,
+      "importsYearOnYearPercent": -28.3,
+      "netPosition": "нетто-экспортёр за квартал",
+      "asOf": "2026-Q3",
+      "sourceIds": ["S22"]
+    },
+    "gas2025": {
+      "type": "факт",
+      "consumptionTWh": 864,
+      "consumptionYearOnYearPercent": 2.2,
+      "consumptionVs2018To2021AveragePercent": -13.5,
+      "importsTWh": 1031,
+      "importEntrySharesPercent": {"Норвегия": 44, "Нидерланды": 24, "Бельгия": 21},
+      "germanLngTerminalsTWh": 106,
+      "germanLngTerminalsImportSharePercent": 10.3,
+      "exportsTWh": 221,
+      "domesticProductionTWh": 34,
+      "methodNote": "Страна входа газа не обязательно является страной его добычи, особенно для Нидерландов и Бельгии.",
+      "asOf": "2025",
+      "sourceIds": ["S23"]
+    },
+    "coalExitLaw": {
+      "type": "факт",
+      "legalEndLatestYear": 2038,
+      "description": "Завершение сжигания каменного и бурого угля для производства электроэнергии не позднее 2038 года.",
+      "asOf": "2026-12-26",
+      "sourceIds": ["S24"]
+    }
+  },
+  "demography": {
+    "populationEnd2025": {
+      "type": "факт",
+      "populationMillionsRounded": 83.5,
+      "annualChangeThousands": -110,
+      "annualChangePercent": -0.1,
+      "naturalDecreaseThousands": -352,
+      "netMigrationThousands": 235,
+      "netMigration2024Thousands": 430,
+      "age60PlusSharePercent": 31,
+      "age60PlusAnnualIncreaseThousands": 387,
+      "foreignPopulationAge60PlusPercent": 13.4,
+      "germanPopulationAge60PlusPercent": 34.1,
+      "asOf": "2025-12-31",
+      "sourceIds": ["S12"]
+    },
+    "olderPopulation2025": {
+      "type": "факт",
+      "age67PlusMillions": 17.0,
+      "age67Plus1990Millions": 10.4,
+      "asOf": "2025",
+      "sourceIds": ["S13"]
+    },
+    "fertility2025": {
+      "type": "факт",
+      "childrenPerWoman": 1.32,
+      "childrenPerWoman2024": 1.35,
+      "yearOnYearPercent": -2.7,
+      "births": 654241,
+      "births2024": 677117,
+      "note": "Значение подтверждено на официальной странице Destatis о рождениях со ссылкой на Pressemitteilung 230/26 от 1 июля 2026 года.",
+      "asOf": "2025",
+      "sourceIds": ["S16"]
+    },
+    "lifeExpectancy2023_2025": {
+      "type": "факт",
+      "maleYears": 78.82,
+      "femaleYears": 83.43,
+      "period": "2023/2025",
+      "asOf": "2023/2025",
+      "sourceIds": ["S14", "S15"]
+    },
+    "populationProjection16": {
+      "type": "демографический сценарий, не прогноз",
+      "age67PlusShare2035Percent": 25,
+      "age67PlusShare2024Percent": 20,
+      "age67Plus2038MillionsRange": [20.5, 21.3],
+      "moderateVariantPopulation2070Millions": 74.7,
+      "assumptionWarning": "Результаты зависят от допущений о рождаемости, смертности и миграции; не использовать как неизбежный исход.",
+      "asOf": "2026-07-06",
+      "sourceIds": ["S17", "S18"]
+    }
+  },
+  "scenarioHooks": [
+    {
+      "id": "DEU-HYB-BALTIC-CABLE",
+      "title": "Повреждение балтийского кабеля и гибридная эскалация",
+      "fictional": true,
+      "premise": "Вымышленная серия повреждений телекоммуникационных кабелей в Балтийском море совпадает с ложными сообщениями о переброске немецких сил. Расследование не сразу отделяет аварию от диверсии.",
+      "realWorldAnchors": [
+        {"fact": "OpFüKdo объединяет оперативное и национальное территориальное командование; существуют 16 Landeskommandos.", "asOf": "2025-04-01", "sourceIds": ["S32", "S33"]},
+        {"fact": "OPLAN DEU существует, но его детали засекречены.", "asOf": "2025-10-10", "sourceIds": ["S34"]},
+        {"fact": "Marinekommando руководит флотилиями, морской авиацией и Maritime Operations Center Glücksburg.", "asOf": "2025-05-07", "sourceIds": ["S58"]}
+      ],
+      "gameplayEffects": ["Проверка версий под давлением времени", "Распределение морских патрулей и защиты портов", "Координация федерального уровня, земель и союзников", "Репутационный ущерб от преждевременного обвинения"],
+      "escalationPaths": ["Ограниченный инцидент → совместное расследование", "Повторные повреждения → усиление морского присутствия", "Доказанная диверсия → консультации NATO и риск ответных мер"]
+    },
+    {
+      "id": "DEU-SPACE-SATCOM-GNSS",
+      "title": "Отказ SATCOM/GNSS над Центральной Европой",
+      "fictional": true,
+      "premise": "Вымышленное сочетание помех GNSS, космической погоды и отказа коммерческого SATCOM нарушает навигацию, синхронизацию сетей и военную связь без однозначного признака нападения.",
+      "realWorldAnchors": [
+        {"fact": "Abteilung Weltraumlage круглосуточно отслеживает космическую обстановку, угрозы спутникам и космическую погоду.", "asOf": "2026-08-19", "sourceIds": ["S38"]},
+        {"fact": "Военно-гражданское Weltraumlagezentrum находится в Uedem и работает с DLR.", "asOf": "2022-06-15", "sourceIds": ["S39"]},
+        {"fact": "SARah включает три спутника и заменяет SAR-Lupe.", "asOf": "2025-02-26", "sourceIds": ["S40"]}
+      ],
+      "gameplayEffects": ["Снижение точности навигации и разведки", "Приоритизация резервных каналов связи", "Разделение технической неисправности и намеренного воздействия", "Очередь гражданских и военных запросов на космические данные"],
+      "escalationPaths": ["Локальные помехи → региональный отказ", "Потеря доверия к навигации → ограничение полётов и логистики", "Подтверждённое поражение спутника → международный кризис"]
+    },
+    {
+      "id": "DEU-CYBER-LOGISTICS",
+      "title": "Кибератака на военно-гражданскую логистику",
+      "fictional": true,
+      "premise": "Вымышленная компрометация подрядчиков, terminal operating systems и военных информационных сервисов искажает данные о грузах во время переброски сил через Германию.",
+      "realWorldAnchors": [
+        {"fact": "CIR насчитывает около 15 000 человек и включает Kommando Informationstechnik-Services, Zentrum Cyber-Operationen и Zentrum für Cyber-Sicherheit.", "asOf": "2025-04-23", "sourceIds": ["S36"]},
+        {"fact": "Unterstützungsbereich объединяет логистику и другие функции поддержки; в нём около 55 000 военных и гражданских.", "asOf": "2026-02-10", "sourceIds": ["S31"]},
+        {"fact": "OPLAN DEU описывается как документ объёмом более 1000 страниц, но детали закрыты.", "asOf": "2025-10-10", "sourceIds": ["S34"]}
+      ],
+      "gameplayEffects": ["Недоверие к цифровым манифестам", "Ручное подтверждение маршрутов и грузов", "Конкуренция за железнодорожные окна и портовые мощности", "Выбор между скоростью переброски и кибербезопасностью"],
+      "escalationPaths": ["Сбой подрядчика → многоузловая логистическая задержка", "Подмена данных → разрозненные приказы и дезинформация", "Атрибуция государству → дипломатическая и военная эскалация"]
+    },
+    {
+      "id": "DEU-UAS-CRITICAL-INFRA",
+      "title": "Массовый дроновый инцидент над критической инфраструктурой",
+      "fictional": true,
+      "premise": "Вымышленные группы малозаметных БПЛА одновременно появляются над LNG-инфраструктурой, узлами электросети и военным аэродромом; операторы и цели неизвестны.",
+      "realWorldAnchors": [
+        {"fact": "В 2025 году немецкие LNG-терминалы обеспечили 106 ТВт·ч, или 10,3 % импорта газа.", "asOf": "2025", "sourceIds": ["S23"]},
+        {"fact": "В III квартале 2026 года в сеть подано 109,1 ТВт·ч, доля ВИЭ составила 65,4 %.", "asOf": "2026-Q3", "sourceIds": ["S22"]},
+        {"fact": "В 10. Panzerdivision объявлено формирование Drohnenregiment / UxS-Regiment; оно не считается полностью развёрнутым.", "asOf": "2026-10-13", "sourceIds": ["S57"]}
+      ],
+      "gameplayEffects": ["Дефицит средств обнаружения и перехвата", "Риск ложного срабатывания против гражданских дронов", "Временное закрытие инфраструктуры", "Разграничение полномочий полиции, операторов и Bundeswehr"],
+      "escalationPaths": ["Наблюдение → попытка сброса полезной нагрузки", "Одиночный объект → координированная группа", "Локальная защита → общенациональный режим ограничений"]
+    },
+    {
+      "id": "DEU-ENERGY-POLARIZATION",
+      "title": "Энергетический шок и поляризация",
+      "fictional": true,
+      "premise": "Вымышленное пересечение холодной зимы, перебоев импорта газа и резкого роста цен вызывает протесты; партии спорят о распределении затрат, промышленных ограничениях и темпах отказа от угля.",
+      "realWorldAnchors": [
+        {"fact": "Потребление газа в 2025 году составило 864 ТВт·ч; импорт — 1031 ТВт·ч.", "asOf": "2025", "sourceIds": ["S23"]},
+        {"fact": "Закон предусматривает завершение угольной генерации не позднее 2038 года.", "asOf": "2026-12-26", "sourceIds": ["S24"]},
+        {"fact": "Правящая коалиция CDU/CSU и SPD располагает 328 местами; BSW и FDP остаются вне Bundestag после результатов 4,981 % и 4,3 %.", "asOf": "2026-12-26", "sourceIds": ["S02", "S03", "S04"]}
+      ],
+      "gameplayEffects": ["Приоритет домохозяйств, промышленности и обороны", "Стоимость компенсаций и рост бюджетного дефицита", "Изменение партийной поддержки", "Риск забастовок и блокад инфраструктуры"],
+      "escalationPaths": ["Ценовой шок → протестная мобилизация", "Локальные ограничения → общенациональное нормирование", "Коалиционный спор → вотум доверия или пересмотр энергетической политики"]
+    },
+    {
+      "id": "DEU-COALITION-NATO-DEPLOYMENT",
+      "title": "Коалиционный кризис во время переброски сил NATO",
+      "fictional": true,
+      "premise": "Вымышленный спор внутри коалиции о полномочиях и сроках развёртывания возникает после начала транзита союзных сил через Германию; решения требуются до завершения парламентской процедуры.",
+      "realWorldAnchors": [
+        {"fact": "Коалиция CDU/CSU + SPD имеет 328 из 630 мест.", "asOf": "2026-12-26", "sourceIds": ["S03", "S04"]},
+        {"fact": "Panzerbrigade 45 в Литве укомплектована по должностям на 84 %; полное формирование ожидается к концу 2027 года.", "asOf": "2026-12-10", "sourceIds": ["S35"]},
+        {"fact": "OpFüKdo возглавляет Alexander Sollfrank, также Nationaler Territorialer Befehlshaber; детали OPLAN DEU засекречены.", "asOf": "2025-10-10", "sourceIds": ["S32", "S34"]}
+      ],
+      "gameplayEffects": ["Разделение юридической и оперативной временной шкалы", "Сохранение парламентского большинства", "Приоритет транзита союзников и собственных частей", "Управление утечками и публичными заявлениями"],
+      "escalationPaths": ["Процедурная задержка → пропуск логистических окон", "Потеря части голосов → временное соглашение или вотум доверия", "Внешний инцидент во время спора → давление NATO и риск односторонних решений"]
+    }
+  ],
+  "researchGaps": [
+    {
+      "id": "G01",
+      "area": "годовая полнота",
+      "description": "2026 год не завершён; окончательные годовые ВВП, инфляция, торговля, энергетика и демография за 2026 год недоступны.",
+      "treatment": "Годовые факты преимущественно датированы 2025 годом, последние срезы 2026 года вынесены отдельно."
+    },
+    {
+      "id": "G02",
+      "area": "боеготовность",
+      "description": "Не найдена единая публичная актуальная ведомость боеготовности всей техники Bundeswehr.",
+      "treatment": "Наличный парк и заказы не интерпретируются как боеготовые количества."
+    },
+    {
+      "id": "G03",
+      "area": "инвентари",
+      "description": "Официальные страницы техники имеют разные даты: например, Type 212A — 2022 год, F123 — 2019 год, F125 — 2023 год.",
+      "treatment": "Сохранён исходный asOf; старые официальные количества не выдаются за проверенный остаток на конец 2026 года."
+    },
+    {
+      "id": "G04",
+      "area": "наземная и морская техника",
+      "description": "Не установлены надёжные актуальные количества Leopard 2 A5/A6M/A7V, Puma, MARS II, K130 и F124; текущий парк P-8A также не подтверждён.",
+      "treatment": "Для доступных строк quantity установлено null; F124 не получил выдуманного числового значения."
+    },
+    {
+      "id": "G05",
+      "area": "авиационная оценка",
+      "description": "Первичная таблица Germany из FlightGlobal World Air Forces 2027 напрямую не извлечена.",
+      "treatment": "127 Eurofighter, 60 Tornado IDS и 21 Tornado ECR включены только как openSourceEstimate по вторичной сводке ADS Advance; противоречивые значения других агрегаторов отклонены."
+    },
+    {
+      "id": "G06",
+      "area": "OPLAN DEU",
+      "description": "Детали Operationsplan Deutschland засекречены.",
+      "treatment": "Открыто указываются только существование плана, масштаб документа и командная структура; маршруты, сроки и дислокации не реконструируются."
+    },
+    {
+      "id": "G07",
+      "area": "энергетические методики",
+      "description": "BMWE, валовая генерация Destatis и подача электроэнергии в сеть используют разные границы и методики; страна входа газа не всегда страна добычи.",
+      "treatment": "Ряды сохранены раздельно с пояснениями и без искусственного согласования итогов."
+    },
+    {
+      "id": "G08",
+      "area": "рождаемость",
+      "description": "Точный URL отдельной Pressemitteilung 230/26 от 1 июля 2026 года не извлечён.",
+      "treatment": "Значение 1,32 подтверждено текущей официальной страницей Destatis о рождениях, которая прямо ссылается на Pressemitteilung 230/26; ссылка дана на эту страницу."
+    }
+  ]
+}

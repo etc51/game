@@ -1,0 +1,50 @@
+SOVEREIGN VECTOR / COLD STEEL — EFFECTS
+Date: 2026-12-26
+
+FINAL ARTWORK
+Original procedural 2D artwork generated for this project with Python/Pillow by
+ game/tools/prepare_unit_art.py. No third-party pixels are used in the final
+explosion frames, flipbook or contact sheet.
+
+FILES
+explosion/explosion_00.png ... explosion_09.png
+    Ten 256x256 RGBA transparent frames, common centre, row-major sequence.
+explosion_flipbook.png
+    960x384 RGBA transparent sheet; 5 columns x 2 rows; 192x192 cells.
+explosion_contact_sheet.png
+    1024x512 RGBA opaque review sheet with frame labels.
+asset_manifest.json
+    Dimensions, alpha bounds, byte sizes and SHA-256.
+
+PLAYBACK STARTING POINT
+12-15 fps, one-shot. Engine blending/import settings are not yet configured.
+
+REBUILD
+From workspace root:
+python game/tools/prepare_unit_art.py
+
+SOURCE REVIEW (evaluation only; not embedded in final effect)
+BenHickling — Explosion
+https://opengameart.org/content/explosion-7
+License: CC0 explicitly listed on OpenGameArt.
+Description: transparent PNG sheet, 50 frames, 100x100 per frame.
+Preview stored at _research/oga_explosion_preview.png.
+Decision: rejected for this set because its pixel-art texture does not match the
+Cold Steel vector markers.
+
+Kenney — Particle Pack
+https://kenney.nl/assets/particle-pack
+License: Creative Commons CC0; 80 files, 512x512 catalogue entry.
+Decision: separate particles, not the required coherent flipbook; not used.
+
+Kenney — Smoke Particles
+https://kenney.nl/assets/smoke-particles
+License: CC0 catalogue entry; not used.
+
+Sinestesia Studio — 2D Explosion Animations #2
+https://opengameart.org/content/2d-explosion-animations-2-frame-by-frame
+Free-use statement on source page; author asks not to claim their work as own.
+Decision: large atlases and mismatched treatment; not used.
+
+Full sourcing and visual notes: game/design/art-sourcing.md
+Not copied to Assets. No engine import has been performed.
