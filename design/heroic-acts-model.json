@@ -1,0 +1,435 @@
+{
+  "schema_version": "1.0.0",
+  "module": {
+    "id": "honors",
+    "title": "Героические поступки и награды",
+    "language": "ru",
+    "alternate_history_only": true,
+    "real_people_attribution_allowed": false,
+    "companion_document": "design/heroic-acts.md",
+    "engine_namespace": "SovereignVector.Honors",
+    "save_version": 1,
+    "deterministic": true,
+    "randomness": false,
+    "unity_dependency_in_engine": false
+  },
+  "categories": [
+    "war",
+    "disaster",
+    "intelligence",
+    "moon"
+  ],
+  "decisions": [
+    {
+      "id": "award",
+      "terminal": true,
+      "requires_all_criteria_met": true,
+      "effects": "scaled_award_effects"
+    },
+    {
+      "id": "defer",
+      "terminal": false,
+      "always_available_for_open_case": true,
+      "effects": "zero"
+    },
+    {
+      "id": "verify",
+      "terminal": false,
+      "effects": "zero"
+    },
+    {
+      "id": "reject",
+      "terminal": true,
+      "always_available_for_open_case": true,
+      "effects": "zero"
+    }
+  ],
+  "case_statuses": [
+    "pending",
+    "deferred",
+    "verification",
+    "awarded",
+    "rejected"
+  ],
+  "criterion_statuses": [
+    "met",
+    "unmet",
+    "unverified"
+  ],
+  "criteria": [
+    {
+      "id": "fictional-context",
+      "required": true,
+      "facts": [
+        "IsFictionalPerson == true",
+        "IsFictionalAct == true"
+      ],
+      "evidence_rule": "authorial_content_review"
+    },
+    {
+      "id": "voluntary-conscious-risk",
+      "required": true,
+      "facts": [
+        "Voluntary == true",
+        "UnderstoodRisk == true",
+        "AcceptedPersonalRisk == true",
+        "SafeAlternativeWasAvailable == true",
+        "RiskSummary is not empty"
+      ],
+      "evidence_rule": "one_independent_verified_support"
+    },
+    {
+      "id": "protective-purpose",
+      "required": true,
+      "facts": [
+        "ProtectivePurpose == true",
+        "AggressionOnly == false"
+      ],
+      "evidence_rule": "one_independent_verified_support",
+      "kills_or_aggression_qualify": false
+    },
+    {
+      "id": "concrete-result",
+      "required": true,
+      "facts": [
+        "OutcomeKind is supported",
+        "outcome_specific_quantitative_requirements",
+        "ResultReferenceId is not empty",
+        "ResultSummary is not empty"
+      ],
+      "evidence_rule": "one_independent_verified_support"
+    },
+    {
+      "id": "rights-compliance",
+      "required": true,
+      "facts": [
+        "RightsReviewStatus == cleared"
+      ],
+      "violation_status": "confirmed-violation",
+      "unresolved_statuses": [
+        "not-reviewed",
+        "alleged-unresolved"
+      ],
+      "confirmed_violation_excludes_heroic_status": true,
+      "evidence_rule": "one_independent_verified_support"
+    },
+    {
+      "id": "independent-corroboration",
+      "required": true,
+      "facts": [
+        "concrete result is supported by distinct sources"
+      ],
+      "evidence_rule": "two_independent_verified_supports_with_distinct_SourceId_for_concrete-result"
+    }
+  ],
+  "outcomes": {
+    "rescue": {
+      "beneficiary_count_min": 1,
+      "result_reference_required": true
+    },
+    "protection": {
+      "beneficiary_count_min": 1,
+      "result_reference_required": true
+    },
+    "catastrophe-prevention": {
+      "beneficiary_count_min": 1,
+      "prevented_severity_min": 1,
+      "prevented_severity_max": 3,
+      "result_reference_required": true
+    },
+    "crew-preservation": {
+      "beneficiary_count_min": 1,
+      "mission_id_required": true,
+      "result_reference_required": true
+    },
+    "science-preservation": {
+      "preserved_science_unit_count_min": 1,
+      "mission_id_required": true,
+      "result_reference_required": true
+    }
+  },
+  "rights_review_statuses": [
+    "not-reviewed",
+    "alleged-unresolved",
+    "cleared",
+    "confirmed-violation"
+  ],
+  "evidence": {
+    "required_fields": [
+      "EvidenceId",
+      "SourceId",
+      "SourceKind",
+      "Summary",
+      "IsIndependent",
+      "IsVerified",
+      "SupportsCriterionIds"
+    ],
+    "distinct_source_rule": "SourceId",
+    "one_source_cannot_count_twice": true,
+      "supports_unknown_criterion_is_ignored": true
+  },
+  "awards": [
+    {
+      "id": "ribbon-of-care",
+      "title": "Лента заботы",
+      "rank": 1,
+      "max_per_campaign": 0,
+      "allowed_categories": [
+        "war",
+        "disaster",
+        "intelligence",
+        "moon"
+      ],
+      "allowed_outcomes": [
+        "rescue",
+        "protection",
+        "catastrophe-prevention",
+        "crew-preservation",
+        "science-preservation"
+      ],
+      "base_effects": {
+        "public_consent": 1,
+        "legitimacy": 0,
+        "research_space": 0,
+        "international_trust": 0
+      }
+    },
+    {
+      "id": "order-of-shelter",
+      "title": "Орден укрытия",
+      "rank": 2,
+      "max_per_campaign": 0,
+      "allowed_categories": [
+        "war",
+        "disaster",
+        "intelligence"
+      ],
+      "allowed_outcomes": [
+        "rescue",
+        "protection",
+        "catastrophe-prevention",
+        "crew-preservation",
+        "science-preservation"
+      ],
+      "base_effects": {
+        "public_consent": 2,
+        "legitimacy": 1,
+        "research_space": 0,
+        "international_trust": 1
+      }
+    },
+    {
+      "id": "lunar-merit",
+      "title": "Знак лунного наследия",
+      "rank": 2,
+      "max_per_campaign": 0,
+      "allowed_categories": [
+        "moon"
+      ],
+      "allowed_outcomes": [
+        "crew-preservation",
+        "science-preservation"
+      ],
+      "base_effects": {
+        "public_consent": 1,
+        "legitimacy": 1,
+        "research_space": 2,
+        "international_trust": 1
+      }
+    },
+    {
+      "id": "star-of-protection",
+      "title": "Звезда защиты",
+      "rank": 3,
+      "max_per_campaign": 0,
+      "allowed_categories": [
+        "war",
+        "disaster",
+        "intelligence",
+        "moon"
+      ],
+      "allowed_outcomes": [
+        "rescue",
+        "protection",
+        "catastrophe-prevention",
+        "crew-preservation",
+        "science-preservation"
+      ],
+      "base_effects": {
+        "public_consent": 3,
+        "legitimacy": 2,
+        "research_space": 1,
+        "international_trust": 1
+      }
+    },
+    {
+      "id": "guardian-of-life",
+      "title": "Хранитель жизни",
+      "rank": 4,
+      "max_per_campaign": 1,
+      "allowed_categories": [
+        "war",
+        "disaster",
+        "intelligence",
+        "moon"
+      ],
+      "allowed_outcomes": [
+        "rescue",
+        "protection",
+        "catastrophe-prevention",
+        "crew-preservation",
+        "science-preservation"
+      ],
+      "base_effects": {
+        "public_consent": 4,
+        "legitimacy": 3,
+        "research_space": 2,
+        "international_trust": 2
+      }
+    }
+  ],
+  "anti_abuse": {
+    "deduplication_key": "ActId + PersonId",
+    "rolling_window_months": 3,
+    "first_distinct_person_award_percent": 100,
+    "second_distinct_person_award_percent": 50,
+    "later_awards_percent": 0,
+    "positive_delta_rounding": "floor",
+    "same_person_later_award_percent": 0,
+    "non_award_decision_effects": 0,
+    "posthumous_effect_multiplier_percent": 100,
+    "modifier_clamp_min": -20,
+    "modifier_clamp_max": 20
+  },
+  "posthumous": {
+    "allowed": true,
+    "additional_bonus": false,
+    "citation_style": "neutral_gratitude_without_death_details",
+    "public_ceremony_required": false
+  },
+  "safe_option": {
+    "decision_id": "defer",
+    "always_available_for_open_case": true,
+    "blocks_campaign": false,
+    "effects": "zero",
+    "safe_refusal_available_inside_fictional_event": true
+  },
+  "state_schema": {
+    "HonorsState": {
+      "SaveVersion": "integer",
+      "ModelVersion": "string",
+      "CountryIso3": "stable string ID",
+      "CurrentMonth": "integer >= 1, monotonic",
+      "NextCaseSequence": "integer >= 1",
+      "NextActionSequence": "integer >= 1",
+      "Cases": "array<HeroicActCase>, insertion order",
+      "Decisions": "array<HonorsDecisionRecord>, insertion order",
+      "PublicConsentModifier": "integer -20..20",
+      "LegitimacyModifier": "integer -20..20",
+      "ResearchSpaceModifier": "integer -20..20",
+      "InternationalTrustModifier": "integer -20..20"
+    },
+    "HeroicActCase": {
+      "CaseId": "HON-000001",
+      "Status": "case_status",
+      "SubmittedMonth": "integer",
+      "Nomination": "HeroicActNomination",
+      "AwardId": "string|null",
+      "AwardCitation": "string"
+    },
+    "HeroicActNomination": {
+      "ActId": "stable unique act ID",
+      "SourceEventId": "stable source event ID",
+      "Category": "war|disaster|intelligence|moon",
+      "Title": "fictional title",
+      "Summary": "fictional non-graphic summary",
+      "OccurredMonth": "integer >= 1",
+      "PersonId": "stable fictional person ID",
+      "PersonDisplayName": "fictional display name",
+      "IsFictionalPerson": "boolean",
+      "IsFictionalAct": "boolean",
+      "IsLiving": "boolean",
+      "Voluntary": "boolean",
+      "UnderstoodRisk": "boolean",
+      "AcceptedPersonalRisk": "boolean",
+      "SafeAlternativeWasAvailable": "boolean",
+      "RiskSummary": "string",
+      "ProtectivePurpose": "boolean",
+      "AggressionOnly": "boolean",
+      "OutcomeKind": "supported outcome ID",
+      "BeneficiaryCount": "integer",
+      "PreventedSeverity": "integer 0..3",
+      "MissionId": "stable mission ID or empty",
+      "PreservedScienceUnitCount": "integer",
+      "ResultReferenceId": "stable result ID",
+      "ResultSummary": "string",
+      "RightsReviewStatus": "rights review status",
+      "Evidence": "array<HonorsEvidence>"
+    },
+    "HonorsEvidence": {
+      "EvidenceId": "stable evidence ID",
+      "SourceId": "stable independent source ID",
+      "SourceKind": "fictional evidence type",
+      "Summary": "fictional evidence summary",
+      "IsIndependent": "boolean",
+      "IsVerified": "boolean",
+      "SupportsCriterionIds": "array<criterion ID>"
+    },
+    "HonorsDecisionRecord": {
+      "ActionId": "HACT-000001",
+      "CaseId": "case ID",
+      "Decision": "award|defer|verify|reject",
+      "AwardId": "string|null",
+      "Month": "integer",
+      "Rationale": "string",
+      "RepetitionClass": "first-in-window|second-in-window|window-exhausted|same-person-no-bonus|not-applicable",
+      "Effects": "actually applied HonorsEffectDelta",
+      "Evaluation": "evaluation snapshot"
+    }
+  },
+  "id_formats": {
+    "case": "HON-{sequence:D6}",
+    "action": "HACT-{sequence:D6}",
+    "content_id_pattern": "^[A-Za-z0-9._-]{1,64}$",
+    "culture_dependent_ids": false,
+    "timestamps": false
+  },
+  "integration": {
+    "owns_campaign_state": false,
+    "direct_core_mutation": false,
+    "effect_application": "consumer applies HonorsDecisionRecord.Effects exactly once for successful award ActionId",
+    "state_serialization": "HonorsState as a serializable member of the future adapter or a separate JSON payload",
+    "ui_requirement": "show criterion statuses and always expose defer for open cases",
+    "automatic_test_or_unity_run": false
+  },
+  "sample_events": [
+    {
+      "id": "hero-war-shelter",
+      "category": "war",
+      "fictional": true,
+      "qualifying_outcome": "rescue",
+      "safe_option": "defer"
+    },
+    {
+      "id": "hero-disaster-high-water",
+      "category": "disaster",
+      "fictional": true,
+      "qualifying_outcome": "catastrophe-prevention",
+      "safe_option": "defer"
+    },
+    {
+      "id": "hero-intelligence-warning",
+      "category": "intelligence",
+      "fictional": true,
+      "qualifying_outcome": "protection",
+      "safe_option": "defer"
+    },
+    {
+      "id": "hero-moon-quiet-circuit",
+      "category": "moon",
+      "fictional": true,
+      "qualifying_outcome": "crew-preservation|science-preservation",
+      "safe_option": "defer"
+    }
+  ]
+}

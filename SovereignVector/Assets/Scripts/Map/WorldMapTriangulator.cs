@@ -102,7 +102,8 @@ namespace SovereignVector.Map
             var seen = new HashSet<Vector2>();
             foreach (Vector2 point in source)
             {
-                if (!float.IsFinite(point.x) || !float.IsFinite(point.y) || !seen.Add(point))
+                if (float.IsNaN(point.x) || float.IsInfinity(point.x) ||
+                    float.IsNaN(point.y) || float.IsInfinity(point.y) || !seen.Add(point))
                     continue;
                 result.Add(point);
             }

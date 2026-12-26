@@ -88,6 +88,32 @@ namespace SovereignVector.Core
             return true;
         }
 
+        public bool UseEmergencyReserve(out string reason)
+        {
+            LastError = string.Empty;
+            if (!EnsureActive(out reason))
+            {
+                LastError = reason;
+                return false;
+            }
+
+            CountryState player = State.GetPlayer();
+            int amount = State.EmergencyReserveRemaining;
+            if (player == null || amount <= 0)
+                return Fail(out reason, "Одноразовый аварийный резерв недоступен или уже израсходован.");
+            if (player.Treasury >= 100)
+                return Fail(out reason, "Казна уже заполнена; аварийный резерв не израсходован.");
+
+            int credited = Math.Min(amount, 100 - player.Treasury);
+            player.Treasury += credited;
+            State.EmergencyReserveRemaining = 0;
+            State.ClampIndices();
+            reason = "Аварийный резерв использован: зачислено " + credited + ", остаток 0.";
+            AddLog("Резерв", player.Iso3, reason + " Резерв не восстанавливается между актами.");
+            NotifyStateChanged();
+            return true;
+        }
+
         public bool Negotiate(string targetIso3)
         {
             string reason;

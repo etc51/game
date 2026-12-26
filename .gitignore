@@ -34,6 +34,15 @@ playtest-*/
 Thumbs.db
 Desktop.ini
 
-# Python helpers
+# Python and standalone C# helpers
 __pycache__/
 *.pyc
+.build/
+tools/**/build/
+tools/**/save_sandbox/
+tools/**/*.exe
+tools/**/*.dll
+tools/**/*.pdb
+tools/**/*.mdb
+tools/**/*.log
+tools/**/harness-result.json

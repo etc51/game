@@ -404,6 +404,37 @@ public static class QaBuild
         }
     }
 
+    // Headless logical checks for the next PC. These methods never build or render a player.
+    public static void LogicTests()
+    {
+        try { LogicTestsText(); Exit(0); }
+        catch (Exception e) { Debug.LogError("QABUILD LOGIC-TESTS failed: " + e); Exit(1); }
+    }
+
+    public static string LogicTestsText()
+    {
+        Out.Clear();
+        SovereignVector.CoreTests.CoreSelfTests.RunAll();
+        Q("PASS CoreSelfTests");
+        SovereignVector.DifficultyTests.DifficultySelfTests.RunAll();
+        Q("PASS DifficultySelfTests");
+        SovereignVector.HonorsTests.HonorsSelfTests.RunAll();
+        Q("PASS HonorsSelfTests");
+        SovereignVector.Environment.LivingWorldSelfTests.RunAll();
+        Q("PASS LivingWorldSelfTests");
+        var international = SovereignVector.International.Tests.InternationalSelfTests.RunAll();
+        foreach (var result in international)
+            if (!result.passed) throw new InvalidOperationException("International " + result.id + ": " + result.message);
+        Q("PASS InternationalSelfTests count=" + international.Count);
+        SovereignVector.IntelligenceTests.IntelligenceSelfTests.RunAll();
+        Q("PASS IntelligenceSelfTests");
+        SovereignVector.IntegrationTests.IntelligenceCampaignAdapterSelfTests.RunAll();
+        Q("PASS IntelligenceCampaignAdapterSelfTests");
+        int orbital = SovereignVector.OrbitalTests.OrbitalSelfTests.RunAll();
+        Q("PASS OrbitalSelfTests count=" + orbital);
+        return Out.ToString();
+    }
+
     // TextMeshPro text draws nothing until its essential resources (default font asset, settings) are in the project.
     // The settings asset must live in the project (Assets/.../Resources/TMP Settings.asset); a name search also matches
     // TMP's own scripts inside Packages/, which is not the resource. Without it every TMP text throws in Awake and draws nothing.

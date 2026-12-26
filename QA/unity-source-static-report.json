@@ -1,0 +1,1796 @@
+{
+  "api_checks": [
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "StartNew"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "ApplyChoice"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "AdvanceMonth"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "PerformEconomicAction"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "Negotiate"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "SetTradeRestriction"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "LaunchLunarMission"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "CanLaunchLunarMission"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "GetLunarMissionPreview"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "Save"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "Load"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "GetChoiceUnavailableReason"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "TryGetCurrentEvent"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "GetEconomicActions"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "CanAfford"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "ApplyModuleDelta"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "GetChoicePreview"
+    },
+    {
+      "called_by_GameApp": true,
+      "declared": true,
+      "member": "UseEmergencyReserve"
+    }
+  ],
+  "assets_root": "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets",
+  "configuration": {
+    "interpolated_string_policy": "holes не анализируются; литерал обрабатывается целиком",
+    "legacy_input_severity": "warning",
+    "resource_extensions": [
+      ".anim",
+      ".asset",
+      ".bytes",
+      ".controller",
+      ".csv",
+      ".cubemap",
+      ".exr",
+      ".fbx",
+      ".hdr",
+      ".jpeg",
+      ".jpg",
+      ".json",
+      ".mat",
+      ".mp3",
+      ".obj",
+      ".ogg",
+      ".png",
+      ".prefab",
+      ".psd",
+      ".shader",
+      ".tga",
+      ".txt",
+      ".wav",
+      ".xml"
+    ],
+    "scope": "delimiter/state-machine, Resources.Load, source IDs, явные GameApp↔Core API/DTO связи"
+  },
+  "core_self_tests": {
+    "methods": [
+      {
+        "called_from_RunAll": true,
+        "name": "RunAll"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "AllCountriesStart"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "MandatoryEventsHaveSafeFallback"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "AllCountriesReachMonth24WithoutSoftLock"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "DeterministicChoices"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "AiAndDelayedEffects"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "JsonRoundTrip"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "DeterministicMission"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "MissionGates"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "MissionVictoryForEveryCountry"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "SharedMissionVictory"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "FailedMissionEndsCampaign"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "SuccessfulMissionCanFailRequirements"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "ImmediateFailuresAndDebtRecovery"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "DeadlineFailure"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "DifficultyStartAndMonthlyIncome"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "EmergencyReserveIsExplicitAndSingleUse"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "DifficultyLunarModifiers"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "DifficultyAiPaceAndDeterminism"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "CrisisPenaltiesAreScaledBeforeRollAndScheduling"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "DifficultyPreviewUsesScaledEffects"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "ModuleDeltaRejectsMissingTarget"
+      },
+      {
+        "called_from_RunAll": true,
+        "name": "LegacyAndDifficultyJsonRoundTrip"
+      }
+    ],
+    "note": "Наличие и вызов метода не означает прохождение теста; фактический C# не выполнялся.",
+    "uncalled": []
+  },
+  "disclaimer": "Только статический source-level анализ. C# не компилировался; Unity Editor/player не запускались. Regex и scanner не заменяют компилятор, overload resolution, semantic analysis или runtime tests.",
+  "dto_checks": [
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.Act",
+      "file": "Scripts/GameApp.cs",
+      "line": 1426
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.Month",
+      "file": "Scripts/GameApp.cs",
+      "line": 1427
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.GlobalTension",
+      "file": "Scripts/GameApp.cs",
+      "line": 1430
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.GoalResults",
+      "file": "Scripts/GameApp.cs",
+      "line": 1440
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.Log",
+      "file": "Scripts/GameApp.cs",
+      "line": 1447
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.Log",
+      "file": "Scripts/GameApp.cs",
+      "line": 1449
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.Log",
+      "file": "Scripts/GameApp.cs",
+      "line": 1451
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.ChoiceHistory",
+      "file": "Scripts/GameApp.cs",
+      "line": 1460
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.ChoiceHistory",
+      "file": "Scripts/GameApp.cs",
+      "line": 1461
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.ChoiceHistory",
+      "file": "Scripts/GameApp.cs",
+      "line": 1462
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.ChoiceHistory",
+      "file": "Scripts/GameApp.cs",
+      "line": 1462
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.EndingTitle",
+      "file": "Scripts/GameApp.cs",
+      "line": 1465
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.IsVictory",
+      "file": "Scripts/GameApp.cs",
+      "line": 1465
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.ChoiceHistory",
+      "file": "Scripts/GameApp.cs",
+      "line": 1466
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.EndingReason",
+      "file": "Scripts/GameApp.cs",
+      "line": 1467
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.IsVictory",
+      "file": "Scripts/GameApp.cs",
+      "line": 1467
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.Act",
+      "file": "Scripts/GameApp.cs",
+      "line": 1477
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.Month",
+      "file": "Scripts/GameApp.cs",
+      "line": 1478
+    },
+    {
+      "exists": true,
+      "expected_class": "CampaignState",
+      "expression": "state.Month",
+      "file": "Scripts/GameApp.cs",
+      "line": 1478
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "player.DisplayName",
+      "file": "Scripts/GameApp.cs",
+      "line": 1426
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "player.Treasury",
+      "file": "Scripts/GameApp.cs",
+      "line": 1428
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "player.Legitimacy",
+      "file": "Scripts/GameApp.cs",
+      "line": 1428
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "player.Energy",
+      "file": "Scripts/GameApp.cs",
+      "line": 1429
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "player.Cohesion",
+      "file": "Scripts/GameApp.cs",
+      "line": 1429
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "player.Research",
+      "file": "Scripts/GameApp.cs",
+      "line": 1430
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "player.Treasury",
+      "file": "Scripts/GameApp.cs",
+      "line": 1882
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "player.Cohesion",
+      "file": "Scripts/GameApp.cs",
+      "line": 1882
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "player.Research",
+      "file": "Scripts/GameApp.cs",
+      "line": 1882
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "target.Iso3",
+      "file": "Scripts/GameApp.cs",
+      "line": 580
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "target.DisplayName",
+      "file": "Scripts/GameApp.cs",
+      "line": 584
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "target.DisplayName",
+      "file": "Scripts/GameApp.cs",
+      "line": 593
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "target.Iso3",
+      "file": "Scripts/GameApp.cs",
+      "line": 594
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "country.DisplayName",
+      "file": "Scripts/GameApp.cs",
+      "line": 1384
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "country.Industry",
+      "file": "Scripts/GameApp.cs",
+      "line": 1384
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "country.Research",
+      "file": "Scripts/GameApp.cs",
+      "line": 1384
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "country.Defense",
+      "file": "Scripts/GameApp.cs",
+      "line": 1385
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "country.Influence",
+      "file": "Scripts/GameApp.cs",
+      "line": 1385
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "country.Iso3",
+      "file": "Scripts/GameApp.cs",
+      "line": 1397
+    },
+    {
+      "exists": true,
+      "expected_class": "CountryState",
+      "expression": "country.Iso3",
+      "file": "Scripts/GameApp.cs",
+      "line": 1398
+    },
+    {
+      "exists": true,
+      "expected_class": "EventDefinition",
+      "expression": "current.Id",
+      "file": "Scripts/GameApp.cs",
+      "line": 604
+    },
+    {
+      "exists": true,
+      "expected_class": "EventDefinition",
+      "expression": "current.Id",
+      "file": "Scripts/GameApp.cs",
+      "line": 604
+    },
+    {
+      "exists": true,
+      "expected_class": "ChoiceDefinition",
+      "expression": "choice.Id",
+      "file": "Scripts/GameApp.cs",
+      "line": 512
+    },
+    {
+      "exists": true,
+      "expected_class": "ChoiceDefinition",
+      "expression": "choice.Id",
+      "file": "Scripts/GameApp.cs",
+      "line": 515
+    },
+    {
+      "exists": true,
+      "expected_class": "ChoiceDefinition",
+      "expression": "choice.Text",
+      "file": "Scripts/GameApp.cs",
+      "line": 516
+    },
+    {
+      "exists": true,
+      "expected_class": "MissionResult",
+      "expression": "preview.Architecture",
+      "file": "Scripts/GameApp.cs",
+      "line": 633
+    },
+    {
+      "exists": true,
+      "expected_class": "MissionResult",
+      "expression": "preview.Reliability",
+      "file": "Scripts/GameApp.cs",
+      "line": 633
+    },
+    {
+      "exists": true,
+      "expected_class": "GoalResult",
+      "expression": "goal.Description",
+      "file": "Scripts/GameApp.cs",
+      "line": 1441
+    },
+    {
+      "exists": true,
+      "expected_class": "GoalResult",
+      "expression": "goal.Evaluated",
+      "file": "Scripts/GameApp.cs",
+      "line": 1441
+    },
+    {
+      "exists": true,
+      "expected_class": "GoalResult",
+      "expression": "goal.Completed",
+      "file": "Scripts/GameApp.cs",
+      "line": 1441
+    },
+    {
+      "exists": true,
+      "expected_class": "LogEntry",
+      "expression": "entry.Month",
+      "file": "Scripts/GameApp.cs",
+      "line": 1452
+    },
+    {
+      "exists": true,
+      "expected_class": "LogEntry",
+      "expression": "entry.Category",
+      "file": "Scripts/GameApp.cs",
+      "line": 1452
+    },
+    {
+      "exists": true,
+      "expected_class": "LogEntry",
+      "expression": "entry.Text",
+      "file": "Scripts/GameApp.cs",
+      "line": 1452
+    },
+    {
+      "exists": true,
+      "expected_class": "IntelOperation",
+      "expression": "operation.actorId",
+      "file": "Scripts/GameApp.cs",
+      "line": 803
+    },
+    {
+      "exists": true,
+      "expected_class": "IntelOperation",
+      "expression": "operation.IsTerminal",
+      "file": "Scripts/GameApp.cs",
+      "line": 803
+    },
+    {
+      "exists": true,
+      "expected_class": "IntelOperation",
+      "expression": "operation.state",
+      "file": "Scripts/GameApp.cs",
+      "line": 803
+    },
+    {
+      "exists": true,
+      "expected_class": "IntelOperation",
+      "expression": "operation.operationId",
+      "file": "Scripts/GameApp.cs",
+      "line": 806
+    },
+    {
+      "exists": true,
+      "expected_class": "IntelOperation",
+      "expression": "operation.operationId",
+      "file": "Scripts/GameApp.cs",
+      "line": 807
+    },
+    {
+      "exists": true,
+      "expected_class": "IntelOperation",
+      "expression": "operation.type",
+      "file": "Scripts/GameApp.cs",
+      "line": 808
+    },
+    {
+      "exists": true,
+      "expected_class": "IntelOperation",
+      "expression": "operation.domain",
+      "file": "Scripts/GameApp.cs",
+      "line": 808
+    },
+    {
+      "exists": true,
+      "expected_class": "IntelOperation",
+      "expression": "operation.state",
+      "file": "Scripts/GameApp.cs",
+      "line": 808
+    },
+    {
+      "exists": true,
+      "expected_class": "IntelOperation",
+      "expression": "operation.state",
+      "file": "Scripts/GameApp.cs",
+      "line": 809
+    },
+    {
+      "exists": true,
+      "expected_class": "OperationState",
+      "expression": "operation.Title",
+      "file": "Scripts/GameApp.cs",
+      "line": 1485
+    },
+    {
+      "exists": true,
+      "expected_class": "OperationState",
+      "expression": "operation.Summary",
+      "file": "Scripts/GameApp.cs",
+      "line": 1485
+    },
+    {
+      "exists": true,
+      "expected_class": "OperationState",
+      "expression": "operation.Kind",
+      "file": "Scripts/GameApp.cs",
+      "line": 1486
+    },
+    {
+      "exists": true,
+      "expected_class": "OperationState",
+      "expression": "operation.CountryIso3",
+      "file": "Scripts/GameApp.cs",
+      "line": 1487
+    },
+    {
+      "exists": true,
+      "expected_class": "OperationState",
+      "expression": "operation.Id",
+      "file": "Scripts/GameApp.cs",
+      "line": 1489
+    },
+    {
+      "exists": true,
+      "expected_class": "OperationState",
+      "expression": "operation.Id",
+      "file": "Scripts/GameApp.cs",
+      "line": 1490
+    },
+    {
+      "exists": true,
+      "expected_class": "OperationState",
+      "expression": "operation.Id",
+      "file": "Scripts/GameApp.cs",
+      "line": 1491
+    }
+  ],
+  "files": [
+    {
+      "bytes": 8807,
+      "lines": 200,
+      "path": "Editor/PrototypeBootstrap.cs",
+      "sha256": "e25012caefc824687d7ae95abd5d5ec8498729993f581ac853d9969bf3e49853"
+    },
+    {
+      "bytes": 33124,
+      "lines": 481,
+      "path": "Editor/QaBuild.cs",
+      "sha256": "137d6a2c2416164ad6ca3183a014f3dc93c594e067a376960ad530c4d34e680f"
+    },
+    {
+      "bytes": 59572,
+      "lines": 1064,
+      "path": "QA/QaPlaytest.cs",
+      "sha256": "077523d87c75b2e1e82eaf11715c7007a3e06ab3afe9b39f9b74e0fa878d4c03"
+    },
+    {
+      "bytes": 7236,
+      "lines": 164,
+      "path": "Scripts/CampaignExtensionSave.cs",
+      "sha256": "108ac0a6200cc1505861d3a46d88253a9f6bbee3676885722329800226ca082c"
+    },
+    {
+      "bytes": 5680,
+      "lines": 107,
+      "path": "Scripts/Core/ActionCatalog.cs",
+      "sha256": "b90c3b085711ff5b19ee00f358f23ff90a7b518b5b32e3af9c0f30648e19c0d6"
+    },
+    {
+      "bytes": 11233,
+      "lines": 264,
+      "path": "Scripts/Core/CampaignEngine.Actions.cs",
+      "sha256": "cbd13ac687bad67fea161d7b27fe13bfba774f662ae378a8959c4090719992a2"
+    },
+    {
+      "bytes": 50621,
+      "lines": 1135,
+      "path": "Scripts/Core/CampaignEngine.cs",
+      "sha256": "222882f05804a21d03b04bfe5114366654c597ba3bc3eb85874f686c6a6c6ab1"
+    },
+    {
+      "bytes": 13869,
+      "lines": 270,
+      "path": "Scripts/Core/CampaignEngine.Mission.cs",
+      "sha256": "6aa1403190624554d3059afa32eb51776fcee2dfa58e78ad391a508e7228f6d2"
+    },
+    {
+      "bytes": 3663,
+      "lines": 80,
+      "path": "Scripts/Core/CampaignEngine.Modules.cs",
+      "sha256": "e64562b14847a8925b2854ea6791d26f9f2655662f3946d497a115e2d26cf98b"
+    },
+    {
+      "bytes": 4102,
+      "lines": 124,
+      "path": "Scripts/Core/ContentUtility.cs",
+      "sha256": "1f31a70d17abdc8ad0f14f6d1390b0f04f921916c50a59ac9e5094eef31b3765"
+    },
+    {
+      "bytes": 11383,
+      "lines": 371,
+      "path": "Scripts/Core/CoreDTO.cs",
+      "sha256": "cc422539c413b19a6cb6b431653ed875aaac60278422cca6293fac448b7eb443"
+    },
+    {
+      "bytes": 9410,
+      "lines": 132,
+      "path": "Scripts/Core/CountryCatalog.cs",
+      "sha256": "4eac99a364fc093860f4eef2fe53b3f1230189823cc0100a18ec8963637d9a2e"
+    },
+    {
+      "bytes": 2918,
+      "lines": 85,
+      "path": "Scripts/Core/DeterministicRandom.cs",
+      "sha256": "05f5ae58534035aeef948f7d16fd13cceae7a6ecbdc6c58bf14950239faa82b0"
+    },
+    {
+      "bytes": 62396,
+      "lines": 551,
+      "path": "Scripts/Core/EventCatalog.cs",
+      "sha256": "99d19ab1dd266f3c7028914226cd9727dc3fe946aeab82393e1762a8f9c05ae2"
+    },
+    {
+      "bytes": 4574,
+      "lines": 118,
+      "path": "Scripts/Core/SaveService.cs",
+      "sha256": "7c6eed4651385d664f167a4e70193566543b5923ab389a144973249d9bc3f550"
+    },
+    {
+      "bytes": 4793,
+      "lines": 117,
+      "path": "Scripts/Difficulty/DifficultyCatalog.cs",
+      "sha256": "3490a6dd5edb7f52776a604d30173658b67fe38b69ee392f7e555f1d179f2ce1"
+    },
+    {
+      "bytes": 1605,
+      "lines": 40,
+      "path": "Scripts/Difficulty/DifficultyDefinition.cs",
+      "sha256": "2e52ef8814de71878fc456b2039881f58ded53ba770526914886e8964547aee9"
+    },
+    {
+      "bytes": 279,
+      "lines": 11,
+      "path": "Scripts/Difficulty/DifficultyId.cs",
+      "sha256": "1c51306df7941239b2a7a68c22072a1144e826103241902b9fa0fc713ba424ec"
+    },
+    {
+      "bytes": 5962,
+      "lines": 133,
+      "path": "Scripts/Difficulty/DifficultyModifiers.cs",
+      "sha256": "4dc6f598d9c8b3058456db519f4aa8e8876c007756eec78585336003d79f9bf1"
+    },
+    {
+      "bytes": 7646,
+      "lines": 213,
+      "path": "Scripts/Effects/ConflictEffectAssets.cs",
+      "sha256": "feba00a0fd52c01c67eb3819914d13eb23f06bd07b25882ca57431b8468e081f"
+    },
+    {
+      "bytes": 19414,
+      "lines": 590,
+      "path": "Scripts/Effects/ConflictEffectsController.cs",
+      "sha256": "269c0c6ff53ce29004a4aa27e63c5cd3290a330fc6a7b573a4f7ae064e3b4fba"
+    },
+    {
+      "bytes": 12689,
+      "lines": 342,
+      "path": "Scripts/Effects/ConflictEffectVisuals.cs",
+      "sha256": "24bb7b05a1e040b5295e411d6ee3141fc373534ab9b01a341da88a837849fa8d"
+    },
+    {
+      "bytes": 21582,
+      "lines": 528,
+      "path": "Scripts/Environment/LivingWorldController.cs",
+      "sha256": "4d1a7a8933ac05e9999079da03d1292a42b964bde48a358e53b17b1d9538a6b3"
+    },
+    {
+      "bytes": 9009,
+      "lines": 228,
+      "path": "Scripts/Environment/LivingWorldMeshFactory.cs",
+      "sha256": "25000b60949a03091d50e5a39c5be879a8c9ef0854b2c04f621f780f1d116abe"
+    },
+    {
+      "bytes": 12531,
+      "lines": 299,
+      "path": "Scripts/Environment/LivingWorldModel.cs",
+      "sha256": "81ce244a601c1c9af463930471e55bd215887842795e3d10cb94e29117e849e3"
+    },
+    {
+      "bytes": 8522,
+      "lines": 172,
+      "path": "Scripts/Environment/LivingWorldSelfTests.cs",
+      "sha256": "352802726b32aee15c29d1a2a64bfde23b466a35a9db32346782b50d9935d1fd"
+    },
+    {
+      "bytes": 106659,
+      "lines": 1917,
+      "path": "Scripts/GameApp.cs",
+      "sha256": "f9393e6829ee7c1046cdf90a6c17a30752f5bcc9a4a750a4edc98bb9a87c310b"
+    },
+    {
+      "bytes": 7675,
+      "lines": 109,
+      "path": "Scripts/Honors/HeroicActContent.cs",
+      "sha256": "30d06c2e9b2a41af1a06cc719510a6dbfbf21c2e6e5f7dbb4922ea56fe411322"
+    },
+    {
+      "bytes": 6114,
+      "lines": 156,
+      "path": "Scripts/Honors/HonorsCatalog.cs",
+      "sha256": "4cd10a690676f282fce021118ee2e07120ce3cec29e6fe992b679104bcdbf15e"
+    },
+    {
+      "bytes": 7825,
+      "lines": 231,
+      "path": "Scripts/Honors/HonorsDTO.cs",
+      "sha256": "a997ab3466040a100493b85147886a813f552e5ebbd2d17068d57d81c88fb51a"
+    },
+    {
+      "bytes": 31621,
+      "lines": 689,
+      "path": "Scripts/Honors/HonorsEngine.cs",
+      "sha256": "61363e3f65f5fdbb6923271e01ad24ca2c194cddc337758f22c2a465ad1fce87"
+    },
+    {
+      "bytes": 1647,
+      "lines": 30,
+      "path": "Scripts/Integration/IntelligenceActionSelection.cs",
+      "sha256": "2756d1a39ff145720b6a4d0036ab2d62abf4c154f879e112b1ec25712900d748"
+    },
+    {
+      "bytes": 36269,
+      "lines": 850,
+      "path": "Scripts/Integration/IntelligenceCampaignAdapter.cs",
+      "sha256": "8681fc16258b8c7f65eb437b0aacfb86ab08872b1544743b639ad03cb282a812"
+    },
+    {
+      "bytes": 24388,
+      "lines": 457,
+      "path": "Scripts/Intelligence/IntelligenceCatalog.cs",
+      "sha256": "45f3520ff6f8a0b5e72d7319b342f0736940ddce1bde68f6aa2576db85a7b43a"
+    },
+    {
+      "bytes": 18534,
+      "lines": 529,
+      "path": "Scripts/Intelligence/IntelligenceDTO.cs",
+      "sha256": "1321d78cbb256e572f7232a6869ddcb00e51a57eb319aeec33e2f1f1eec1e3f4"
+    },
+    {
+      "bytes": 86720,
+      "lines": 1570,
+      "path": "Scripts/Intelligence/IntelligenceEngine.cs",
+      "sha256": "274c90f75f96f4e3a9b8679d6f0e33f5131f37e93b9b6c7ea12d7bfc1b42df97"
+    },
+    {
+      "bytes": 25552,
+      "lines": 437,
+      "path": "Scripts/International/InternationalCatalog.cs",
+      "sha256": "54b358001e056744bc77071b348cc9d7b5107f8879431043575d06b2756f5f54"
+    },
+    {
+      "bytes": 31343,
+      "lines": 421,
+      "path": "Scripts/International/InternationalEngine.Actions.cs",
+      "sha256": "7f6ff2102a94d72c7f2ec4574c21f480b4bde211505b724d84832a7b286ee134"
+    },
+    {
+      "bytes": 22860,
+      "lines": 401,
+      "path": "Scripts/International/InternationalEngine.cs",
+      "sha256": "888841a3bec6584b111a06ab359afc593f7b5ceeba2f4f86e26c35e00779fcfe"
+    },
+    {
+      "bytes": 17485,
+      "lines": 286,
+      "path": "Scripts/International/InternationalEngine.Diplomacy.cs",
+      "sha256": "2312ca5ada4bcb341e5b00b189d695f09505f8dee4638a63a898587675676e0d"
+    },
+    {
+      "bytes": 21658,
+      "lines": 319,
+      "path": "Scripts/International/InternationalEngine.Legal.cs",
+      "sha256": "1ae13d9c0d200656234a74e74a6204c0afc5fa9935dd7ad81fb4a8c8162c7430"
+    },
+    {
+      "bytes": 23208,
+      "lines": 376,
+      "path": "Scripts/International/InternationalEngine.Month.cs",
+      "sha256": "5d6c7b2e77c8de996629dd4dbed1955fa1fc55357feee4cfbb63f4dbec1ff910"
+    },
+    {
+      "bytes": 9687,
+      "lines": 187,
+      "path": "Scripts/International/InternationalLegalRules.cs",
+      "sha256": "7106451831e6e5a4c3ea9b02749ffcc805facb615f9289d38c0d984484a23d2f"
+    },
+    {
+      "bytes": 18659,
+      "lines": 511,
+      "path": "Scripts/International/InternationalState.cs",
+      "sha256": "0b734d1a154a4e0edd92091e02dd872519af4791a0e7a86558b2c3274fb407c6"
+    },
+    {
+      "bytes": 11712,
+      "lines": 172,
+      "path": "Scripts/International/InternationalStateHash.cs",
+      "sha256": "4702b6b84073dcee0cd6cf9af84ac6043cce8e1e7c88202b14e2f1add81afdea"
+    },
+    {
+      "bytes": 28519,
+      "lines": 693,
+      "path": "Scripts/Map/WorldMapController.cs",
+      "sha256": "34cf8f651db56575a5a66f621ee85ae6be0a65754c4beea2dadf7cc75abffb61"
+    },
+    {
+      "bytes": 690,
+      "lines": 35,
+      "path": "Scripts/Map/WorldMapData.cs",
+      "sha256": "47a29e61c9d05f938f3fee37e4c30291d216330da0c22e24e593e75826cc711a"
+    },
+    {
+      "bytes": 12820,
+      "lines": 331,
+      "path": "Scripts/Map/WorldMapTriangulator.cs",
+      "sha256": "4d64a28b7d22e66709da4f4588024a9daed2a42a03c5bfcde44b336f093393ce"
+    },
+    {
+      "bytes": 12544,
+      "lines": 241,
+      "path": "Scripts/Orbital/OrbitalEngine.cs",
+      "sha256": "a547f46062450aa1463d99a3866b6b913e3f84719b681c77a02a9d8923120eb5"
+    },
+    {
+      "bytes": 8119,
+      "lines": 142,
+      "path": "Scripts/Orbital/OrbitalEngine.Queries.cs",
+      "sha256": "7cbc165494d29336e289f2e081106c18b2c292f856db52e6ad7bca42b8ff8451"
+    },
+    {
+      "bytes": 24407,
+      "lines": 441,
+      "path": "Scripts/Orbital/OrbitalEngine.Resolution.cs",
+      "sha256": "dd331df2173bf9210f90b850ed713e30f20eefb53f9fd03c211e03fd156668d6"
+    },
+    {
+      "bytes": 27962,
+      "lines": 538,
+      "path": "Scripts/Orbital/OrbitalEngine.Simulation.cs",
+      "sha256": "70922814079d42023722e307c8614ef21a44dad9f387584b107a892e8342df9b"
+    },
+    {
+      "bytes": 41380,
+      "lines": 556,
+      "path": "Scripts/Orbital/OrbitalEngine.Validation.cs",
+      "sha256": "b57df885e760eb3b351a08f3fa2b77d32d53f945d62ed94c3d58e9d4308f151f"
+    },
+    {
+      "bytes": 3320,
+      "lines": 83,
+      "path": "Scripts/Orbital/OrbitalKeyedRoll.cs",
+      "sha256": "19f6938ed976137292969840c92009192f283f3ec7d9637de4fb08022245065d"
+    },
+    {
+      "bytes": 17731,
+      "lines": 299,
+      "path": "Scripts/Orbital/OrbitalRules.cs",
+      "sha256": "62f23db0fa46317d27eff3cf418ccde0c59a49a47025e0e839098512a6344050"
+    },
+    {
+      "bytes": 14986,
+      "lines": 412,
+      "path": "Scripts/Orbital/OrbitalState.cs",
+      "sha256": "7a9e3a411f893f4760b959386838b69d55963fc9451e58a305fa64c48300043f"
+    },
+    {
+      "bytes": 12736,
+      "lines": 277,
+      "path": "Scripts/SpacePresentation/LunarMeshFactory.cs",
+      "sha256": "a064bcb863e9dafc45943bcfffd6e3c0ece36c84d02c20903dfde7261d92a525"
+    },
+    {
+      "bytes": 33804,
+      "lines": 719,
+      "path": "Scripts/SpacePresentation/LunarPresentationController.cs",
+      "sha256": "6a7b78b394ee4d46a57aeb83f561ac5c16b8e202fe2fb40ec183280625c3f6a3"
+    },
+    {
+      "bytes": 11334,
+      "lines": 214,
+      "path": "Scripts/SpacePresentation/LunarTelemetryView.cs",
+      "sha256": "9ab6bdbc82eafc9d1f7b5d02731b84aa0ead4696ad9ae95a988cc1c78999ca1d"
+    },
+    {
+      "bytes": 3828,
+      "lines": 100,
+      "path": "Scripts/SpacePresentation/MissionPresentationData.cs",
+      "sha256": "1f34ff154d51e4c95b430fcad6fcb96adea239f3f5d679489b7148aa121a70e1"
+    },
+    {
+      "bytes": 55529,
+      "lines": 1269,
+      "path": "Scripts/UI/PrototypeUI.cs",
+      "sha256": "cf57cc8e759e72ffc86d10e728b7578662c993c4b15c33093b9821fe7c44b29f"
+    },
+    {
+      "bytes": 3751,
+      "lines": 84,
+      "path": "Scripts/UI/UIDTOs.cs",
+      "sha256": "d363d4c8b31bab440db5f0a4cbf0724c07f60c311ea8ad6ceae4455ce56648b2"
+    },
+    {
+      "bytes": 55090,
+      "lines": 887,
+      "path": "Tests/Core/CoreSelfTests.cs",
+      "sha256": "551b91e91ac6f816ea7d4669b713dc75b4fda9a34a90bc27f7b01f63e6d382ce"
+    },
+    {
+      "bytes": 16663,
+      "lines": 268,
+      "path": "Tests/Difficulty/DifficultySelfTests.cs",
+      "sha256": "6e641f791311bca31222e08cb38928ce98d545dfcfa6dc3f440b9e247b9b83c8"
+    },
+    {
+      "bytes": 25489,
+      "lines": 386,
+      "path": "Tests/Honors/HonorsSelfTests.cs",
+      "sha256": "fc98f23c7cf8cfdc66c77b513dcc8a574bc32929b7655cdb0a2cb555c612c304"
+    },
+    {
+      "bytes": 26357,
+      "lines": 473,
+      "path": "Tests/Integration/IntelligenceCampaignAdapterSelfTests.cs",
+      "sha256": "9a52f7020658e85d41b6ea0cfc6775c4dde2252cb265c72a5130c5a0ebac7222"
+    },
+    {
+      "bytes": 5703,
+      "lines": 149,
+      "path": "Tests/Integration/StandaloneCoreHost.cs",
+      "sha256": "d7db996bfd510c3bac6482cdeb318fc45d9434db5792ad8b1c5ded61ce17c5c3"
+    },
+    {
+      "bytes": 1044,
+      "lines": 26,
+      "path": "Tests/Integration/StandaloneSaveData.cs",
+      "sha256": "ad1b4fe9149e8a544531f5cf2043bf5312a9affb3039352577dea5f658820d04"
+    },
+    {
+      "bytes": 988,
+      "lines": 34,
+      "path": "Tests/Integration/StandaloneUnityStubs.cs",
+      "sha256": "4a01ce423b5bbb0d4e4b1b7ff933099a015396ea6f90991f3da9e5c6e549fbc5"
+    },
+    {
+      "bytes": 33612,
+      "lines": 497,
+      "path": "Tests/Intelligence/IntelligenceSelfTests.cs",
+      "sha256": "aae96b8a8e9849bf4690a94574061a3851fc16b6584d267f78c3cf8cb87315e5"
+    },
+    {
+      "bytes": 25383,
+      "lines": 387,
+      "path": "Tests/International/InternationalSelfTests.cs",
+      "sha256": "cb5d195cd2ab462ea0ddaa86ef8a4212367fe51aaa1cc741dfe4c5688a7dbae3"
+    },
+    {
+      "bytes": 657,
+      "lines": 25,
+      "path": "Tests/Orbital/OrbitalSelfTestProgram.cs",
+      "sha256": "c740bbb74acc86e79d9fa44ffc4e58d445e6a053785fa3a87dd481e761643bc4"
+    },
+    {
+      "bytes": 36145,
+      "lines": 530,
+      "path": "Tests/Orbital/OrbitalSelfTests.cs",
+      "sha256": "1df8e5c2cd53ffee2c12188cf4c0e0b953aef7d4fa735f802b2379f61b22348b"
+    }
+  ],
+  "findings": [
+    {
+      "code": "missing_resource",
+      "file": "Editor/QaBuild.cs",
+      "line": 443,
+      "marker": "REFERENCE_NOT_UNITY",
+      "message": "Resources.Load не находит 'TMP Settings' под Assets/Resources",
+      "mode": "STATIC_SOURCE_ANALYSIS",
+      "resource": "TMP Settings",
+      "severity": "failure"
+    },
+    {
+      "code": "missing_resource",
+      "file": "Scripts/Effects/ConflictEffectsController.cs",
+      "line": 84,
+      "marker": "REFERENCE_NOT_UNITY",
+      "message": "Resources.Load не находит 'Materials/EffectsLine' под Assets/Resources",
+      "mode": "STATIC_SOURCE_ANALYSIS",
+      "resource": "Materials/EffectsLine",
+      "severity": "failure"
+    },
+    {
+      "code": "missing_resource",
+      "file": "Scripts/UI/PrototypeUI.cs",
+      "line": 92,
+      "marker": "REFERENCE_NOT_UNITY",
+      "message": "Resources.Load не находит 'Fonts/Manrope' под Assets/Resources",
+      "mode": "STATIC_SOURCE_ANALYSIS",
+      "resource": "Fonts/Manrope",
+      "severity": "failure"
+    }
+  ],
+  "identifiers": {
+    "allowed_effect_targets": [
+      "country.cohesion",
+      "country.defense",
+      "country.energy",
+      "country.industry",
+      "country.influence",
+      "country.legitimacy",
+      "country.lunar_program",
+      "country.research",
+      "country.treasury",
+      "run.ai_race",
+      "run.global_tension",
+      "run.lunar_readiness"
+    ],
+    "coalition_ids": [
+      "coal_autonomy_pact",
+      "coal_continental",
+      "coal_open_standards",
+      "coal_pacific_tech",
+      "coal_production_bridge",
+      "coal_resource_bridge"
+    ],
+    "coalition_references": [],
+    "core_choice_ids": [
+      "advisor_external",
+      "advisor_internal",
+      "ai_control",
+      "ai_country_special",
+      "ai_open",
+      "ai_slow_down",
+      "ai_sprint",
+      "bra_regional_formula",
+      "bra_scientific_share",
+      "bra_stability_fund",
+      "budget_emergency",
+      "budget_external",
+      "budget_internal",
+      "budget_science",
+      "chn_open_review",
+      "chn_regional_pilots",
+      "chn_single_standard",
+      "contribution_audit",
+      "contribution_budget",
+      "contribution_coalition",
+      "contribution_component",
+      "contribution_hold",
+      "deu_chain_guarantees",
+      "deu_required_reserves",
+      "deu_transparent_council",
+      "diplomacy_autonomy",
+      "diplomacy_pause",
+      "form_",
+      "fra_crisis_mandate",
+      "fra_public_alignment",
+      "fra_sector_compact",
+      "incident_control",
+      "incident_country_special",
+      "incident_investigate",
+      "incident_patrol",
+      "incident_power_down",
+      "incident_withdraw",
+      "ind_central_priority",
+      "ind_regional_compacts",
+      "ind_rotation",
+      "jpn_distributed_reserve",
+      "jpn_industry_standard",
+      "jpn_stop_audit",
+      "lunar_contingency",
+      "lunar_independent",
+      "lunar_network",
+      "lunar_shared",
+      "mandate_compact",
+      "mandate_open",
+      "priority_influence",
+      "priority_research",
+      "priority_stability",
+      "resolution_fault",
+      "resolution_freeze",
+      "resolution_separation",
+      "return_ai_audit",
+      "return_ai_risk",
+      "return_coalition_fulfil",
+      "return_coalition_leave",
+      "return_cohesion_external",
+      "return_cohesion_pause",
+      "return_cohesion_support",
+      "return_credit_compensate",
+      "return_credit_recognise",
+      "return_customs_keep",
+      "return_customs_soften",
+      "return_incident_audit",
+      "return_incident_defense",
+      "return_incident_observe",
+      "return_mandate_autonomy",
+      "return_mandate_concede",
+      "return_reserve_deficit",
+      "return_reserve_freeze",
+      "return_reserve_pay",
+      "rus_municipal_pact",
+      "rus_release_reserve",
+      "rus_temporary_priority",
+      "trade_compact",
+      "trade_diversification",
+      "trade_retaliation",
+      "trade_special",
+      "trade_wait",
+      "usa_central_control",
+      "usa_federal_pact",
+      "usa_independent_commission"
+    ],
+    "economic_action_ids": [
+      "energy",
+      "industry",
+      "research",
+      "space",
+      "welfare"
+    ],
+    "effect_targets": [
+      "coalition.current",
+      "country.cohesion",
+      "country.defense",
+      "country.energy",
+      "country.industry",
+      "country.influence",
+      "country.legitimacy",
+      "country.lunar_program",
+      "country.research",
+      "country.treasury",
+      "run.ai_race",
+      "run.global_tension",
+      "run.lunar_readiness"
+    ],
+    "event_definitions": [
+      "evt_act01_advisor",
+      "evt_act01_priority",
+      "evt_act03_budget",
+      "evt_act03_mandate",
+      "evt_act04_trade",
+      "evt_act05_diplomacy",
+      "evt_act06_incident",
+      "evt_act06_resolution",
+      "evt_act07_ai",
+      "evt_act08_architecture",
+      "evt_act08_contribution",
+      "evt_bra_internal",
+      "evt_chn_internal",
+      "evt_deu_internal",
+      "evt_fra_internal",
+      "evt_ind_internal",
+      "evt_jpn_internal",
+      "evt_rus_internal",
+      "evt_usa_internal",
+      "ret_ai_safety_debt",
+      "ret_coalition_demand",
+      "ret_cohesion_debt",
+      "ret_customs_echo",
+      "ret_incident_memory",
+      "ret_mandate_challenge",
+      "ret_reserve_audit",
+      "ret_scientific_credit"
+    ],
+    "event_references": [
+      {
+        "event_id": "evt_act01_priority",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 77
+      },
+      {
+        "event_id": "evt_act01_priority",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 79
+      },
+      {
+        "event_id": "ret_reserve_audit",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 97
+      },
+      {
+        "event_id": "ret_mandate_challenge",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 99
+      },
+      {
+        "event_id": "ret_cohesion_debt",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 101
+      },
+      {
+        "event_id": "ret_cohesion_debt",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 106
+      },
+      {
+        "event_id": "ret_mandate_challenge",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 108
+      },
+      {
+        "event_id": "ret_mandate_challenge",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 110
+      },
+      {
+        "event_id": "ret_cohesion_debt",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 115
+      },
+      {
+        "event_id": "ret_reserve_audit",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 117
+      },
+      {
+        "event_id": "ret_mandate_challenge",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 119
+      },
+      {
+        "event_id": "ret_reserve_audit",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 124
+      },
+      {
+        "event_id": "ret_mandate_challenge",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 126
+      },
+      {
+        "event_id": "ret_cohesion_debt",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 128
+      },
+      {
+        "event_id": "ret_reserve_audit",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 133
+      },
+      {
+        "event_id": "ret_mandate_challenge",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 135
+      },
+      {
+        "event_id": "ret_cohesion_debt",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 137
+      },
+      {
+        "event_id": "ret_mandate_challenge",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 142
+      },
+      {
+        "event_id": "ret_reserve_audit",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 144
+      },
+      {
+        "event_id": "ret_cohesion_debt",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 146
+      },
+      {
+        "event_id": "ret_mandate_challenge",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 151
+      },
+      {
+        "event_id": "ret_reserve_audit",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 153
+      },
+      {
+        "event_id": "ret_scientific_credit",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 155
+      },
+      {
+        "event_id": "ret_mandate_challenge",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 160
+      },
+      {
+        "event_id": "ret_reserve_audit",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 162
+      },
+      {
+        "event_id": "ret_ai_safety_debt",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 164
+      },
+      {
+        "event_id": "evt_act03_mandate",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 173
+      },
+      {
+        "event_id": "evt_act03_mandate",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 176
+      },
+      {
+        "event_id": "evt_act03_mandate",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 179
+      },
+      {
+        "event_id": "evt_act03_mandate",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 182
+      },
+      {
+        "event_id": "ret_mandate_challenge",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 187
+      },
+      {
+        "event_id": "ret_cohesion_debt",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 189
+      },
+      {
+        "event_id": "ret_customs_echo",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 200
+      },
+      {
+        "event_id": "ret_coalition_demand",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 206
+      },
+      {
+        "event_id": "ret_coalition_demand",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 225
+      },
+      {
+        "event_id": "ret_mandate_challenge",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 244
+      },
+      {
+        "event_id": "evt_act06_resolution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 257
+      },
+      {
+        "event_id": "evt_act06_resolution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 259
+      },
+      {
+        "event_id": "ret_incident_memory",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 262
+      },
+      {
+        "event_id": "evt_act06_resolution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 262
+      },
+      {
+        "event_id": "ret_incident_memory",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 266
+      },
+      {
+        "event_id": "evt_act06_resolution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 266
+      },
+      {
+        "event_id": "evt_act06_resolution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 269
+      },
+      {
+        "event_id": "ret_incident_memory",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 284
+      },
+      {
+        "event_id": "ret_ai_safety_debt",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 293
+      },
+      {
+        "event_id": "ret_coalition_demand",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 300
+      },
+      {
+        "event_id": "evt_act08_contribution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 318
+      },
+      {
+        "event_id": "evt_act08_contribution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 322
+      },
+      {
+        "event_id": "evt_act08_contribution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 325
+      },
+      {
+        "event_id": "evt_act08_contribution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 328
+      },
+      {
+        "event_id": "ret_customs_echo",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 474
+      },
+      {
+        "event_id": "ret_ai_safety_debt",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 513
+      },
+      {
+        "event_id": "evt_act06_resolution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 525
+      },
+      {
+        "event_id": "evt_act06_resolution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 529
+      },
+      {
+        "event_id": "evt_act06_resolution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 532
+      },
+      {
+        "event_id": "evt_act06_resolution",
+        "file": "Scripts/Core/EventCatalog.cs",
+        "line": 535
+      }
+    ],
+    "game_routes": {
+      "core_choice_literals": [],
+      "diplomacy_choice_ids": [
+        "negotiate",
+        "trade_off",
+        "trade_on"
+      ],
+      "economic_choice_literals": [
+        "space"
+      ],
+      "route_action_ids": [
+        "diplomacy",
+        "economy",
+        "event_closed",
+        "honors",
+        "intelligence",
+        "international",
+        "map",
+        "military",
+        "orbital",
+        "research",
+        "space",
+        "speed_1",
+        "speed_2",
+        "speed_3",
+        "start",
+        "title"
+      ],
+      "space_choice_ids": [
+        "launch",
+        "space"
+      ]
+    },
+    "supported_countries": [
+      "BRA",
+      "CHN",
+      "DEU",
+      "FRA",
+      "IND",
+      "JPN",
+      "RUS",
+      "USA"
+    ]
+  },
+  "marker": "REFERENCE_NOT_UNITY",
+  "mode": "STATIC_SOURCE_ANALYSIS",
+  "resource_checks": [
+    {
+      "exists": false,
+      "file": "Editor/QaBuild.cs",
+      "kind": "static",
+      "line": 443,
+      "matches": [],
+      "prefix_matches": [],
+      "resource": "TMP Settings"
+    },
+    {
+      "exists": null,
+      "file": "Scripts/Effects/ConflictEffectAssets.cs",
+      "kind": "dynamic_prefix",
+      "line": 46,
+      "matches": [],
+      "prefix_matches": [
+        "Effects/explosion_00.png",
+        "Effects/explosion_01.png",
+        "Effects/explosion_02.png",
+        "Effects/explosion_03.png",
+        "Effects/explosion_04.png",
+        "Effects/explosion_05.png",
+        "Effects/explosion_06.png",
+        "Effects/explosion_07.png",
+        "Effects/explosion_08.png",
+        "Effects/explosion_09.png"
+      ],
+      "resource": "Effects/explosion_"
+    },
+    {
+      "exists": null,
+      "file": "Scripts/Effects/ConflictEffectAssets.cs",
+      "kind": "dynamic_prefix",
+      "line": 72,
+      "matches": [],
+      "prefix_matches": [
+        "Units/jet.png",
+        "Units/missile.png",
+        "Units/ship.png",
+        "Units/tank.png"
+      ],
+      "resource": "Units"
+    },
+    {
+      "exists": false,
+      "file": "Scripts/Effects/ConflictEffectsController.cs",
+      "kind": "static",
+      "line": 84,
+      "matches": [],
+      "prefix_matches": [],
+      "resource": "Materials/EffectsLine"
+    },
+    {
+      "exists": true,
+      "file": "Scripts/GameApp.cs",
+      "kind": "static",
+      "line": 113,
+      "matches": [
+        "Data/world-map.json"
+      ],
+      "prefix_matches": [],
+      "resource": "Data/world-map"
+    },
+    {
+      "exists": true,
+      "file": "Scripts/GameApp.cs",
+      "kind": "static",
+      "line": 114,
+      "matches": [
+        "World/earth-day.jpg"
+      ],
+      "prefix_matches": [],
+      "resource": "World/earth-day"
+    },
+    {
+      "exists": true,
+      "file": "Scripts/GameApp.cs",
+      "kind": "static",
+      "line": 115,
+      "matches": [
+        "World/earth-night.jpg"
+      ],
+      "prefix_matches": [],
+      "resource": "World/earth-night"
+    },
+    {
+      "exists": null,
+      "file": "Scripts/Map/WorldMapController.cs",
+      "kind": "dynamic_prefix",
+      "line": 571,
+      "matches": [],
+      "prefix_matches": [],
+      "resource": "Materials"
+    },
+    {
+      "exists": true,
+      "file": "Scripts/SpacePresentation/LunarPresentationController.cs",
+      "kind": "static",
+      "line": 105,
+      "matches": [
+        "World/earth-night.jpg"
+      ],
+      "prefix_matches": [],
+      "resource": "World/earth-night"
+    },
+    {
+      "exists": false,
+      "file": "Scripts/UI/PrototypeUI.cs",
+      "kind": "static",
+      "line": 92,
+      "matches": [],
+      "prefix_matches": [],
+      "resource": "Fonts/Manrope"
+    }
+  ],
+  "status": "FAIL",
+  "summary": {
+    "api_members_checked": 18,
+    "coalition_ids": 6,
+    "core_choice_ids": 85,
+    "cs_files": 73,
+    "dto_member_usages_checked": 68,
+    "economic_action_ids": 5,
+    "event_definitions": 27,
+    "failures": 3,
+    "lines": 27563,
+    "resources_checked": 10,
+    "self_tests_declared": 23,
+    "warnings": 0
+  }
+}

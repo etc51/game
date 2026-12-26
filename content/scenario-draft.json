@@ -2123,7 +2123,8 @@
         3
       ],
       "event_pool": [
-        "evt_onboarding_vector"
+        "evt_onboarding_vector",
+        "evt_onboarding_program"
       ],
       "fallback_event_id": "evt_onboarding_vector",
       "entry_effects": [],
@@ -2275,7 +2276,7 @@
       },
       "decision_count": {
         "min": 2,
-        "max": 2
+        "max": 4
       },
       "months": [
         16,
@@ -2284,6 +2285,7 @@
       ],
       "event_pool": [
         "evt_gray_strait_incident",
+        "evt_gray_strait_resolution",
         "ret_cohesion_debt",
         "ret_coalition_demand"
       ],
@@ -8106,7 +8108,7 @@
           },
           "preview": {
             "summary": {
-              "ru-RU": "Исследования +3; готовность +1; установлен научный приоритет."
+              "ru-RU": "Исследования +3; готовность +12; установлен научный приоритет."
             },
             "risk_text": {
               "ru-RU": "Все диапазоны видны заранее; отложенное последствие фиксируется в журнале."
@@ -8128,7 +8130,7 @@
                   "kind": "variable",
                   "target": "run.lunar_readiness",
                   "operation": "add",
-                  "value": 1,
+                  "value": 12,
                   "clamp": true
                 },
                 {
@@ -8144,6 +8146,223 @@
           ],
           "tags": [
             "onboarding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evt_onboarding_program",
+      "act_id": "act_01_vector",
+      "title": {
+        "ru-RU": "Вектор: программа первого этапа"
+      },
+      "body": {
+        "ru-RU": "Альтернативная история: После выбора приоритета штаб должен закрепить курс конкретной программой. Можно сохранить резерв, подготовить научную базу или усилить производственный контур."
+      },
+      "alternate_history": true,
+      "trigger": {
+        "on": "choice_resolved",
+        "act_id": "act_01_vector",
+        "source_event_id": "evt_onboarding_vector",
+        "when": {
+          "kind": "compare",
+          "left": {
+            "value": 1
+          },
+          "operator": "==",
+          "right": {
+            "value": 1
+          }
+        }
+      },
+      "weight": 90,
+      "once": true,
+      "tags": [
+        "onboarding",
+        "common"
+      ],
+      "choices": [
+        {
+          "id": "onboarding_program_reserve",
+          "text": {
+            "ru-RU": "Сохранить резерв и укрепить согласие"
+          },
+          "available_when": {
+            "kind": "compare",
+            "left": {
+              "path": "country.treasury"
+            },
+            "operator": ">=",
+            "right": {
+              "value": 0
+            }
+          },
+          "preview": {
+            "summary": {
+              "ru-RU": "Согласие +2; бюджет сохраняется; дополнительной лунной готовности нет."
+            },
+            "risk_text": {
+              "ru-RU": "Безопасный курс не добавляет готовность и не гарантирует успешный запуск."
+            }
+          },
+          "outcomes": [
+            {
+              "id": "onboarding_program_reserve_result",
+              "weight": 1,
+              "effects": [
+                {
+                  "kind": "variable",
+                  "target": "country.cohesion",
+                  "operation": "add",
+                  "value": 2,
+                  "clamp": true
+                },
+                {
+                  "kind": "flag",
+                  "path": "flags.program_reserve",
+                  "operation": "set"
+                }
+              ],
+              "result_text": {
+                "ru-RU": "Резерв сохранён. Программа первого этапа ограничена мерами внутренней устойчивости."
+              }
+            }
+          ],
+          "tags": [
+            "onboarding",
+            "stability"
+          ]
+        },
+        {
+          "id": "onboarding_program_science",
+          "text": {
+            "ru-RU": "Подготовить научную базу миссии"
+          },
+          "available_when": {
+            "kind": "compare",
+            "left": {
+              "path": "country.treasury"
+            },
+            "operator": ">=",
+            "right": {
+              "value": 4
+            }
+          },
+          "preview": {
+            "summary": {
+              "ru-RU": "Исследования +3; готовность +12; бюджет −4."
+            },
+            "risk_text": {
+              "ru-RU": "Расход применяется сразу; дальнейшие решения и страновые цели по-прежнему определяют финал."
+            }
+          },
+          "outcomes": [
+            {
+              "id": "onboarding_program_science_result",
+              "weight": 1,
+              "effects": [
+                {
+                  "kind": "variable",
+                  "target": "country.research",
+                  "operation": "add",
+                  "value": 3,
+                  "clamp": true
+                },
+                {
+                  "kind": "variable",
+                  "target": "run.lunar_readiness",
+                  "operation": "add",
+                  "value": 12,
+                  "clamp": true
+                },
+                {
+                  "kind": "variable",
+                  "target": "country.treasury",
+                  "operation": "add",
+                  "value": -4,
+                  "clamp": true
+                },
+                {
+                  "kind": "flag",
+                  "path": "flags.program_science",
+                  "operation": "set"
+                }
+              ],
+              "result_text": {
+                "ru-RU": "Научная база сформирована. Полученная готовность учитывается до выбора лунной архитектуры."
+              }
+            }
+          ],
+          "tags": [
+            "onboarding",
+            "research",
+            "space"
+          ]
+        },
+        {
+          "id": "onboarding_program_industry",
+          "text": {
+            "ru-RU": "Подготовить производственный контур"
+          },
+          "available_when": {
+            "kind": "compare",
+            "left": {
+              "path": "country.treasury"
+            },
+            "operator": ">=",
+            "right": {
+              "value": 3
+            }
+          },
+          "preview": {
+            "summary": {
+              "ru-RU": "Производство +3; готовность +6; бюджет −3."
+            },
+            "risk_text": {
+              "ru-RU": "Производственный вклад не заменяет исследования, коалицию и выполнение страновых целей."
+            }
+          },
+          "outcomes": [
+            {
+              "id": "onboarding_program_industry_result",
+              "weight": 1,
+              "effects": [
+                {
+                  "kind": "variable",
+                  "target": "country.industry",
+                  "operation": "add",
+                  "value": 3,
+                  "clamp": true
+                },
+                {
+                  "kind": "variable",
+                  "target": "run.lunar_readiness",
+                  "operation": "add",
+                  "value": 6,
+                  "clamp": true
+                },
+                {
+                  "kind": "variable",
+                  "target": "country.treasury",
+                  "operation": "add",
+                  "value": -3,
+                  "clamp": true
+                },
+                {
+                  "kind": "flag",
+                  "path": "flags.program_industry",
+                  "operation": "set"
+                }
+              ],
+              "result_text": {
+                "ru-RU": "Производственный контур подготовлен. Его вклад учитывается до лунного запуска."
+              }
+            }
+          ],
+          "tags": [
+            "onboarding",
+            "industry",
+            "space"
           ]
         }
       ]
@@ -8265,7 +8484,7 @@
           },
           "preview": {
             "summary": {
-              "ru-RU": "Согласие +5; исследования +5; влияние −3; торговое эхо в акте 5."
+              "ru-RU": "Согласие +5; исследования +5; готовность +12; влияние −3; торговое эхо в акте 5."
             },
             "risk_text": {
               "ru-RU": "Все диапазоны видны заранее; отложенное последствие фиксируется в журнале."
@@ -8288,6 +8507,13 @@
                   "target": "country.research",
                   "operation": "add",
                   "value": 5,
+                  "clamp": true
+                },
+                {
+                  "kind": "variable",
+                  "target": "run.lunar_readiness",
+                  "operation": "add",
+                  "value": 12,
                   "clamp": true
                 },
                 {
@@ -8334,7 +8560,7 @@
           },
           "preview": {
             "summary": {
-              "ru-RU": "Влияние +5; исследования +5; согласие −5; долг согласия в акте 6."
+              "ru-RU": "Влияние +5; исследования +5; готовность +12; согласие −5; долг согласия в акте 6."
             },
             "risk_text": {
               "ru-RU": "Все диапазоны видны заранее; отложенное последствие фиксируется в журнале."
@@ -8357,6 +8583,13 @@
                   "target": "country.research",
                   "operation": "add",
                   "value": 5,
+                  "clamp": true
+                },
+                {
+                  "kind": "variable",
+                  "target": "run.lunar_readiness",
+                  "operation": "add",
+                  "value": 12,
                   "clamp": true
                 },
                 {
@@ -8441,19 +8674,147 @@
                 "kind": "any",
                 "conditions": [
                   {
-                    "kind": "flag",
-                    "path": "flags.trade_compact",
-                    "equals": true
+                    "kind": "all",
+                    "conditions": [
+                      {
+                        "kind": "country",
+                        "operator": "in",
+                        "countries": ["RUS", "CHN", "IND", "BRA"]
+                      },
+                      {
+                        "kind": "any",
+                        "conditions": [
+                          {
+                            "kind": "flag",
+                            "path": "flags.trade_diversification",
+                            "equals": true
+                          },
+                          {
+                            "kind": "flag",
+                            "path": "flags.alternative_certification",
+                            "equals": true
+                          }
+                        ]
+                      }
+                    ]
                   },
                   {
-                    "kind": "compare",
-                    "left": {
-                      "path": "country.influence"
-                    },
-                    "operator": ">=",
-                    "right": {
-                      "value": 65
-                    }
+                    "kind": "all",
+                    "conditions": [
+                      {
+                        "kind": "country",
+                        "operator": "in",
+                        "countries": ["USA", "DEU", "FRA", "JPN"]
+                      },
+                      {
+                        "kind": "any",
+                        "conditions": [
+                          {
+                            "kind": "flag",
+                            "path": "flags.trade_compact",
+                            "equals": true
+                          },
+                          {
+                            "kind": "compare",
+                            "left": {
+                              "path": "country.influence"
+                            },
+                            "operator": ">=",
+                            "right": {
+                              "value": 65
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "all",
+                    "conditions": [
+                      {
+                        "kind": "country",
+                        "operator": "in",
+                        "countries": ["USA", "IND", "JPN"]
+                      },
+                      {
+                        "kind": "compare",
+                        "left": {
+                          "path": "country.research"
+                        },
+                        "operator": ">=",
+                        "right": {
+                          "value": 60
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "all",
+                    "conditions": [
+                      {
+                        "kind": "country",
+                        "operator": "in",
+                        "countries": ["FRA", "IND"]
+                      },
+                      {
+                        "kind": "compare",
+                        "left": {
+                          "path": "country.legitimacy"
+                        },
+                        "operator": ">=",
+                        "right": {
+                          "value": 50
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "all",
+                    "conditions": [
+                      {
+                        "kind": "country",
+                        "operator": "in",
+                        "countries": ["DEU", "FRA"]
+                      },
+                      {
+                        "kind": "not",
+                        "condition": {
+                          "kind": "flag",
+                          "path": "flags.trade_retaliation",
+                          "equals": true
+                        }
+                      },
+                      {
+                        "kind": "relation",
+                        "country_a": "DEU",
+                        "country_b": "FRA",
+                        "operator": ">=",
+                        "value": 20
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "all",
+                    "conditions": [
+                      {
+                        "kind": "country",
+                        "operator": "in",
+                        "countries": ["RUS", "IND", "BRA"]
+                      },
+                      {
+                        "kind": "not",
+                        "condition": {
+                          "kind": "flag",
+                          "path": "flags.dependent_partner",
+                          "equals": true
+                        }
+                      },
+                      {
+                        "kind": "flag",
+                        "path": "flags.trade_compact",
+                        "equals": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -8461,7 +8822,7 @@
           },
           "preview": {
             "summary": {
-              "ru-RU": "Влияние +6; бюджет −6; требование коалиции в акте 6."
+              "ru-RU": "Влияние +6; бюджет −6; требование коалиции в акте 6. Доступно только при выполнимом формировании."
             },
             "risk_text": {
               "ru-RU": "Все диапазоны видны заранее; отложенное последствие фиксируется в журнале."
@@ -8923,6 +9284,203 @@
           ],
           "tags": [
             "incident",
+            "escalation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evt_gray_strait_resolution",
+      "act_id": "act_06_incident",
+      "title": {
+        "ru-RU": "Серый пролив: формула завершения"
+      },
+      "body": {
+        "ru-RU": "Альтернативная история: Первое решение ограничило инцидент. Теперь стороны должны зафиксировать, как именно завершится спор и какой прецедент останется для следующего акта."
+      },
+      "alternate_history": true,
+      "trigger": {
+        "on": "choice_resolved",
+        "act_id": "act_06_incident",
+        "source_event_id": "evt_gray_strait_incident",
+        "when": {
+          "kind": "compare",
+          "left": {
+            "value": 1
+          },
+          "operator": "==",
+          "right": {
+            "value": 1
+          }
+        }
+      },
+      "weight": 90,
+      "once": true,
+      "tags": [
+        "incident",
+        "resolution",
+        "common"
+      ],
+      "choices": [
+        {
+          "id": "incident_resolution_shared",
+          "text": {
+            "ru-RU": "Признать технический сбой и открыть данные"
+          },
+          "available_when": {
+            "kind": "flag",
+            "path": "flags.incident_deescalated",
+            "equals": true
+          },
+          "preview": {
+            "summary": {
+              "ru-RU": "Согласие +2; влияние +2; совместное расследование закреплено; память инцидента в акте 7."
+            },
+            "risk_text": {
+              "ru-RU": "Формула завершения не отменяет ранее выбранный курс и его отложенные последствия."
+            }
+          },
+          "outcomes": [
+            {
+              "id": "incident_resolution_shared_result",
+              "weight": 1,
+              "effects": [
+                {
+                  "kind": "variable",
+                  "target": "country.cohesion",
+                  "operation": "add",
+                  "value": 2,
+                  "clamp": true
+                },
+                {
+                  "kind": "variable",
+                  "target": "country.influence",
+                  "operation": "add",
+                  "value": 2,
+                  "clamp": true
+                },
+                {
+                  "kind": "schedule",
+                  "event_id": "ret_incident_memory",
+                  "delay_acts": 1
+                }
+              ],
+              "result_text": {
+                "ru-RU": "Стороны признали технический сбой и сохранили совместное расследование."
+              }
+            }
+          ],
+          "tags": [
+            "incident",
+            "resolution",
+            "deescalation"
+          ]
+        },
+        {
+          "id": "incident_resolution_frozen",
+          "text": {
+            "ru-RU": "Заморозить спор внутри зоны разведения"
+          },
+          "available_when": {
+            "kind": "flag",
+            "path": "flags.incident_frozen",
+            "equals": true
+          },
+          "preview": {
+            "summary": {
+              "ru-RU": "Сдерживание +2; напряжение −2; заморозка закреплена; память инцидента в акте 7."
+            },
+            "risk_text": {
+              "ru-RU": "Заморозка сохраняет неопределённость и возвращает последствия инцидента в акте 7."
+            }
+          },
+          "outcomes": [
+            {
+              "id": "incident_resolution_frozen_result",
+              "weight": 1,
+              "effects": [
+                {
+                  "kind": "variable",
+                  "target": "country.defense",
+                  "operation": "add",
+                  "value": 2,
+                  "clamp": true
+                },
+                {
+                  "kind": "variable",
+                  "target": "run.global_tension",
+                  "operation": "add",
+                  "value": -2,
+                  "clamp": true
+                },
+                {
+                  "kind": "schedule",
+                  "event_id": "ret_incident_memory",
+                  "delay_acts": 1
+                }
+              ],
+              "result_text": {
+                "ru-RU": "Спор заморожен в согласованной зоне разведения; окончательное разрешение отложено."
+              }
+            }
+          ],
+          "tags": [
+            "incident",
+            "resolution",
+            "frozen"
+          ]
+        },
+        {
+          "id": "incident_resolution_control",
+          "text": {
+            "ru-RU": "Закрепить односторонний контроль коридора"
+          },
+          "available_when": {
+            "kind": "flag",
+            "path": "flags.incident_escalated",
+            "equals": true
+          },
+          "preview": {
+            "summary": {
+              "ru-RU": "Сдерживание +2; влияние −2; односторонний контроль закреплён; память инцидента в акте 7."
+            },
+            "risk_text": {
+              "ru-RU": "Эскалация и её дипломатические издержки сохраняются после формального завершения инцидента."
+            }
+          },
+          "outcomes": [
+            {
+              "id": "incident_resolution_control_result",
+              "weight": 1,
+              "effects": [
+                {
+                  "kind": "variable",
+                  "target": "country.defense",
+                  "operation": "add",
+                  "value": 2,
+                  "clamp": true
+                },
+                {
+                  "kind": "variable",
+                  "target": "country.influence",
+                  "operation": "add",
+                  "value": -2,
+                  "clamp": true
+                },
+                {
+                  "kind": "schedule",
+                  "event_id": "ret_incident_memory",
+                  "delay_acts": 1
+                }
+              ],
+              "result_text": {
+                "ru-RU": "Коридор остался под односторонним контролем; дипломатические последствия не сняты."
+              }
+            }
+          ],
+          "tags": [
+            "incident",
+            "resolution",
             "escalation"
           ]
         }
@@ -12322,7 +12880,7 @@
           },
           "preview": {
             "summary": {
-              "ru-RU": "Исследования −6; готовность +6; долг снят, безопасность подтверждена."
+              "ru-RU": "Исследования −6; готовность +18; долг снят, безопасность подтверждена."
             },
             "risk_text": {
               "ru-RU": "Все диапазоны видны заранее; отложенное последствие фиксируется в журнале."
@@ -12344,7 +12902,7 @@
                   "kind": "variable",
                   "target": "run.lunar_readiness",
                   "operation": "add",
-                  "value": 6,
+                  "value": 18,
                   "clamp": true
                 },
                 {
@@ -13260,7 +13818,7 @@
           "kind": "variable",
           "target": "run.lunar_readiness",
           "operation": "add",
-          "value": 4,
+          "value": 8,
           "clamp": true
         },
         {
@@ -13507,7 +14065,7 @@
           "kind": "variable",
           "target": "run.lunar_readiness",
           "operation": "add",
-          "value": 4,
+          "value": 8,
           "clamp": true
         }
       ],
@@ -14099,8 +14657,8 @@
   ],
   "content_budget": {
     "min_decisions_per_run": 12,
-    "max_decisions_per_run": 16,
-    "scene_templates": 45,
+    "max_decisions_per_run": 19,
+    "scene_templates": 47,
     "country_event_templates": 32,
     "returning_event_templates": 8,
     "victory_ending_ids": [

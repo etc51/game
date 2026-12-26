@@ -1,0 +1,711 @@
+{
+  "schemaVersion": 1,
+  "generatedUtc": "2026-12-26T21:09:21.041058+00:00",
+  "scope": "Standalone C# compile and self-tests; no Unity Editor, player or rendering",
+  "root": "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game",
+  "compiler": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe",
+  "pythonRunner": "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\run_module_standalone.py",
+  "unityExecution": {
+    "editorStarted": false,
+    "playerStarted": false,
+    "renderingUsed": false
+  },
+  "honorsJson": {
+    "apiUsedByTests": "UnityEngine.JsonUtility",
+    "implementation": "Standalone shim backed by DataContractJsonSerializer",
+    "stubPath": "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\JsonUtilityStub.cs",
+    "outsideAssets": true,
+    "isUnityJsonUtility": false,
+    "roundTripCoverage": "Public fields, nested DTOs, ordered lists, null, Unicode, exact re-serialization, plus Honors DeterminismAndJsonRoundTrip",
+    "limitations": [
+      "Not a Unity runtime and not evidence of Unity Editor/player compatibility",
+      "prettyPrint is accepted but formatting is DataContractJsonSerializer formatting",
+      "Only the DTO subset used by these tests is covered; no general Unity serialization semantics are claimed"
+    ]
+  },
+  "method": "Each module's actual RunAll is invoked. Public/private test methods are then rerun independently for complete counts and exception stack traces; this diagnostic rerun does not replace RunAll.",
+  "modules": [
+    {
+      "name": "Difficulty",
+      "sourceFiles": [
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyCatalog.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyDefinition.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyId.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyModifiers.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\Difficulty\\DifficultySelfTests.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\DifficultyProgram.cs"
+      ],
+      "sourceHashesBefore": {
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyCatalog.cs": "3490a6dd5edb7f52776a604d30173658b67fe38b69ee392f7e555f1d179f2ce1",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyDefinition.cs": "2e52ef8814de71878fc456b2039881f58ded53ba770526914886e8964547aee9",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyId.cs": "1c51306df7941239b2a7a68c22072a1144e826103241902b9fa0fc713ba424ec",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyModifiers.cs": "4dc6f598d9c8b3058456db519f4aa8e8876c007756eec78585336003d79f9bf1",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\Difficulty\\DifficultySelfTests.cs": "6e641f791311bca31222e08cb38928ce98d545dfcfa6dc3f440b9e247b9b83c8",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs": "f92064ca0e0c5583e8ae758b3499ac93908e5a46de23aeec438772b8d7f837c7",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\DifficultyProgram.cs": "3074f148efafb13cb7ef9440e143d8689bc84035869e9edfa6480bb756f3e654"
+      },
+      "executable": "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\DifficultySelfTests.exe",
+      "rawResult": "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\DifficultyResult.json",
+      "compile": {
+        "command": [
+          "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe",
+          "/nologo",
+          "/target:exe",
+          "/debug+",
+          "/out:C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\DifficultySelfTests.exe",
+          "/reference:C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\System.Runtime.Serialization.dll",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyCatalog.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyDefinition.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyId.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyModifiers.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\Difficulty\\DifficultySelfTests.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\DifficultyProgram.cs"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "durationMs": 193.895
+      },
+      "run": {
+        "command": [
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\DifficultySelfTests.exe",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\DifficultyResult.json"
+        ],
+        "returncode": 0,
+        "stdout": "Difficulty: RunAllCompleted=True, RunAllFailed=0, Diagnostic=10/10, DiagnosticFailed=0\n",
+        "stderr": "",
+        "durationMs": 228.753
+      },
+      "results": {
+        "ContractProbe": null,
+        "DiagnosticFailed": 0,
+        "DiagnosticPassed": 10,
+        "DiagnosticTests": [
+          {
+            "ExceptionType": null,
+            "Id": "CatalogContainsThreeImmutableDefinitions",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "NormalMatchesBaseline",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "CountryStartingProfilesKeepTheirDistances",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "TwentyFourMonthEconomyIsOrdered",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "EasyDoesNotGuaranteeLunarSuccess",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "HardRetainsFeasibleLunarAccess",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "AiPaceAndQualityAreOrdered",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "CrisisScalingIsOrderedAndBounded",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "HintsRemainSupplemental",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "InvalidArgumentsAreRejected",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          }
+        ],
+        "DiagnosticTotal": 10,
+        "Module": "Difficulty",
+        "RunAllCompleted": true,
+        "RunAllExceptionType": null,
+        "RunAllFailed": 0,
+        "RunAllInvoked": true,
+        "RunAllMessage": null,
+        "RunAllPassed": 10,
+        "RunAllStackTrace": null,
+        "RunAllTests": [],
+        "RunAllTotal": 10
+      },
+      "sourceHashesAfter": {
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyCatalog.cs": "3490a6dd5edb7f52776a604d30173658b67fe38b69ee392f7e555f1d179f2ce1",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyDefinition.cs": "2e52ef8814de71878fc456b2039881f58ded53ba770526914886e8964547aee9",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyId.cs": "1c51306df7941239b2a7a68c22072a1144e826103241902b9fa0fc713ba424ec",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Difficulty\\DifficultyModifiers.cs": "4dc6f598d9c8b3058456db519f4aa8e8876c007756eec78585336003d79f9bf1",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\Difficulty\\DifficultySelfTests.cs": "6e641f791311bca31222e08cb38928ce98d545dfcfa6dc3f440b9e247b9b83c8",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs": "f92064ca0e0c5583e8ae758b3499ac93908e5a46de23aeec438772b8d7f837c7",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\DifficultyProgram.cs": "3074f148efafb13cb7ef9440e143d8689bc84035869e9edfa6480bb756f3e654"
+      },
+      "sourceFilesUnchanged": true
+    },
+    {
+      "name": "International",
+      "sourceFiles": [
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalCatalog.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Actions.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Diplomacy.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Legal.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Month.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalLegalRules.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalState.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalStateHash.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\International\\InternationalSelfTests.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\InternationalProgram.cs"
+      ],
+      "sourceHashesBefore": {
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalCatalog.cs": "54b358001e056744bc77071b348cc9d7b5107f8879431043575d06b2756f5f54",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Actions.cs": "7f6ff2102a94d72c7f2ec4574c21f480b4bde211505b724d84832a7b286ee134",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.cs": "888841a3bec6584b111a06ab359afc593f7b5ceeba2f4f86e26c35e00779fcfe",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Diplomacy.cs": "2312ca5ada4bcb341e5b00b189d695f09505f8dee4638a63a898587675676e0d",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Legal.cs": "1ae13d9c0d200656234a74e74a6204c0afc5fa9935dd7ad81fb4a8c8162c7430",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Month.cs": "5d6c7b2e77c8de996629dd4dbed1955fa1fc55357feee4cfbb63f4dbec1ff910",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalLegalRules.cs": "7106451831e6e5a4c3ea9b02749ffcc805facb615f9289d38c0d984484a23d2f",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalState.cs": "0b734d1a154a4e0edd92091e02dd872519af4791a0e7a86558b2c3274fb407c6",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalStateHash.cs": "4702b6b84073dcee0cd6cf9af84ac6043cce8e1e7c88202b14e2f1add81afdea",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\International\\InternationalSelfTests.cs": "cb5d195cd2ab462ea0ddaa86ef8a4212367fe51aaa1cc741dfe4c5688a7dbae3",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs": "f92064ca0e0c5583e8ae758b3499ac93908e5a46de23aeec438772b8d7f837c7",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\InternationalProgram.cs": "59cb0235033769c95a5af20ab291eac03a83b7d7e27520ffac267300c671e021"
+      },
+      "executable": "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\InternationalSelfTests.exe",
+      "rawResult": "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\InternationalResult.json",
+      "compile": {
+        "command": [
+          "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe",
+          "/nologo",
+          "/target:exe",
+          "/debug+",
+          "/out:C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\InternationalSelfTests.exe",
+          "/reference:C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\System.Runtime.Serialization.dll",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalCatalog.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Actions.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Diplomacy.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Legal.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Month.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalLegalRules.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalState.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalStateHash.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\International\\InternationalSelfTests.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\InternationalProgram.cs"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "durationMs": 189.946
+      },
+      "run": {
+        "command": [
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\InternationalSelfTests.exe",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\InternationalResult.json"
+        ],
+        "returncode": 0,
+        "stdout": "International: RunAllCompleted=True, RunAllFailed=0, Diagnostic=17/17, DiagnosticFailed=0\n",
+        "stderr": "",
+        "durationMs": 1219.659
+      },
+      "results": {
+        "ContractProbe": null,
+        "DiagnosticFailed": 0,
+        "DiagnosticPassed": 17,
+        "DiagnosticTests": [
+          {
+            "ExceptionType": null,
+            "Id": "T01_ICC_NO_LINK_NON_PARTY / T01",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T02_ICC_TERRITORIAL_LINK_NON_PARTY_NATIONAL / T02",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T03_ICC_AD_HOC_SCOPE / T03",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T04_UNSC_REFERRAL_ADOPTED_AND_VETOED / T04",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T05_UNGA_NOT_UNSC_OR_COURT / T05",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T06_ICC_ICJ_SEPARATION / T06",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T07_ICJ_NO_CONSENT / T07",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T08_DETERMINISTIC_SURRENDER_AFTER_LOAD / T08",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T09_EMPTY_ORGAN_NO_QUORUM / T09",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T10_EMPTY_COALITION_SANCTIONS / T10",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T11_SAVE_ROUND_TRIP_ALL_PHASES / T11",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T12_NO_SOFT_LOCK_24_MONTHS / T12",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T13_ZERO_AP_MANDATORY_RESPONSE / T13",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T14_ROUTE_REQUESTED_STATE_ONLY / T14",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T15_POSTPONEMENT_NEITHER_SURRENDER_NOR_FINAL_REFUSAL / T15",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "A01_IDEMPOTENCY_AND_REVISION / A01",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "A02_NULL_SAFE_LOAD_AND_CATALOG / A02",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          }
+        ],
+        "DiagnosticTotal": 17,
+        "Module": "International",
+        "RunAllCompleted": true,
+        "RunAllExceptionType": null,
+        "RunAllFailed": 0,
+        "RunAllInvoked": true,
+        "RunAllMessage": null,
+        "RunAllPassed": 17,
+        "RunAllStackTrace": null,
+        "RunAllTests": [
+          {
+            "ExceptionType": null,
+            "Id": "T01_ICC_NO_LINK_NON_PARTY",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T02_ICC_TERRITORIAL_LINK_NON_PARTY_NATIONAL",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T03_ICC_AD_HOC_SCOPE",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T04_UNSC_REFERRAL_ADOPTED_AND_VETOED",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T05_UNGA_NOT_UNSC_OR_COURT",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T06_ICC_ICJ_SEPARATION",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T07_ICJ_NO_CONSENT",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T08_DETERMINISTIC_SURRENDER_AFTER_LOAD",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T09_EMPTY_ORGAN_NO_QUORUM",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T10_EMPTY_COALITION_SANCTIONS",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T11_SAVE_ROUND_TRIP_ALL_PHASES",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T12_NO_SOFT_LOCK_24_MONTHS",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T13_ZERO_AP_MANDATORY_RESPONSE",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T14_ROUTE_REQUESTED_STATE_ONLY",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "T15_POSTPONEMENT_NEITHER_SURRENDER_NOR_FINAL_REFUSAL",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "A01_IDEMPOTENCY_AND_REVISION",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "A02_NULL_SAFE_LOAD_AND_CATALOG",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          }
+        ],
+        "RunAllTotal": 17
+      },
+      "sourceHashesAfter": {
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalCatalog.cs": "54b358001e056744bc77071b348cc9d7b5107f8879431043575d06b2756f5f54",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Actions.cs": "7f6ff2102a94d72c7f2ec4574c21f480b4bde211505b724d84832a7b286ee134",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.cs": "888841a3bec6584b111a06ab359afc593f7b5ceeba2f4f86e26c35e00779fcfe",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Diplomacy.cs": "2312ca5ada4bcb341e5b00b189d695f09505f8dee4638a63a898587675676e0d",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Legal.cs": "1ae13d9c0d200656234a74e74a6204c0afc5fa9935dd7ad81fb4a8c8162c7430",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalEngine.Month.cs": "5d6c7b2e77c8de996629dd4dbed1955fa1fc55357feee4cfbb63f4dbec1ff910",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalLegalRules.cs": "7106451831e6e5a4c3ea9b02749ffcc805facb615f9289d38c0d984484a23d2f",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalState.cs": "0b734d1a154a4e0edd92091e02dd872519af4791a0e7a86558b2c3274fb407c6",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\International\\InternationalStateHash.cs": "4702b6b84073dcee0cd6cf9af84ac6043cce8e1e7c88202b14e2f1add81afdea",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\International\\InternationalSelfTests.cs": "cb5d195cd2ab462ea0ddaa86ef8a4212367fe51aaa1cc741dfe4c5688a7dbae3",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs": "f92064ca0e0c5583e8ae758b3499ac93908e5a46de23aeec438772b8d7f837c7",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\InternationalProgram.cs": "59cb0235033769c95a5af20ab291eac03a83b7d7e27520ffac267300c671e021"
+      },
+      "sourceFilesUnchanged": true
+    },
+    {
+      "name": "Honors",
+      "sourceFiles": [
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HeroicActContent.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsCatalog.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsDTO.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsEngine.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\Honors\\HonorsSelfTests.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\JsonUtilityStub.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\HonorsProgram.cs"
+      ],
+      "sourceHashesBefore": {
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HeroicActContent.cs": "30d06c2e9b2a41af1a06cc719510a6dbfbf21c2e6e5f7dbb4922ea56fe411322",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsCatalog.cs": "4cd10a690676f282fce021118ee2e07120ce3cec29e6fe992b679104bcdbf15e",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsDTO.cs": "a997ab3466040a100493b85147886a813f552e5ebbd2d17068d57d81c88fb51a",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsEngine.cs": "61363e3f65f5fdbb6923271e01ad24ca2c194cddc337758f22c2a465ad1fce87",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\Honors\\HonorsSelfTests.cs": "fc98f23c7cf8cfdc66c77b513dcc8a574bc32929b7655cdb0a2cb555c612c304",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\JsonUtilityStub.cs": "6eb9b9bf99af6ebdff8e2e7c1c65951e38c6bf6fe3f62c69b49f566ac9826e71",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs": "f92064ca0e0c5583e8ae758b3499ac93908e5a46de23aeec438772b8d7f837c7",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\HonorsProgram.cs": "0f3507ccf18f53b13d2c159151d9223c93ca00c5d7db5e1adc759cea5036c005"
+      },
+      "executable": "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\HonorsSelfTests.exe",
+      "rawResult": "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\HonorsResult.json",
+      "compile": {
+        "command": [
+          "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe",
+          "/nologo",
+          "/target:exe",
+          "/debug+",
+          "/out:C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\HonorsSelfTests.exe",
+          "/reference:C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\System.Runtime.Serialization.dll",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HeroicActContent.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsCatalog.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsDTO.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsEngine.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\Honors\\HonorsSelfTests.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\JsonUtilityStub.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\HonorsProgram.cs"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "durationMs": 148.446
+      },
+      "run": {
+        "command": [
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\HonorsSelfTests.exe",
+          "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\build\\HonorsResult.json"
+        ],
+        "returncode": 0,
+        "stdout": "Honors: RunAllCompleted=True, RunAllFailed=0, Diagnostic=12/12, DiagnosticFailed=0\nHonors JSON contract probe: PASS\n",
+        "stderr": "",
+        "durationMs": 549.767
+      },
+      "results": {
+        "ContractProbe": {
+          "ExceptionType": null,
+          "Id": "JSON_STUB_PUBLIC_FIELDS_NESTED_LISTS_NULL_UNICODE_ROUND_TRIP",
+          "Message": "OK",
+          "Passed": true,
+          "StackTrace": null
+        },
+        "DiagnosticFailed": 0,
+        "DiagnosticPassed": 12,
+        "DiagnosticTests": [
+          {
+            "ExceptionType": null,
+            "Id": "EligibleRescueAward",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "AggressionDoesNotQualify",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "RightsViolationAndUnresolvedAllegation",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "IndependentCorroborationRequired",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "SafeDecisionsAndTerminalState",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "PosthumousAwardIsDelicateAndNeutral",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "RepeatedAwardsCannotBeFarmed",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "HighestAwardHasCampaignLimit",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "EventKindsAndLunarAwardRules",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "ConcreteResultAndFictionRequired",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "DeterminismAndJsonRoundTrip",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          },
+          {
+            "ExceptionType": null,
+            "Id": "AuthoredCampaignNominationsAreEligible",
+            "Message": "OK",
+            "Passed": true,
+            "StackTrace": null
+          }
+        ],
+        "DiagnosticTotal": 12,
+        "Module": "Honors",
+        "RunAllCompleted": true,
+        "RunAllExceptionType": null,
+        "RunAllFailed": 0,
+        "RunAllInvoked": true,
+        "RunAllMessage": null,
+        "RunAllPassed": 12,
+        "RunAllStackTrace": null,
+        "RunAllTests": [],
+        "RunAllTotal": 12
+      },
+      "sourceHashesAfter": {
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HeroicActContent.cs": "30d06c2e9b2a41af1a06cc719510a6dbfbf21c2e6e5f7dbb4922ea56fe411322",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsCatalog.cs": "4cd10a690676f282fce021118ee2e07120ce3cec29e6fe992b679104bcdbf15e",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsDTO.cs": "a997ab3466040a100493b85147886a813f552e5ebbd2d17068d57d81c88fb51a",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Scripts\\Honors\\HonorsEngine.cs": "61363e3f65f5fdbb6923271e01ad24ca2c194cddc337758f22c2a465ad1fce87",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\SovereignVector\\Assets\\Tests\\Honors\\HonorsSelfTests.cs": "fc98f23c7cf8cfdc66c77b513dcc8a574bc32929b7655cdb0a2cb555c612c304",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\JsonUtilityStub.cs": "6eb9b9bf99af6ebdff8e2e7c1c65951e38c6bf6fe3f62c69b49f566ac9826e71",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\StandaloneTestHarness.cs": "f92064ca0e0c5583e8ae758b3499ac93908e5a46de23aeec438772b8d7f837c7",
+        "C:\\Users\\HONOR\\Documents\\kimi\\Workspaces\\Парсер пульса Дмитриймих\\game\\tools\\module_standalone\\HonorsProgram.cs": "0f3507ccf18f53b13d2c159151d9223c93ca00c5d7db5e1adc759cea5036c005"
+      },
+      "sourceFilesUnchanged": true
+    }
+  ],
+  "summary": {
+    "moduleCount": 3,
+    "compileSucceeded": 3,
+    "compileFailed": 0,
+    "runAllCompleted": 3,
+    "runAllFailed": 0,
+    "diagnosticTotal": 39,
+    "diagnosticPassed": 39,
+    "diagnosticFailed": 0,
+    "allSourceFilesUnchanged": true,
+    "runAllFailures": [],
+    "failures": []
+  }
+}

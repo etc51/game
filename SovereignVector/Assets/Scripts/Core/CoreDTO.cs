@@ -276,6 +276,9 @@ namespace SovereignVector.Core
         public int SaveVersion = CurrentSaveVersion;
         public string PlayerIso3;
         public int Seed;
+        // Канонические значения: Easy, Normal, Hard. Отсутствие поля означает legacy save v1.
+        public string DifficultyId;
+        public int EmergencyReserveRemaining;
         public int RngState;
         public int Month = 1;
         public int Act = 1;

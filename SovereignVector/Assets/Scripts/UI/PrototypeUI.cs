@@ -5,6 +5,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.UI;
 
 namespace SovereignVector.UI
 {
@@ -319,7 +320,7 @@ namespace SovereignVector.UI
             }
 
             selected.enabled = true;
-            EventSystem.SetCurrentEventSystem(selected);
+            EventSystem.current = selected;
             ConfigureInputActions(inputModule);
         }
 
@@ -494,7 +495,7 @@ namespace SovereignVector.UI
             label.fontStyle = fontStyle;
             label.color = color;
             label.alignment = alignment;
-            label.enableWordWrapping = true;
+            label.textWrappingMode = TextWrappingModes.Normal;
             label.overflowMode = TextOverflowModes.Ellipsis;
             label.raycastTarget = false;
             return label;
@@ -897,9 +898,13 @@ namespace SovereignVector.UI
             AddNavigationButton(left, "MapButton", "КАРТА", "map");
             AddNavigationButton(left, "EconomyButton", "ЭКОН", "economy");
             AddNavigationButton(left, "DiplomacyButton", "ДИПЛ", "diplomacy");
+            AddNavigationButton(left, "InternationalButton", "ООН", "international");
+            AddNavigationButton(left, "IntelligenceButton", "РАЗВ", "intelligence");
             AddNavigationButton(left, "MilitaryButton", "СИЛЫ", "military");
             AddNavigationButton(left, "ResearchButton", "ИИ", "research");
+            AddNavigationButton(left, "HonorsButton", "ГЕРОИ", "honors");
             AddNavigationButton(left, "SpaceButton", "КОСМ", "space");
+            AddNavigationButton(left, "OrbitalButton", "ОРБ", "orbital");
         }
 
         private void AddNavigationButton(Transform parent, string name, string text, string actionId)
@@ -1007,7 +1012,7 @@ namespace SovereignVector.UI
                 name,
                 parent,
                 text,
-                string.IsNullOrEmpty(actionId) ? null : () => ActionChosen?.Invoke(actionId),
+                string.IsNullOrEmpty(actionId) ? (Action)null : () => ActionChosen?.Invoke(actionId),
                 ember,
                 width < 80f ? 18f : 13f);
             Anchor(button.GetComponent<RectTransform>(), new Vector2(1f, 1f), new Vector2(1f, 1f), new Vector2(right, top), new Vector2(width, height));
@@ -1130,8 +1135,9 @@ namespace SovereignVector.UI
                 string capturedId = choiceId;
                 button.onClick.AddListener(() =>
                 {
-                    ChoiceChosen?.Invoke(capturedId);
+                    // Close the old view first: handlers may synchronously open the next page or difficulty panel.
                     HideEvent();
+                    ChoiceChosen?.Invoke(capturedId);
                 });
             }
         }

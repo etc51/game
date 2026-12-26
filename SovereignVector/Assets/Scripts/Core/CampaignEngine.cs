@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using SovereignVector.Difficulty;
 
 namespace SovereignVector.Core
 {
@@ -27,7 +28,13 @@ namespace SovereignVector.Core
 
         public CampaignState StartNew(string iso3, int seed)
         {
+            return StartNew(iso3, seed, DifficultyId.Normal);
+        }
+
+        public CampaignState StartNew(string iso3, int seed, DifficultyId difficultyId)
+        {
             CountryDefinition playerDefinition = CountryCatalog.Get(iso3);
+            DifficultyDefinition difficulty = DifficultyCatalog.Get(difficultyId);
             if (playerDefinition == null)
                 throw new ArgumentException("Поддерживаются только RUS, USA, CHN, IND, DEU, FRA, BRA и JPN.", "iso3");
 
@@ -36,6 +43,8 @@ namespace SovereignVector.Core
             {
                 PlayerIso3 = playerIso3,
                 Seed = seed,
+                DifficultyId = difficulty.Id.ToString(),
+                EmergencyReserveRemaining = difficulty.Modifiers.EmergencyReserveAmount,
                 RngState = seed == 0 ? unchecked((int)0x6D2B79F5) : seed,
                 Month = 1,
                 Act = 1,
@@ -51,7 +60,9 @@ namespace SovereignVector.Core
                 {
                     Iso3 = definition.Iso3,
                     DisplayName = definition.DisplayName,
-                    Treasury = definition.Treasury,
+                    Treasury = definition.Iso3 == playerIso3
+                        ? difficulty.Modifiers.GetStartingTreasury(definition.Treasury)
+                        : definition.Treasury,
                     Legitimacy = definition.Legitimacy,
                     Cohesion = definition.Cohesion,
                     Industry = definition.Industry,
@@ -79,6 +90,7 @@ namespace SovereignVector.Core
             State = state;
             LastError = string.Empty;
             AddLog("Система", playerIso3, "Все показатели — игровые параметры альтернативной истории, а не реальная статистика.");
+            AddLog("Сложность", playerIso3, "Выбран уровень «" + difficulty.DisplayName + "». Он фиксируется для этой кампании.");
             AddLog("Вступление", playerIso3, playerDefinition.Introduction);
             QueueActEvents(1);
             NotifyStateChanged();
@@ -137,13 +149,14 @@ namespace SovereignVector.Core
             for (int i = 0; i < choice.Effects.Count; i++)
             {
                 Effect original = choice.Effects[i];
+                Effect scaled = ScaleCrisisEffect(original);
                 string key = State.PlayerIso3 + ":" + State.Month + ":" + current.Id + ":" + choice.Id + ":outcome:" + i;
-                Effect rolled = RollEffect(original, key);
+                Effect rolled = RollEffect(scaled, key);
                 ResolveEffect(rolled, current.Id + "/" + choice.Id, State.PlayerIso3);
-                if (original.Min != original.Max)
+                if (scaled.Min != scaled.Max)
                 {
-                    AddLog("Бросок", State.PlayerIso3, GetTargetLabel(original.Target) + ": результат " + FormatSigned(rolled.Min) +
-                        " (диапазон " + FormatSigned(original.Min) + "…" + FormatSigned(original.Max) + ").");
+                    AddLog("Бросок", State.PlayerIso3, GetTargetLabel(scaled.Target) + ": результат " + FormatSigned(rolled.Min) +
+                        " (диапазон " + FormatSigned(scaled.Min) + "…" + FormatSigned(scaled.Max) + ").");
                 }
             }
 
@@ -290,6 +303,7 @@ namespace SovereignVector.Core
         {
             if (!ValidateLoadedState(loaded, out reason))
                 return false;
+            NormalizeLoadedDifficulty(loaded);
             State = loaded;
             State.ClampIndices();
             LastError = string.Empty;
@@ -320,6 +334,56 @@ namespace SovereignVector.Core
             State.PresentedEventIds.Add(eventId);
             State.PendingEventIds.Add(eventId);
             AddLog("Событие", State.PlayerIso3, definition.Title);
+        }
+
+        /// <summary>
+        /// Показывает исходное описание и фактически масштабированные сложностью штрафы.
+        /// Не выполняет броски и не изменяет состояние кампании.
+        /// </summary>
+        public string GetChoicePreview(ChoiceDefinition choice)
+        {
+            if (choice == null) return string.Empty;
+            string preview = choice.Preview ?? string.Empty;
+            for (int i = 0; i < choice.Effects.Count; i++)
+            {
+                Effect original = choice.Effects[i];
+                Effect scaled = ScaleCrisisEffect(original);
+                if (object.ReferenceEquals(original, scaled) ||
+                    (original.Min == scaled.Min && original.Max == scaled.Max)) continue;
+                string range = scaled.Min == scaled.Max
+                    ? FormatSigned(scaled.Min)
+                    : FormatSigned(scaled.Min) + "…" + FormatSigned(scaled.Max);
+                preview += "\nС учётом сложности: " + GetTargetLabel(scaled.Target) + " " + range + ".";
+            }
+            return preview;
+        }
+
+        private Effect ScaleCrisisEffect(Effect source)
+        {
+            if (source == null || source.Operation != "add" || !IsCrisisStatTarget(source.Target) ||
+                (source.Min >= 0 && source.Max >= 0))
+                return source;
+
+            DifficultyModifiers modifiers = GetCurrentDifficulty().Modifiers;
+            return new Effect
+            {
+                Target = source.Target,
+                Operation = source.Operation,
+                Min = source.Min < 0 ? modifiers.ScaleCrisisStatPenalty(source.Min) : source.Min,
+                Max = source.Max < 0 ? modifiers.ScaleCrisisStatPenalty(source.Max) : source.Max,
+                Distribution = source.Distribution,
+                DelayMonths = source.DelayMonths,
+                Text = source.Text
+            };
+        }
+
+        private static bool IsCrisisStatTarget(string target)
+        {
+            if (string.IsNullOrEmpty(target))
+                return false;
+            if (target.StartsWith("country.", StringComparison.Ordinal))
+                return target != "country.treasury";
+            return target == "run.global_tension" || target == "run.ai_race" || target == "run.lunar_readiness";
         }
 
         private Effect RollEffect(Effect source, string key)
@@ -434,7 +498,10 @@ namespace SovereignVector.Core
             for (int i = 0; i < State.Countries.Count; i++)
             {
                 CountryState country = State.Countries[i];
-                int income = 1 + country.Industry / 50;
+                int baseIncome = 1 + country.Industry / 50;
+                int income = country.Iso3 == State.PlayerIso3
+                    ? GetCurrentDifficulty().Modifiers.GetMonthlyIncome(baseIncome)
+                    : baseIncome;
                 country.Treasury += income;
                 if (country.Energy < 30)
                 {
@@ -451,13 +518,26 @@ namespace SovereignVector.Core
 
         private void RunAiCountries()
         {
+            DifficultyModifiers modifiers = GetCurrentDifficulty().Modifiers;
+            bool runMain = modifiers.ShouldRunAiAction(State.Month);
+            bool runBonus = modifiers.ShouldRunAiBonusAction(State.Month);
+            if (!runMain && !runBonus)
+                return;
+
             DeterministicRandom random = new DeterministicRandom(State.RngState);
             for (int i = 0; i < State.Countries.Count; i++)
             {
                 CountryState country = State.Countries[i];
                 if (country.Iso3 == State.PlayerIso3)
                     continue;
-                RunAiCountry(country, random);
+                if (runMain)
+                    RunAiCountry(country, random);
+                if (runBonus)
+                {
+                    int bonusRoll;
+                    RunAiEconomicDecision(country, random, 1, out bonusRoll);
+                    country.ClampIndices();
+                }
                 country.LastAiActionMonth = State.Month;
             }
             State.RngState = random.State;
@@ -465,35 +545,8 @@ namespace SovereignVector.Core
 
         private void RunAiCountry(CountryState country, DeterministicRandom random)
         {
-            int choiceRoll = random.Next(0, 100);
-            string action;
-            if (country.Treasury < 12)
-                action = "reserve";
-            else if (country.Cohesion < 35 || country.Legitimacy < 30)
-                action = "welfare";
-            else if (country.Energy < 40)
-                action = "energy";
-            else if (State.Act >= 7 && country.Research < 72 && choiceRoll < 45)
-                action = "research";
-            else if (State.Act >= 6 && choiceRoll >= 55)
-                action = "space";
-            else if (choiceRoll < 20)
-                action = "industry";
-            else if (choiceRoll < 35)
-                action = "energy";
-            else if (choiceRoll < 45)
-                action = "welfare";
-            else if (choiceRoll < 65)
-                action = "research";
-            else
-                action = "space";
-
-            int cost;
-            string text;
-            ApplyAiAction(country, action, out cost, out text);
-            if (action == "research")
-                State.AiRace = Math.Min(100, State.AiRace + 1);
-            AddLog("Ход страны", country.Iso3, country.DisplayName + ": " + text);
+            int choiceRoll;
+            RunAiEconomicDecision(country, random, 0, out choiceRoll);
 
             int partnerIndex = random.Next(0, State.Countries.Count - 1);
             CountryState partner = null;
@@ -529,31 +582,124 @@ namespace SovereignVector.Core
             country.ClampIndices();
         }
 
-        private static void ApplyAiAction(CountryState country, string action, out int cost, out string text)
+        private void RunAiEconomicDecision(CountryState country, DeterministicRandom random, int decisionIndex, out int choiceRoll)
+        {
+            choiceRoll = random.Next(0, 100);
+            string action = ChooseAiAction(country, choiceRoll, decisionIndex);
+            if (!IsAiActionLegal(country, action))
+                action = FindAffordableAiAction(country, action);
+
+            int cost;
+            string text;
+            if (!TryApplyAiAction(country, action, out cost, out text))
+            {
+                action = "reserve";
+                TryApplyAiAction(country, action, out cost, out text);
+            }
+            if (action == "research")
+                State.AiRace = Math.Min(100, State.AiRace + 1);
+            AddLog("Ход страны", country.Iso3, country.DisplayName + ": " +
+                (decisionIndex == 0 ? string.Empty : "бонусное решение: ") + text);
+        }
+
+        private string ChooseAiAction(CountryState country, int choiceRoll, int decisionIndex)
+        {
+            // Аварийные приоритеты не зависят от броска качества.
+            if (country.Treasury < 12)
+                return "reserve";
+            if (country.Cohesion < 35 || country.Legitimacy < 30)
+                return "welfare";
+            if (country.Energy < 40)
+                return "energy";
+
+            string preferred = GetPreferredAiAction(country, choiceRoll);
+            int qualityRoll = DeterministicRandom.PercentRoll(State.Seed,
+                "ai_quality:" + country.Iso3 + ":" + State.Month + ":" + decisionIndex);
+            if (GetCurrentDifficulty().Modifiers.UsePreferredAiAction(qualityRoll))
+                return preferred;
+
+            string alternative = GetWeightedAiAction(choiceRoll);
+            if (alternative != preferred && IsAiActionLegal(country, alternative))
+                return alternative;
+            return FindAffordableAiAction(country, preferred);
+        }
+
+        private string GetPreferredAiAction(CountryState country, int choiceRoll)
+        {
+            if (State.Act >= 7 && country.Research < 72)
+                return "research";
+            if (State.Act >= 6)
+                return "space";
+            return GetWeightedAiAction(choiceRoll);
+        }
+
+        private static string GetWeightedAiAction(int choiceRoll)
+        {
+            if (choiceRoll < 20)
+                return "industry";
+            if (choiceRoll < 35)
+                return "energy";
+            if (choiceRoll < 45)
+                return "welfare";
+            if (choiceRoll < 65)
+                return "research";
+            return "space";
+        }
+
+        private static string FindAffordableAiAction(CountryState country, string excludedAction)
+        {
+            string[] alternatives = { "industry", "energy", "welfare", "research", "space" };
+            for (int i = 0; i < alternatives.Length; i++)
+            {
+                if (alternatives[i] != excludedAction && IsAiActionLegal(country, alternatives[i]))
+                    return alternatives[i];
+            }
+            return IsAiActionLegal(country, excludedAction) ? excludedAction : "reserve";
+        }
+
+        private static bool IsAiActionLegal(CountryState country, string action)
+        {
+            switch (action)
+            {
+                case "reserve": return true;
+                case "industry": return country.Treasury >= 8;
+                case "energy": return country.Treasury >= 7;
+                case "welfare": return country.Treasury >= 6;
+                case "research": return country.Treasury >= 8;
+                case "space": return country.Treasury >= 10;
+                default: return false;
+            }
+        }
+
+        private static bool TryApplyAiAction(CountryState country, string action, out int cost, out string text)
         {
             cost = 0;
             text = "консолидирует бюджет";
+            if (!IsAiActionLegal(country, action))
+                return false;
+
             switch (action)
             {
                 case "reserve":
-                    country.Treasury += 6; country.Cohesion -= 1; text = "консолидирует резерв"; return;
+                    country.Treasury += 6; country.Cohesion -= 1; text = "консолидирует резерв"; return true;
                 case "industry":
-                    cost = 8; if (country.Treasury < cost) break;
-                    country.Treasury -= cost; country.Industry += 7; country.Energy -= 1; text = "инвестирует в производство"; return;
+                    cost = 8; country.Treasury -= cost; country.Industry += 7; country.Energy -= 1;
+                    text = "инвестирует в производство"; return true;
                 case "energy":
-                    cost = 7; if (country.Treasury < cost) break;
-                    country.Treasury -= cost; country.Energy += 8; text = "укрепляет снабжение"; return;
+                    cost = 7; country.Treasury -= cost; country.Energy += 8;
+                    text = "укрепляет снабжение"; return true;
                 case "welfare":
-                    cost = 6; if (country.Treasury < cost) break;
-                    country.Treasury -= cost; country.Cohesion += 6; country.Legitimacy += 3; text = "поддерживает внутреннее согласие"; return;
+                    cost = 6; country.Treasury -= cost; country.Cohesion += 6; country.Legitimacy += 3;
+                    text = "поддерживает внутреннее согласие"; return true;
                 case "research":
-                    cost = 8; if (country.Treasury < cost) break;
-                    country.Treasury -= cost; country.Research += 8; text = "финансирует исследования"; return;
+                    cost = 8; country.Treasury -= cost; country.Research += 8;
+                    text = "финансирует исследования"; return true;
                 case "space":
-                    cost = 10; if (country.Treasury < cost) break;
-                    country.Treasury -= cost; country.LunarProgram += 9; country.Research += 2; text = "развивает лунную программу"; return;
+                    cost = 10; country.Treasury -= cost; country.LunarProgram += 9; country.Research += 2;
+                    text = "развивает лунную программу"; return true;
+                default:
+                    return false;
             }
-            country.Treasury += 3;
         }
 
         private void TryAiLunarMission(CountryState country)
@@ -851,6 +997,31 @@ namespace SovereignVector.Core
             if (loaded.Mission == null)
                 loaded.Mission = new MissionResult();
             return true;
+        }
+
+        private DifficultyDefinition GetCurrentDifficulty()
+        {
+            DifficultyDefinition definition;
+            if (State != null && DifficultyCatalog.TryGet(State.DifficultyId, out definition))
+                return definition;
+            return DifficultyCatalog.Default;
+        }
+
+        private static void NormalizeLoadedDifficulty(CampaignState loaded)
+        {
+            DifficultyDefinition definition;
+            if (!DifficultyCatalog.TryGet(loaded.DifficultyId, out definition))
+            {
+                // В save v1 поля отсутствовали: только такие записи получают новый полный резерв.
+                definition = DifficultyCatalog.Default;
+                loaded.DifficultyId = definition.Id.ToString();
+                loaded.EmergencyReserveRemaining = definition.Modifiers.EmergencyReserveAmount;
+                return;
+            }
+
+            loaded.DifficultyId = definition.Id.ToString();
+            loaded.EmergencyReserveRemaining = Clamp(loaded.EmergencyReserveRemaining,
+                0, definition.Modifiers.EmergencyReserveAmount);
         }
 
         private bool EnsureActive(out string reason)

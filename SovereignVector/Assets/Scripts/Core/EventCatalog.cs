@@ -176,7 +176,10 @@ namespace SovereignVector.Core
                     Fixed("country.cohesion", -3, 3), Flag("budget_external"), Event("evt_act03_mandate")),
                 Choice("budget_science", "Пакет научного рывка", "Бюджет −10, исследования +8, готовность +3; согласие −2 позже.",
                     "Научный пакет принят.", Fixed("country.treasury", -10), Fixed("country.research", 8), Fixed("run.lunar_readiness", 3),
-                    Fixed("country.cohesion", -2, 3), Flag("budget_science"), Event("evt_act03_mandate"))));
+                    Fixed("country.cohesion", -2, 3), Flag("budget_science"), Event("evt_act03_mandate")),
+                Choice("budget_emergency", "Заморозить новые пакеты", "Без расходов и условий; влияние −2, готовность −1; переход к процедуре мандата.",
+                    "Новые расходы заморожены до следующего акта.", Fixed("country.influence", -2), Fixed("run.lunar_readiness", -1),
+                    Event("evt_act03_mandate"))));
 
             events.Add(EventDefinition("evt_act03_mandate", 3, "Процедура мандата",
                 "Вымышленная процедура поддержки в альтернативной истории. Свобода действий требует обязательств.",
@@ -201,7 +204,10 @@ namespace SovereignVector.Core
                 Choice("trade_compact", "Предложить совместные правила", "Бюджет −5, влияние +6, напряжение −4; партнёры потребуют уступки.",
                     "Общие правила открыли путь к коалиции.", Fixed("country.treasury", -5), Fixed("country.influence", 6),
                     Fixed("run.global_tension", -4), Flag("trade_compact"), Event("ret_coalition_demand", 6)),
-                special);
+                special,
+                Choice("trade_wait", "Приостановить торговый ответ", "Без расходов и условий; влияние −2, напряжение −2.",
+                    "Новые торговые меры приостановлены без дополнительных обязательств.", Fixed("country.influence", -2),
+                    Fixed("run.global_tension", -2)));
             events.Add(trade);
         }
 
@@ -236,6 +242,8 @@ namespace SovereignVector.Core
             choices.Add(Choice("diplomacy_autonomy", "Сохранить автономию", "Бюджет −5, производство +4, исследования +3; коалиция не создаётся.",
                 "Страна выбрала самостоятельный контур и приняла его цену.", Fixed("country.treasury", -5), Fixed("country.industry", 4),
                 Fixed("country.research", 3), Flag("strategic_autonomy"), Fixed("country.influence", -2, 3), Event("ret_mandate_challenge", 6)));
+            choices.Add(Choice("diplomacy_pause", "Отложить обязательства", "Без расходов и условий; влияние −2, готовность −1; коалиция не создаётся.",
+                "Переговоры отложены без новых обязательств.", Fixed("country.influence", -2), Fixed("run.lunar_readiness", -1)));
             return EventDefinition("evt_act05_diplomacy", 5, "Дипломатия: обязательства",
                 "Вымышленные переговоры. Можно создать одну основную коалицию или выбрать автономию.", choices.ToArray());
         }
@@ -255,7 +263,10 @@ namespace SovereignVector.Core
                 Choice("incident_control", "Настоять на одностороннем контроле", "Бюджет −8, влияние +5, согласие −4, напряжение +18; высокая цена безопасности.",
                     "Односторонний контроль зафиксирован как эскалация.", Fixed("country.treasury", -8), Fixed("country.influence", 5),
                     Fixed("country.cohesion", -4), Fixed("run.global_tension", 18), Flag("incident_escalated"), Flag("unilateral_control"),
-                    Event("ret_incident_memory", 3), Event("evt_act06_resolution"))));
+                    Event("ret_incident_memory", 3), Event("evt_act06_resolution")),
+                Choice("incident_power_down", "Отключить аппараты и открыть коридор", "Без расходов и условий; влияние −2, напряжение −3; переход к завершению.",
+                    "Аппараты отключены, навигационный коридор открыт.", Fixed("country.influence", -2), Fixed("run.global_tension", -3),
+                    Event("evt_act06_resolution"))));
             EventDefinition incident = events[events.Count - 1];
             FindChoice(incident, "incident_patrol").Requirements.Add(Requirement("country.defense", ">=", 55, "Нужно сдерживание не ниже 55."));
             FindChoice(incident, "incident_control").Requirements.Add(Requirement("country.defense", ">=", 65, "Нужно сдерживание не ниже 65."));
@@ -294,6 +305,8 @@ namespace SovereignVector.Core
                 "Особая доктрина принята.", Fixed("country.treasury", -6), Fixed("country.research", 6), Fixed("run.lunar_readiness", 4),
                 Flag("ai_governance"), Flag("ai_safety_verified"), Flag("ai_safety_debt", false), Fixed("country.cohesion", -2, 3));
             ai.Choices.Add(special);
+            ai.Choices.Add(Choice("ai_slow_down", "Ограничить программу проверяемым контуром", "Без расходов и условий; исследования −2, гонка ИИ −3; новых обязательств нет.",
+                "Программа переведена в ограниченный режим без новых обязательств.", Fixed("country.research", -2), Fixed("run.ai_race", -3)));
         }
 
         private static void AddActEight(List<EventDefinition> events)
@@ -309,7 +322,10 @@ namespace SovereignVector.Core
                     Event("evt_act08_contribution")),
                 Choice("lunar_network", "Открытая сеть сервисов", "Нужно влияние 60. Бюджет −12, готовность +10; равноправная роль.",
                     "Открытая сеть объединила наземные и орбитальные сервисы.", Fixed("country.treasury", -12), Fixed("run.lunar_readiness", 10),
-                    Flag("lunar_network"), Flag("lunar_equal_role"), Flag("scientific_credit"), Event("evt_act08_contribution")));
+                    Flag("lunar_network"), Flag("lunar_equal_role"), Flag("scientific_credit"), Event("evt_act08_contribution")),
+                Choice("lunar_contingency", "Сохранить аварийный автономный контур", "Без расходов и условий; готовность −2. Не даёт собственного модуля или лидерства; обычные требования запуска сохраняются.",
+                    "Аварийный автономный контур сохранён без дополнительных ресурсов.", Fixed("run.lunar_readiness", -2),
+                    Flag("lunar_independent"), Event("evt_act08_contribution")));
             FindChoice(architecture, "lunar_shared").Requirements.Add(Requirement("coalition.count", ">=", 2, "Нужна основная коалиция."));
             FindChoice(architecture, "lunar_independent").Requirements.Add(Requirement("country.industry", ">=", 60, "Нужно производство не ниже 60."));
             FindChoice(architecture, "lunar_independent").Requirements.Add(Requirement("country.research", ">=", 60, "Нужны исследования не ниже 60."));
@@ -328,7 +344,9 @@ namespace SovereignVector.Core
                     Flag("scientific_credit"), Flag("lunar_equal_role")),
                 Choice("contribution_component", "Завершить собственный компонент", "Бюджет −8, готовность +6; собственный модуль и научный вклад.",
                     "Собственный роботизированный компонент готов.", Fixed("country.treasury", -8), Fixed("run.lunar_readiness", 6),
-                    Fixed("country.lunar_program", 6), Flag("own_lunar_module"), Flag("own_lunar_architecture"), Flag("lunar_leader"), Flag("scientific_credit"))));
+                    Fixed("country.lunar_program", 6), Flag("own_lunar_module"), Flag("own_lunar_architecture"), Flag("lunar_leader"), Flag("scientific_credit")),
+                Choice("contribution_hold", "Зафиксировать текущую конфигурацию", "Без расходов и условий; дополнительных эффектов нет.",
+                    "Текущая конфигурация зафиксирована без дополнительного вклада.")));
             EventDefinition contribution = events[events.Count - 1];
             FindChoice(contribution, "contribution_audit").Requirements.Add(FlagRequirement("ai_safety_debt", true, "Аудит нужен только при непогашенном долге ИИ."));
             FindChoice(contribution, "contribution_coalition").Requirements.Add(Requirement("coalition.count", ">=", 2, "Нужна основная коалиция."));
@@ -338,7 +356,9 @@ namespace SovereignVector.Core
         {
             events.Add(EventDefinition("ret_reserve_audit", 0, "Возвращение: проверка резерва", "Ранний расход резерва потребовал нового источника финансирования.",
                 Choice("return_reserve_pay", "Пополнить резерв", "Бюджет −6, снабжение +4.", "Резерв частично восстановлен.", Fixed("country.treasury", -6), Fixed("country.energy", 4)),
-                Choice("return_reserve_deficit", "Признать дефицит", "Бюджет +3, мандат −4.", "Дефицит признан и включён в новый курс.", Fixed("country.treasury", 3), Fixed("country.legitimacy", -4))));
+                Choice("return_reserve_deficit", "Признать дефицит", "Бюджет +3, мандат −4.", "Дефицит признан и включён в новый курс.", Fixed("country.treasury", 3), Fixed("country.legitimacy", -4)),
+                Choice("return_reserve_freeze", "Заморозить часть программ", "Без расходов и условий; снабжение −2, мандат не снижается.",
+                    "Часть программ заморожена без новых расходов.", Fixed("country.energy", -2))));
 
             events.Add(EventDefinition("ret_mandate_challenge", 0, "Возвращение: спор о мандате", "Прежнее решение потребовало доказательства поддержки курса.",
                 Choice("return_mandate_concede", "Пойти на уступку", "Влияние −3, мандат +5.", "Уступка сохранила процедуру поддержки.", Fixed("country.influence", -3), Fixed("country.legitimacy", 5)),
@@ -346,7 +366,9 @@ namespace SovereignVector.Core
 
             events.Add(EventDefinition("ret_cohesion_debt", 0, "Возвращение: долг согласия", "Ранее отложенные внутренние разногласия сузили пространство решений.",
                 Choice("return_cohesion_support", "Принять внутренний пакет", "Бюджет −5, согласие +7.", "Внутренний пакет погасил часть долга.", Fixed("country.treasury", -5), Fixed("country.cohesion", 7)),
-                Choice("return_cohesion_external", "Сохранить внешний приоритет", "Влияние +3, согласие −4.", "Внешний курс сохранён ценой согласия.", Fixed("country.influence", 3), Fixed("country.cohesion", -4))));
+                Choice("return_cohesion_external", "Сохранить внешний приоритет", "Влияние +3, согласие −4.", "Внешний курс сохранён ценой согласия.", Fixed("country.influence", 3), Fixed("country.cohesion", -4)),
+                Choice("return_cohesion_pause", "Отложить спор до нового согласования", "Без расходов и условий; влияние −2, согласие не снижается.",
+                    "Спор отложен без дополнительного ущерба согласию.", Fixed("country.influence", -2))));
 
             events.Add(EventDefinition("ret_customs_echo", 0, "Возвращение: таможенное эхо", "Потенциальный союзник требует исключение из ответных ограничений.",
                 Choice("return_customs_soften", "Смягчить режим", "Влияние −2, напряжение −5, ограничения сняты.", "Исключения снизили напряжение.", Fixed("country.influence", -2), Fixed("run.global_tension", -5), Flag("trade_retaliation", false)),
@@ -359,7 +381,9 @@ namespace SovereignVector.Core
 
             events.Add(EventDefinition("ret_incident_memory", 0, "Возвращение: память инцидента", "Серый пролив изменил цену безопасности ИИ.",
                 Choice("return_incident_audit", "Провести совместный аудит", "Бюджет −5, долг ИИ снят, безопасность подтверждена.", "Совместный аудит снизил риск.", Fixed("country.treasury", -5), Flag("ai_safety_debt", false), Flag("critical_ai_debt", false), Flag("ai_safety_verified")),
-                Choice("return_incident_defense", "Усилить сдерживание", "Бюджет −4, сдерживание +4, напряжение +5.", "Сдерживание усилено без снятия спора.", Fixed("country.treasury", -4), Fixed("country.defense", 4), Fixed("run.global_tension", 5))));
+                Choice("return_incident_defense", "Усилить сдерживание", "Бюджет −4, сдерживание +4, напряжение +5.", "Сдерживание усилено без снятия спора.", Fixed("country.treasury", -4), Fixed("country.defense", 4), Fixed("run.global_tension", 5)),
+                Choice("return_incident_observe", "Сохранить наблюдение", "Без расходов и условий; сдерживание −1, напряжение −1; долг ИИ не меняется.",
+                    "Наблюдение продолжено без новых расходов.", Fixed("country.defense", -1), Fixed("run.global_tension", -1))));
 
             events.Add(EventDefinition("ret_ai_safety_debt", 0, "Возвращение: долг безопасности ИИ", "Быстрый технологический выбор требует проверки перед миссией.",
                 Choice("return_ai_audit", "Оплатить полный аудит", "Бюджет −8, долг снят, безопасность подтверждена.", "Долг безопасности погашен.", Fixed("country.treasury", -8), Flag("ai_safety_debt", false), Flag("critical_ai_debt", false), Flag("ai_safety_verified")),

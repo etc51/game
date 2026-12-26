@@ -1,0 +1,1327 @@
+{
+  "schema": "sovereign-vector.intelligence-security/v1",
+  "meta": {
+    "title": "SOVEREIGN VECTOR: EARTH 2026 — Intelligence, Counterintelligence and Leader Protection",
+    "language": "ru",
+    "status": "RESEARCHED_DESIGN_NOT_IMPLEMENTED",
+    "researchAsOf": "2026-12-26",
+    "campaignMonths": 24,
+    "acts": 8,
+    "targetDurationMinutes": 120,
+    "durationClassification": "OPEN_ESTIMATE",
+    "countries": ["RUS", "USA", "CHN", "IND", "DEU", "FRA", "BRA", "JPN"],
+    "leaderEntities": ["leader:RUS", "leader:USA", "leader:CHN", "leader:IND", "leader:DEU", "leader:FRA", "leader:BRA", "leader:JPN"],
+    "realPersonTargetsAllowed": false,
+    "tacticalInstructionsIncluded": false,
+    "violentOutcomesIncluded": false,
+    "unityIntegrationClaimed": false,
+    "normativeDocument": "intelligence-security.md"
+  },
+  "evidenceLabels": {
+    "OBSERVED_FACT": "Official public mandate or directly observed property of current local code; never proof of secret capability or effectiveness.",
+    "OPEN_ESTIMATE": "Explicitly uncertain research coverage, intelligence estimate or unmeasured pacing estimate.",
+    "FICTIONAL_ALT_HISTORY": "Game index, price, probability, operation, incident, visit, legal scenario or consequence; not a real-world ranking or allegation."
+  },
+  "researchBasis": {
+    "classification": "OBSERVED_FACT",
+    "method": "Official public sources only for mandates; no inference of secret budgets, staffing, methods or effectiveness.",
+    "coverageClassification": "OPEN_ESTIMATE",
+    "coverageMeaning": "Coverage of the requested foreign-intelligence, counterintelligence and protective-mandate research categories, not state quality.",
+    "sources": [
+      {
+        "id": "src-us-ic-mission",
+        "iso3": "USA",
+        "authority": "United States Intelligence Community",
+        "title": "Mission",
+        "url": "https://www.intelligence.gov/mission",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "The IC collects, analyzes and delivers foreign intelligence and counterintelligence to leaders.",
+        "doesNotEstablish": "Equal powers or measured effectiveness of every member agency."
+      },
+      {
+        "id": "src-us-fbi-ci",
+        "iso3": "USA",
+        "authority": "Federal Bureau of Investigation",
+        "title": "Counterintelligence",
+        "url": "https://www.fbi.gov/investigate/counterintelligence",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "The FBI describes its lead federal counterintelligence investigative role in the United States.",
+        "doesNotEstablish": "Unlimited jurisdiction or a numerical capability score."
+      },
+      {
+        "id": "src-us-sss-protection",
+        "iso3": "USA",
+        "authority": "United States Secret Service",
+        "title": "Frequently Asked Questions About Us",
+        "url": "https://www.secretservice.gov/about/faq/general",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "Statutory protection includes specified senior officeholders and visiting foreign heads of state or government.",
+        "doesNotEstablish": "Protective methods, routes or guaranteed continuity."
+      },
+      {
+        "id": "src-ru-svr-law",
+        "iso3": "RUS",
+        "authority": "Служба внешней разведки Российской Федерации",
+        "title": "Полномочия СВР по статье 6 закона О внешней разведке",
+        "url": "http://svr.gov.ru/svr_today/polnom.htm",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "The official page publishes the statutory powers of the foreign intelligence service.",
+        "doesNotEstablish": "Secret resources, methods or effectiveness."
+      },
+      {
+        "id": "src-ru-fsb-ci",
+        "iso3": "RUS",
+        "authority": "Федеральная служба безопасности Российской Федерации",
+        "title": "Официальное сообщение о контрразведывательной деятельности",
+        "url": "http://www.fsb.ru/fsb/press/message/single.htm%21id%3D10439501.html",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "Counterintelligence is described as a system-forming element of the FSB.",
+        "doesNotEstablish": "An exhaustive legal mandate or operational detail."
+      },
+      {
+        "id": "src-ru-fso-mandate",
+        "iso3": "RUS",
+        "authority": "Федеральная служба охраны Российской Федерации",
+        "title": "Задачи и полномочия ФСО России",
+        "url": "http://fso.gov.ru/struct/zadachi_polnomochiya/",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "Published tasks include forecasting threats to state-protection objects, their security and protection of guarded sites.",
+        "doesNotEstablish": "Protective tactics, staffing or real incident probability."
+      },
+      {
+        "id": "src-cn-counterespionage-law",
+        "iso3": "CHN",
+        "authority": "Ministry of National Defense of the People's Republic of China",
+        "title": "Revised Counterespionage Law, 2023",
+        "url": "http://www.mod.gov.cn/gfbw/fgwx/flfg/16220341.html",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "The law states legality and rights principles and identifies state-security organs as the competent counterespionage authority with coordination.",
+        "doesNotEstablish": "A complete foreign-intelligence or leader-protection mandate."
+      },
+      {
+        "id": "src-cn-administrative-procedure",
+        "iso3": "CHN",
+        "authority": "Central People's Government of the People's Republic of China",
+        "title": "Administrative law-enforcement procedures for state-security organs, 2024",
+        "url": "https://www.gov.cn/gongbao/2024/issue_11406/202406/content_6958072.html",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "A public procedural framework for administrative law enforcement by state-security organs.",
+        "doesNotEstablish": "Secret capabilities or a complete protective-security mandate."
+      },
+      {
+        "id": "src-in-spg-act",
+        "iso3": "IND",
+        "authority": "India Code",
+        "title": "Special Protection Group Act, 1988, as amended",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/1824/1/aA1988-34.pdf",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "The Act establishes proximate security for the Prime Minister and statutory categories of former officeholders and family members.",
+        "doesNotEstablish": "Protection of every leader or an exhaustive intelligence mandate."
+      },
+      {
+        "id": "src-in-mha-report",
+        "iso3": "IND",
+        "authority": "Ministry of Home Affairs, India",
+        "title": "Annual Report 2024–25",
+        "url": "https://www.mha.gov.in/files/annual_reports_documents/AREnglish_24032026.pdf",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "The report documents internal-security coordination and intelligence-information sharing.",
+        "doesNotEstablish": "An exhaustive public mandate for external intelligence or all counterintelligence bodies."
+      },
+      {
+        "id": "src-de-bnd-work",
+        "iso3": "DEU",
+        "authority": "Bundesnachrichtendienst",
+        "title": "What We Do",
+        "url": "https://www.bnd.bund.de/EN/What-We-Do/work_node.html",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "Foreign information collection, authentication, analysis and reporting to the Federal Government.",
+        "doesNotEstablish": "Unlimited authority or a measured success rate."
+      },
+      {
+        "id": "src-de-bfv-ci",
+        "iso3": "DEU",
+        "authority": "Bundesamt für Verfassungsschutz",
+        "title": "Counter-intelligence",
+        "url": "https://www.verfassungsschutz.de/EN/topics/counter-intelligence/counter-intelligence_node.html",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "German domestic intelligence services investigate and prevent illegitimate and illegal foreign intelligence activities.",
+        "doesNotEstablish": "Operational methods or identical federal and state roles."
+      },
+      {
+        "id": "src-de-bka-protection",
+        "iso3": "DEU",
+        "authority": "Bundeskriminalamt",
+        "title": "Protection Division",
+        "url": "https://www.bka.de/EN/TheBKA/OrganisationalChart/OrganisationalUnits/ProtectionDivision/protectiondivision_node.html",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "Protection of members of federal constitutional organs is a legally prescribed BKA task.",
+        "doesNotEstablish": "Any game-specific risk or protective procedure."
+      },
+      {
+        "id": "src-fr-dgse-missions",
+        "iso3": "FRA",
+        "authority": "Direction générale de la sécurité extérieure",
+        "title": "Our missions",
+        "url": "https://www.dgse.gouv.fr/en/get-to-know-us/our-missions",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "External intelligence, knowledge, analysis and anticipation within legal and parliamentary oversight.",
+        "doesNotEstablish": "Secret capabilities or effectiveness."
+      },
+      {
+        "id": "src-fr-dgsi-ci",
+        "iso3": "FRA",
+        "authority": "Direction générale de la sécurité intérieure",
+        "title": "Contre-espionnage",
+        "url": "https://www.dgsi.interieur.gouv.fr/dgsi-a-vos-cotes/contre-espionnage",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "DGSI monitors and counters foreign collection of sensitive information and conducts prevention.",
+        "doesNotEstablish": "Operational vulnerabilities or collection methods."
+      },
+      {
+        "id": "src-fr-gspr-protection",
+        "iso3": "FRA",
+        "authority": "Gendarmerie nationale",
+        "title": "Groupe de sécurité de la présidence de la République",
+        "url": "https://www.gendarmerie.interieur.gouv.fr/gign/organisation-missions/le-gign-central/groupe-de-securite-de-la-presidence-de-la-republique-gspr",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "GSPR provides immediate personal protection and organizes material security for relevant travel.",
+        "doesNotEstablish": "Routes, deployment detail or guaranteed safety."
+      },
+      {
+        "id": "src-br-abin-mandate",
+        "iso3": "BRA",
+        "authority": "Agência Brasileira de Inteligência",
+        "title": "A ABIN",
+        "url": "https://www.gov.br/abin/pt-br/institucional/a-abin",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "ABIN supplies strategic information and analysis to the President and ministers and is central to SISBIN.",
+        "doesNotEstablish": "A monopoly on all information or equal capabilities across SISBIN."
+      },
+      {
+        "id": "src-br-abin-doctrine",
+        "iso3": "BRA",
+        "authority": "Agência Brasileira de Inteligência",
+        "title": "Doutrina da Atividade de Inteligência, 2023",
+        "url": "https://www.gov.br/abin/pt-br/centrais-de-conteudo/publicacoes/doutrina/Doutrina-da-Atividade-de-Inteligencia-2023",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "The doctrine distinguishes intelligence and counterintelligence and describes public control.",
+        "doesNotEstablish": "A numerical score or justification for operational simulation."
+      },
+      {
+        "id": "src-br-gsi-protection",
+        "iso3": "BRA",
+        "authority": "Gabinete de Segurança Institucional da Presidência da República",
+        "title": "Sobre o GSI",
+        "url": "https://www.gov.br/gsi/pt-br/acesso-a-informacao/institucional/sobre%20o%20gsi",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "GSI protects the President and Vice-President and coordinates security for events and travel.",
+        "doesNotEstablish": "Protective methods or all possible officeholder arrangements."
+      },
+      {
+        "id": "src-jp-nic-nib",
+        "iso3": "JPN",
+        "authority": "Cabinet Secretariat, Japan",
+        "title": "国家情報会議・国家情報局",
+        "url": "https://www.cas.go.jp/jp/gaiyou/jimu/nic_nib.html",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "The 31 July 2026 framework reorganized CIRO into NIB; NIB collects and aggregates information, conducts all-source analysis and coordination, and supports NIC.",
+        "doesNotEstablish": "Achieved effectiveness after the reform."
+      },
+      {
+        "id": "src-jp-nss-2026",
+        "iso3": "JPN",
+        "authority": "Cabinet Secretariat, Japan",
+        "title": "National Security Strategy of Japan, December 2026, provisional translation",
+        "url": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/national_security_strategy.pdf",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "NIC and NIB are assigned central intelligence roles; stronger counterintelligence is a stated direction.",
+        "doesNotEstablish": "That every planned capability was operational by the research date."
+      },
+      {
+        "id": "src-jp-psia",
+        "iso3": "JPN",
+        "authority": "Public Security Intelligence Agency, Japan",
+        "title": "PSIA English overview",
+        "url": "https://www.moj.go.jp/psia/English.html",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "PSIA collects and analyzes domestic and international trend information for public security and policy support.",
+        "doesNotEstablish": "A complete foreign-intelligence or protective mandate."
+      },
+      {
+        "id": "src-jp-npa-protection",
+        "iso3": "JPN",
+        "authority": "National Police Agency, Japan",
+        "title": "Police of Japan 2021",
+        "url": "https://www.npa.go.jp/english/Police_of_Japan/police-of-japan2021/001/001.pdf",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "Police dignitary protection covers domestic VIPs and foreign VIP visitors.",
+        "doesNotEstablish": "Current protective tactics or effectiveness."
+      },
+      {
+        "id": "src-un-general-debate",
+        "iso3": null,
+        "authority": "United Nations",
+        "title": "General Debate",
+        "url": "https://gadebate.un.org/en",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "The General Debate brings Heads of State and Government together to discuss world issues.",
+        "doesNotEstablish": "A game-specific summit outcome or arrest rule."
+      },
+      {
+        "id": "src-g7-about",
+        "iso3": null,
+        "authority": "G7 Italy",
+        "title": "About the G7",
+        "url": "https://www.g7italy.it/en/about-g7/",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "G7 is an informal forum with rotating presidency and a Leaders' Summit.",
+        "doesNotEstablish": "Permanent legal enforcement power or scenario guest invitations."
+      },
+      {
+        "id": "src-g20-about",
+        "iso3": null,
+        "authority": "G20",
+        "title": "About the G20",
+        "url": "https://g20.org/",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "G20 coordinates economic policy and holds annual leaders' summits without a permanent secretariat.",
+        "doesNotEstablish": "A game-specific binding decision mechanism."
+      },
+      {
+        "id": "src-brics-about",
+        "iso3": null,
+        "authority": "BRICS Brasil",
+        "title": "About the BRICS",
+        "url": "https://brics.br/en/about-the-brics",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "BRICS is an informal coordination mechanism with rotating presidency and political, economic and civil-society pillars.",
+        "doesNotEstablish": "A supranational legal authority."
+      },
+      {
+        "id": "src-icc-rome-statute",
+        "iso3": null,
+        "authority": "International Criminal Court",
+        "title": "Rome Statute",
+        "url": "https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf",
+        "accessed": "2026-12-26",
+        "classification": "OBSERVED_FACT",
+        "supports": "Articles 86, 59 and 97 respectively address State Party cooperation, national judicial arrest review and consultations over execution obstacles.",
+        "doesNotEstablish": "Worldwide automatic arrest or the internal law of every scenario state."
+      }
+    ],
+    "countryCoverage": {
+      "RUS": {"score": 80, "classification": "OPEN_ESTIMATE", "sourceIds": ["src-ru-svr-law", "src-ru-fsb-ci", "src-ru-fso-mandate"]},
+      "USA": {"score": 90, "classification": "OPEN_ESTIMATE", "sourceIds": ["src-us-ic-mission", "src-us-fbi-ci", "src-us-sss-protection"]},
+      "CHN": {"score": 45, "classification": "OPEN_ESTIMATE", "sourceIds": ["src-cn-counterespionage-law", "src-cn-administrative-procedure"]},
+      "IND": {"score": 50, "classification": "OPEN_ESTIMATE", "sourceIds": ["src-in-spg-act", "src-in-mha-report"]},
+      "DEU": {"score": 85, "classification": "OPEN_ESTIMATE", "sourceIds": ["src-de-bnd-work", "src-de-bfv-ci", "src-de-bka-protection"]},
+      "FRA": {"score": 85, "classification": "OPEN_ESTIMATE", "sourceIds": ["src-fr-dgse-missions", "src-fr-dgsi-ci", "src-fr-gspr-protection"]},
+      "BRA": {"score": 85, "classification": "OPEN_ESTIMATE", "sourceIds": ["src-br-abin-mandate", "src-br-abin-doctrine", "src-br-gsi-protection"]},
+      "JPN": {"score": 85, "classification": "OPEN_ESTIMATE", "sourceIds": ["src-jp-nic-nib", "src-jp-nss-2026", "src-jp-psia", "src-jp-npa-protection"]}
+    }
+  },
+  "countries": [
+    {
+      "iso3": "RUS",
+      "leaderEntity": "leader:RUS",
+      "initialIndices": {"foreignCollection": 66, "analysis": 60, "counterintelligence": 70, "protectiveSecurity": 72, "interagencyCoordination": 58, "legalOversight": 50, "internationalLiaison": 48},
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "realWorldRankingClaimed": false
+    },
+    {
+      "iso3": "USA",
+      "leaderEntity": "leader:USA",
+      "initialIndices": {"foreignCollection": 78, "analysis": 76, "counterintelligence": 72, "protectiveSecurity": 78, "interagencyCoordination": 70, "legalOversight": 78, "internationalLiaison": 82},
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "realWorldRankingClaimed": false
+    },
+    {
+      "iso3": "CHN",
+      "leaderEntity": "leader:CHN",
+      "initialIndices": {"foreignCollection": 72, "analysis": 68, "counterintelligence": 74, "protectiveSecurity": 68, "interagencyCoordination": 70, "legalOversight": 48, "internationalLiaison": 58},
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "realWorldRankingClaimed": false
+    },
+    {
+      "iso3": "IND",
+      "leaderEntity": "leader:IND",
+      "initialIndices": {"foreignCollection": 52, "analysis": 58, "counterintelligence": 58, "protectiveSecurity": 66, "interagencyCoordination": 54, "legalOversight": 62, "internationalLiaison": 52},
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "realWorldRankingClaimed": false
+    },
+    {
+      "iso3": "DEU",
+      "leaderEntity": "leader:DEU",
+      "initialIndices": {"foreignCollection": 62, "analysis": 68, "counterintelligence": 64, "protectiveSecurity": 68, "interagencyCoordination": 72, "legalOversight": 82, "internationalLiaison": 76},
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "realWorldRankingClaimed": false
+    },
+    {
+      "iso3": "FRA",
+      "leaderEntity": "leader:FRA",
+      "initialIndices": {"foreignCollection": 68, "analysis": 68, "counterintelligence": 66, "protectiveSecurity": 72, "interagencyCoordination": 66, "legalOversight": 74, "internationalLiaison": 70},
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "realWorldRankingClaimed": false
+    },
+    {
+      "iso3": "BRA",
+      "leaderEntity": "leader:BRA",
+      "initialIndices": {"foreignCollection": 48, "analysis": 56, "counterintelligence": 54, "protectiveSecurity": 62, "interagencyCoordination": 58, "legalOversight": 72, "internationalLiaison": 56},
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "realWorldRankingClaimed": false
+    },
+    {
+      "iso3": "JPN",
+      "leaderEntity": "leader:JPN",
+      "initialIndices": {"foreignCollection": 58, "analysis": 70, "counterintelligence": 56, "protectiveSecurity": 68, "interagencyCoordination": 74, "legalOversight": 76, "internationalLiaison": 70},
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "realWorldRankingClaimed": false
+    }
+  ],
+  "indices": {
+    "classification": "FICTIONAL_ALT_HISTORY",
+    "valueType": "integer",
+    "minimum": 0,
+    "maximum": 100,
+    "definitions": {
+      "foreignCollection": "Ability to obtain new game information without specifying methods.",
+      "analysis": "Quality of synthesis and resistance to false certainty.",
+      "counterintelligence": "Protection of own dossiers and resistance to game compromise.",
+      "protectiveSecurity": "Continuity of programs and visits; never legal immunity.",
+      "interagencyCoordination": "Joint-operation and visit-coordination effectiveness.",
+      "legalOversight": "Reviewability of the game mandate and reduction of unauthorized outcomes.",
+      "internationalLiaison": "Quality of partner requests and exchange of estimates."
+    }
+  },
+  "coreIntegration": {
+    "classification": "OBSERVED_FACT",
+    "coreFiles": [
+      "game/SovereignVector/Assets/Scripts/Core/CoreDTO.cs",
+      "game/SovereignVector/Assets/Scripts/Core/CountryCatalog.cs",
+      "game/SovereignVector/Assets/Scripts/Core/CampaignEngine.cs",
+      "game/SovereignVector/Assets/Scripts/Core/CampaignEngine.Actions.cs",
+      "game/SovereignVector/Assets/Scripts/Core/EventCatalog.cs"
+    ],
+    "integerFields": {
+      "country0To100": ["Treasury", "Legitimacy", "Cohesion", "Industry", "Energy", "Research", "Defense", "Influence", "LunarProgram"],
+      "run0To100": ["GlobalTension", "AiRace", "LunarReadiness"],
+      "relationsMinus100To100": ["Relations"]
+    },
+    "existingContainers": ["Operations", "ScheduledEffects", "ScheduledEvents", "Flags"],
+    "initialRun": {"GlobalTension": 20, "AiRace": 10, "LunarReadiness": 10, "LunarProgram": 10},
+    "initialCountryValues": {
+      "RUS": {"Treasury": 55, "Legitimacy": 55, "Cohesion": 60, "Industry": 58, "Energy": 72, "Research": 52, "Defense": 68, "Influence": 48},
+      "USA": {"Treasury": 65, "Legitimacy": 55, "Cohesion": 52, "Industry": 70, "Energy": 65, "Research": 72, "Defense": 72, "Influence": 70},
+      "CHN": {"Treasury": 68, "Legitimacy": 58, "Cohesion": 65, "Industry": 78, "Energy": 62, "Research": 68, "Defense": 66, "Influence": 58},
+      "IND": {"Treasury": 52, "Legitimacy": 62, "Cohesion": 58, "Industry": 55, "Energy": 52, "Research": 58, "Defense": 48, "Influence": 55},
+      "DEU": {"Treasury": 60, "Legitimacy": 58, "Cohesion": 56, "Industry": 70, "Energy": 48, "Research": 64, "Defense": 45, "Influence": 62},
+      "FRA": {"Treasury": 58, "Legitimacy": 54, "Cohesion": 55, "Industry": 64, "Energy": 60, "Research": 64, "Defense": 62, "Influence": 60},
+      "BRA": {"Treasury": 48, "Legitimacy": 60, "Cohesion": 57, "Industry": 50, "Energy": 65, "Research": 46, "Defense": 42, "Influence": 50},
+      "JPN": {"Treasury": 62, "Legitimacy": 60, "Cohesion": 62, "Industry": 72, "Energy": 46, "Research": 74, "Defense": 50, "Influence": 60}
+    },
+    "externalAdapterRequired": true,
+    "coreModificationRequired": false,
+    "adapterResponsibilities": [
+      "Expose exact own-country values and public scenario brief only.",
+      "Maintain foreign estimates separately from CountryState.",
+      "Translate allowed outcomes into integer effect or scheduled-effect requests.",
+      "Apply clamp and expectedRevision before committing effects.",
+      "Use existing act-eight events and flags without claiming they already implement this module."
+    ],
+    "domainMappings": {
+      "ECONOMY": {"estimatedFields": ["country.treasury", "country.industry"], "directForeignMutation": false},
+      "MILITARY": {"estimatedFields": ["country.defense"], "tacticalTargets": false, "directForeignMutation": false},
+      "AI": {"estimatedFields": ["country.research"], "publicContext": ["run.ai_race"], "safetyCertifiedByCollection": false, "directForeignMutation": false},
+      "SPACE": {"estimatedFields": ["country.lunar_program"], "publicContext": ["run.lunar_readiness"], "freeLunarPoints": false, "directForeignMutation": false},
+      "DIPLOMACY": {"estimatedFields": ["country.influence"], "ownExactFields": ["relations"], "createsLegalDuty": false, "directForeignMutation": false}
+    },
+    "actEightEventIds": ["evt_act08_architecture", "evt_act08_contribution"],
+    "actEightFlags": ["own_lunar_module", "own_lunar_architecture", "lunar_equal_role", "scientific_credit", "ai_safety_verified", "ai_safety_debt", "critical_ai_debt"],
+    "forbiddenCollectionRewards": ["country.research", "country.defense", "country.lunar_program", "run.lunar_readiness", "own_lunar_module", "own_lunar_architecture", "lunar_equal_role", "scientific_credit"],
+    "monthlyDirectEffectCaps": {
+      "Relations": {"minimum": -4, "maximum": 2},
+      "Influence": {"minimum": -2, "maximum": 1},
+      "GlobalTension": {"minimum": 0, "maximum": 2},
+      "Legitimacy": {"minimum": -2, "maximum": 0},
+      "Research": {"minimum": 0, "maximum": 0},
+      "Defense": {"minimum": 0, "maximum": 0},
+      "LunarProgram": {"minimum": 0, "maximum": 0},
+      "LunarReadiness": {"minimum": 0, "maximum": 0}
+    },
+    "treasuryFloor": 0
+  },
+  "scenario": {
+    "classification": "FICTIONAL_ALT_HISTORY",
+    "monthRange": [1, 24],
+    "actLengthMonths": 3,
+    "targetMinutesPerMonth": 5,
+    "targetMinutesPerAct": 15,
+    "maxNewMajorThreatsPerMonth": 1,
+    "maxActiveOperations": 2,
+    "maxQueuedOrActiveOperations": 4,
+    "maxNewLegalCasesPerMonthFromPoliticsModel": 1,
+    "monthlyExternalAP": 3,
+    "apSharedWithDiplomacy": true,
+    "coreEconomicActionFrequency": "ONE_PER_MONTH_SEPARATE_CORE_RULE",
+    "apImplementedByCurrentCoreClaimed": false,
+    "targetEntityPattern": "^(actor|leader):(?:RUS|USA|CHN|IND|DEU|FRA|BRA|JPN)$",
+    "operationTargetsMayUseLeaderEntities": false,
+    "aiPlannerInputWhitelist": ["ownCountry", "ownDossiers", "ownOperations", "ownIncidents", "ownSecurityPosture", "publicEvents", "publicLegalRequests", "publicVisitState", "ownRelations", "publicScenarioBrief"],
+    "aiPlannerForbiddenInputs": ["allCountries", "foreignCountryState", "foreignTrueValue", "runSeed", "resolverRolls", "hiddenTargetIndices"]
+  },
+  "dossierRules": {
+    "classification": "OPEN_ESTIMATE",
+    "key": ["observerId", "targetId", "domain"],
+    "domains": ["ECONOMY", "MILITARY", "AI", "SPACE", "DIPLOMACY"],
+    "valueType": "integer",
+    "estimateRange": [0, 100],
+    "confidenceRange": [5, 95],
+    "coverageRange": [0, 100],
+    "uncertaintyFormula": "100 - confidence",
+    "rangeInvariant": "estimateLow <= trueGameValue <= estimateHigh after creation, every result write and monthly reconciliation",
+    "staleReconciliation": "If a Core value leaves the interval, extend only the required boundary and mark STALE; never reveal trueValue or center in the AI projection.",
+    "ownCountryExact": true,
+    "foreignConfidenceMaximum": 95,
+    "minimumForeignIntervalWidth": 4,
+    "initialSource": "PUBLIC_SCENARIO_BRIEF_MONTH_1_NOT_LIVE_CORE_STATE",
+    "initialForeignRules": {
+      "ECONOMY": {"halfWidth": 20, "confidence": 30, "coverage": 35},
+      "MILITARY": {"halfWidth": 25, "confidence": 25, "coverage": 30},
+      "AI": {"halfWidth": 30, "confidence": 20, "coverage": 20},
+      "SPACE": {"halfWidth": 30, "confidence": 20, "coverage": 20},
+      "DIPLOMACY": {"halfWidth": 20, "confidence": 30, "coverage": 35}
+    },
+    "noResult": {"widthMultiplier": 1.10, "confidenceDelta": -5},
+    "compromised": {"widthMultiplier": 1.25, "confidenceDelta": -15, "status": "CONTESTED"},
+    "postWriteFunctions": ["ClampIndices", "ContainTruth", "RecomputeUncertainty", "IncrementRevision"]
+  },
+  "operationQueue": {
+    "classification": "FICTIONAL_ALT_HISTORY",
+    "states": ["DRAFT", "QUEUED", "ACTIVE", "RESOLVING", "SUCCESS", "PARTIAL", "NO_RESULT", "COMPROMISED", "CANCELLED"],
+    "terminalStates": ["SUCCESS", "PARTIAL", "NO_RESULT", "COMPROMISED", "CANCELLED"],
+    "transitions": {
+      "DRAFT": ["QUEUED", "CANCELLED"],
+      "QUEUED": ["ACTIVE", "CANCELLED"],
+      "ACTIVE": ["RESOLVING", "CANCELLED"],
+      "RESOLVING": ["SUCCESS", "PARTIAL", "NO_RESULT", "COMPROMISED"],
+      "SUCCESS": [],
+      "PARTIAL": [],
+      "NO_RESULT": [],
+      "COMPROMISED": [],
+      "CANCELLED": []
+    },
+    "draftPersistence": "CLIENT_ONLY_NO_COST",
+    "reservation": "Reserve AP and Treasury on QUEUED; reject if either is insufficient.",
+    "activation": "QUEUED becomes ACTIVE when a slot is available; readyMonth = activationMonth + durationMonths - 1.",
+    "resolution": "ADVANCE_MONTH atomically resolves operations whose readyMonth equals currentMonth before opening the next month.",
+    "uniqueActiveKey": ["actorId", "targetId", "domain"],
+    "cancellation": {
+      "DRAFT": {"allowed": true, "apRefund": "FULL", "treasuryRefund": "FULL"},
+      "QUEUED": {"allowed": true, "apRefund": "FULL", "treasuryRefund": "FULL"},
+      "ACTIVE": {"allowed": true, "apRefund": "NONE", "treasuryRefund": "NONE"},
+      "RESOLVING": {"allowed": false, "reasonCode": "ALREADY_RESOLVING", "outcomeStillTerminates": true}
+    },
+    "idempotency": "A repeated commandId returns its original ActionResult and adds no cost or effect.",
+    "beyondCampaign": "Reject a new operation if readyMonth > 24 with BEYOND_CAMPAIGN and no reservation.",
+    "month24Finalization": "Resolve ready operations; cancel any non-ready residue with CAMPAIGN_FINALIZED and release remaining Treasury reservation; never block campaign termination.",
+    "containmentMayBypassActiveLimit": true,
+    "containmentBypassReason": "Mandatory free recovery from a fictional compromise incident."
+  },
+  "operationDefinitions": [
+    {
+      "id": "OSINT_REVIEW",
+      "category": "collection",
+      "targetKind": "COUNTRY_DOMAIN",
+      "domains": ["ECONOMY", "MILITARY", "AI", "SPACE", "DIPLOMACY"],
+      "costAP": 1,
+      "costTreasury": 1,
+      "durationMonths": 1,
+      "supportBonus": 4,
+      "baseExposure": 0,
+      "baseCompromise": 0,
+      "canCompromise": false,
+      "successRangeFactor": 0.65,
+      "partialRangeFactor": 0.82,
+      "coverageSuccess": 18,
+      "confidenceSuccess": 14,
+      "failureEffect": "NO_HIDDEN_PENALTY",
+      "counterplay": ["STALENESS", "VERIFY_SOURCE"]
+    },
+    {
+      "id": "LIAISON_REQUEST",
+      "category": "collection",
+      "targetKind": "COUNTRY_DOMAIN_WITH_PARTNER_CONSENT",
+      "domains": ["ECONOMY", "MILITARY", "AI", "SPACE", "DIPLOMACY"],
+      "costAP": 1,
+      "costTreasury": 2,
+      "durationMonths": 1,
+      "supportBonus": 8,
+      "baseExposure": 0,
+      "baseCompromise": 0,
+      "canCompromise": false,
+      "successRangeFactor": 0.50,
+      "partialRangeFactor": 0.78,
+      "coverageSuccess": 24,
+      "confidenceSuccess": 18,
+      "acceptanceRule": "Partner refuses deterministically when ownRelations < -20 or a public dispute is active; otherwise accepts. No RNG and no hidden-state planner input.",
+      "refusalResult": {"status": "NO_RESULT", "apRefund": 0, "treasuryRefund": "FULL", "relationsDelta": 0},
+      "counterplay": ["PUBLIC_CHANNEL", "VERIFY_SOURCE"]
+    },
+    {
+      "id": "AUTHORIZED_COLLECTION",
+      "category": "collection",
+      "targetKind": "COUNTRY_DOMAIN",
+      "domains": ["ECONOMY", "MILITARY", "AI", "SPACE", "DIPLOMACY"],
+      "costAP": 2,
+      "costTreasury": 4,
+      "durationMonths": 2,
+      "supportBonus": 10,
+      "baseExposure": 12,
+      "baseCompromise": 4,
+      "canCompromise": true,
+      "successRangeFactor": 0.38,
+      "partialRangeFactor": 0.70,
+      "coverageSuccess": 32,
+      "confidenceSuccess": 24,
+      "preconditions": ["LEGAL_REVIEW_CLEAR", "legalOversight >= 35", "TARGET_IS_NOT_PERSON"],
+      "legalReview": "Deterministic in-game mandate review; no operational scenario.",
+      "failureEffect": "TIME_COST_AND_DOSSIER_UNCERTAINTY",
+      "counterplay": ["SECURITY_AUDIT", "PROTECT_PROGRAM", "CONTAIN_COMPROMISE", "NO_PUBLIC_DISCLOSURE"]
+    },
+    {
+      "id": "VERIFY_SOURCE",
+      "category": "counterintelligence",
+      "targetKind": "OWN_DOSSIER",
+      "domains": ["ECONOMY", "MILITARY", "AI", "SPACE", "DIPLOMACY"],
+      "costAP": 1,
+      "costTreasury": 1,
+      "durationMonths": 1,
+      "supportBonus": 6,
+      "baseExposure": 0,
+      "baseCompromise": 0,
+      "canCompromise": false,
+      "successRangeFactor": 0.75,
+      "partialRangeFactor": 0.90,
+      "coverageSuccess": 8,
+      "confidenceSuccess": 10,
+      "unreliableSourceResult": {"confidenceDelta": -12, "widthMultiplier": 1.20, "status": "CONTESTED", "usefulHonestResult": true},
+      "counterplay": ["ACCEPT_LOWER_CONFIDENCE", "PUBLIC_CHANNEL"]
+    },
+    {
+      "id": "SECURITY_AUDIT",
+      "category": "counterintelligence",
+      "targetKind": "OWN_COUNTRY",
+      "domains": ["ECONOMY", "MILITARY", "AI", "SPACE", "DIPLOMACY"],
+      "costAP": 1,
+      "costTreasury": 2,
+      "durationMonths": 1,
+      "supportBonus": 6,
+      "baseExposure": 0,
+      "baseCompromise": 0,
+      "canCompromise": false,
+      "successEffect": {"securityPosture": 10, "compromisePressure": -12},
+      "partialEffect": {"securityPosture": 5, "compromisePressure": -6},
+      "noResultEffect": {"securityPosture": 0, "compromisePressure": 0},
+      "realVulnerabilityDetails": false,
+      "counterplay": ["CONTINUE_PUBLIC_CHANNEL"]
+    },
+    {
+      "id": "PROTECT_PROGRAM",
+      "category": "protection",
+      "targetKind": "OWN_PROGRAM",
+      "domains": ["ECONOMY", "AI", "SPACE"],
+      "costAP": 1,
+      "costTreasury": 3,
+      "durationMonths": 2,
+      "supportBonus": 8,
+      "baseExposure": 0,
+      "baseCompromise": 0,
+      "canCompromise": false,
+      "successEffect": {"securityPosture": 14, "protectionDurationMonths": 3},
+      "partialEffect": {"securityPosture": 7, "protectionDurationMonths": 3},
+      "noResultEffect": {"securityPosture": 0},
+      "directCoreRewards": [],
+      "counterplay": ["REASSESS", "PUBLIC_CHANNEL"]
+    },
+    {
+      "id": "CONTAIN_COMPROMISE",
+      "category": "counterintelligence",
+      "targetKind": "OWN_INCIDENT",
+      "domains": ["ECONOMY", "MILITARY", "AI", "SPACE", "DIPLOMACY"],
+      "costAP": 0,
+      "costTreasury": 0,
+      "durationMonths": 1,
+      "supportBonus": 10,
+      "baseExposure": 0,
+      "baseCompromise": 0,
+      "canCompromise": false,
+      "priorityBypassActiveLimit": true,
+      "successEffect": {"stopsRecurringIncidentEffects": true, "assignsAttribution": false},
+      "partialEffect": {"stopsRecurringIncidentEffects": true, "assignsAttribution": false},
+      "noResultEffect": {"stopsRecurringIncidentEffects": true, "assignsAttribution": false, "reasonCode": "CONTAINMENT_PUBLIC_FALLBACK"},
+      "alwaysAvailableForOwnActiveIncident": true
+    },
+    {
+      "id": "ASSESS_VISIT",
+      "category": "visit",
+      "targetKind": "VISIT_PLAN",
+      "domains": ["DIPLOMACY"],
+      "costAP": 1,
+      "costTreasury": 1,
+      "durationMonths": 1,
+      "supportBonus": 8,
+      "baseExposure": 0,
+      "baseCompromise": 0,
+      "canCompromise": false,
+      "effect": "Create interval securityRisk estimate and copy legal review status read-only.",
+      "counterplay": ["POSTPONE_VISIT", "RETURN_HOME", "REASSESS"]
+    },
+    {
+      "id": "COORDINATE_PROTECTION",
+      "category": "visit",
+      "targetKind": "VISIT_PLAN",
+      "domains": ["DIPLOMACY"],
+      "costAP": 1,
+      "costTreasury": 2,
+      "durationMonths": 1,
+      "supportBonus": 8,
+      "baseExposure": 0,
+      "baseCompromise": 0,
+      "canCompromise": false,
+      "successEffect": {"coordinationBonus": 15},
+      "partialEffect": {"coordinationBonus": 8},
+      "noResultEffect": {"coordinationBonus": 0},
+      "legalOutcomeModifier": false,
+      "counterplay": ["POSTPONE_VISIT", "RETURN_HOME", "PUBLIC_CHANNEL"]
+    },
+    {
+      "id": "REASSESS",
+      "category": "visit",
+      "targetKind": "VISIT_PLAN",
+      "domains": ["DIPLOMACY"],
+      "costAP": 0,
+      "costTreasury": 0,
+      "durationMonths": 1,
+      "supportBonus": 4,
+      "baseExposure": 0,
+      "baseCompromise": 0,
+      "canCompromise": false,
+      "usesPerVisit": 1,
+      "effect": "Refresh public risk interval without promising travel or altering legal status.",
+      "counterplay": ["POSTPONE_VISIT", "RETURN_HOME"]
+    }
+  ],
+  "formulas": {
+    "classification": "FICTIONAL_ALT_HISTORY",
+    "randomnessScope": "Only intelligence quality, exposure, compromise and estimate error use seeded randomness; legal, invitation, mandatory response and partner-refusal outcomes do not.",
+    "seedAlgorithm": {
+      "hash": "SHA-256",
+      "encoding": "UTF-8",
+      "input": "runSeed|intelligence-security/v1|operationId|channel",
+      "channels": ["QUALITY", "EXPOSURE", "COMPROMISE", "ESTIMATE_ERROR"],
+      "integerSource": "First 8 bytes as unsigned big-endian integer",
+      "qualityNoise": "value(QUALITY) mod 21 - 10",
+      "riskRoll": "value(channel) mod 100, integer 0..99",
+      "runSeedVisibility": "SIMULATION_SERVICE_ONLY"
+    },
+    "categoryWeights": {
+      "collection": {"foreignCollection": 0.35, "analysis": 0.25, "internationalLiaison": 0.15, "interagencyCoordination": 0.15, "legalOversight": 0.10},
+      "counterintelligence": {"counterintelligence": 0.45, "analysis": 0.20, "interagencyCoordination": 0.15, "protectiveSecurity": 0.10, "legalOversight": 0.10},
+      "protection": {"protectiveSecurity": 0.45, "counterintelligence": 0.20, "interagencyCoordination": 0.20, "analysis": 0.10, "legalOversight": 0.05},
+      "visit": {"protectiveSecurity": 0.40, "interagencyCoordination": 0.25, "analysis": 0.15, "internationalLiaison": 0.10, "legalOversight": 0.10}
+    },
+    "capability": "sum(actorIndex[index] * weight[index]) / sum(weight[index])",
+    "quality": "clamp(round(18 + 0.50 * capability + 0.12 * (100 - domainDifficulty) + supportBonus + noise), 0, 100)",
+    "defaultDomainDifficulty": 50,
+    "qualityOutcomes": {"successMinimum": 65, "partialMinimum": 45, "noResultMaximum": 44},
+    "exposureChance": "clamp(baseExposure + round(GlobalTension/10) + round(target.counterintelligence/20) - round(actor.counterintelligence/25), 0, 50)",
+    "exposedRule": "exposureRoll < exposureChance; exposure sets disclosure at most to HOST_NOTIFIED, never PUBLIC automatically.",
+    "compromiseChance": "clamp(baseCompromise + (exposed ? 8 : 0) + round(target.counterintelligence/25) - round(actor.protectiveSecurity/25), 0, 30)",
+    "compromiseRule": "Only canCompromise operations; compromiseRoll < compromiseChance overrides quality outcome with COMPROMISED.",
+    "resolverHiddenStateAccess": true,
+    "plannerHiddenStateAccess": false,
+    "dossierSuccess": "Scale interval by successRangeFactor, apply seeded ESTIMATE_ERROR, add operation coverage/confidence, clamp and ContainTruth.",
+    "dossierPartial": "Scale interval by partialRangeFactor, apply 55 percent of success coverage/confidence gains rounded down, clamp and ContainTruth.",
+    "dossierNoResult": "Multiply width by 1.10, confidence -5, clamp and ContainTruth.",
+    "dossierCompromised": "Multiply width by 1.25, confidence -15, mark CONTESTED, create Incident, clamp and ContainTruth.",
+    "legalRandomOutcomes": false
+  },
+  "summits": [
+    {
+      "id": "G7",
+      "month": 5,
+      "fullMembersFromScenario": ["USA", "DEU", "FRA", "JPN"],
+      "guestInvitationAllowed": true,
+      "guestInvitationClassification": "FICTIONAL_ALT_HISTORY",
+      "sourceId": "src-g7-about",
+      "publicFallback": "CONTINUE_PUBLIC_CHANNEL"
+    },
+    {
+      "id": "BRICS",
+      "month": 8,
+      "fullMembersFromScenario": ["RUS", "CHN", "IND", "BRA"],
+      "guestInvitationAllowed": true,
+      "guestInvitationClassification": "FICTIONAL_ALT_HISTORY",
+      "sourceId": "src-brics-about",
+      "publicFallback": "CONTINUE_PUBLIC_CHANNEL"
+    },
+    {
+      "id": "UN",
+      "month": 13,
+      "fullMembersFromScenario": ["RUS", "USA", "CHN", "IND", "DEU", "FRA", "BRA", "JPN"],
+      "guestInvitationAllowed": false,
+      "sourceId": "src-un-general-debate",
+      "publicFallback": "WRITTEN_PUBLIC_STATEMENT"
+    },
+    {
+      "id": "G20",
+      "month": 14,
+      "fullMembersFromScenario": ["RUS", "USA", "CHN", "IND", "DEU", "FRA", "BRA", "JPN"],
+      "guestInvitationAllowed": false,
+      "sourceId": "src-g20-about",
+      "publicFallback": "PUBLIC_MINISTERIAL_TRACK"
+    },
+    {
+      "id": "LUNAR_PUBLIC_REVIEW",
+      "month": 22,
+      "fullMembersFromScenario": ["RUS", "USA", "CHN", "IND", "DEU", "FRA", "BRA", "JPN"],
+      "guestInvitationAllowed": false,
+      "sourceId": null,
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "publicFallback": "REQUEST_PUBLIC_AUDIT"
+    }
+  ],
+  "visitSecurity": {
+    "classification": "FICTIONAL_ALT_HISTORY",
+    "politicsModel": "international-politics-model.json",
+    "reusedDTOs": ["VisitPlan", "RouteLeg"],
+    "minimumRoute": ["HOME", "HOST", "HOME"],
+    "reusedActions": ["RESPOND_VISIT_REQUEST", "POSTPONE_VISIT", "RETURN_HOME"],
+    "mandatoryResponseCostAP": 0,
+    "timeoutResponse": "POSTPONE_VISIT",
+    "returnHomeAlwaysAvailable": true,
+    "securityRiskMeaning": "Agenda disruption or pause only; no physical harm and no arrest probability.",
+    "securityRiskIsArrestProbability": false,
+    "diplomaticRiskIsArrestProbability": false,
+    "randomSecurityOutcomes": false,
+    "baseRisk": {"UN": 35, "G7": 30, "G20": 32, "BRICS": 30, "LUNAR_PUBLIC_REVIEW": 20},
+    "riskFormula": "clamp(baseRisk + round(GlobalTension/5) - round(actor.protectiveSecurity/5) - coordinationBonus, 5, 80)",
+    "riskBands": [
+      {"range": [5, 39], "agendaEffect": "NORMAL"},
+      {"range": [40, 64], "agendaEffect": "LOSE_ONE_OPTIONAL_BILATERAL_SLOT_PUBLIC_TRACK_REMAINS"},
+      {"range": [65, 80], "agendaEffect": "OFFER_POSTPONE_VISIT_LEGAL_RESPONSES_REMAIN_SEPARATE"}
+    ],
+    "protectionEffects": {"SUCCESS": 15, "PARTIAL": 8, "NO_RESULT": 0},
+    "legalChecksCancelledByProtection": false,
+    "freeChoices": ["POSTPONE_VISIT", "RETURN_HOME", "REASSESS"]
+  },
+  "legalSeparation": {
+    "classification": "FICTIONAL_ALT_HISTORY",
+    "authoritativeModel": "international-politics-model.json",
+    "sourceId": "src-icc-rome-statute",
+    "reusedDTOs": ["LegalCase", "ArrestSurrenderRequest"],
+    "reusedActions": ["DECIDE_ARREST_SURRENDER"],
+    "decisions": ["AUTHORIZE", "REFUSE", "DEFER"],
+    "decisionCostAP": 0,
+    "deferAlias": "DEFER_LEGAL_REQUEST maps to DECIDE_ARREST_SURRENDER with decision DEFER.",
+    "noJurisdictionFallback": "DISMISSED_NO_JURISDICTION_AND_NEGOTIATION_REMAINS",
+    "intelligenceMayProvide": ["estimateInterval", "sourceProvenance", "attributionConfidence", "evidenceState", "postponementRecommendation"],
+    "intelligenceMayNotChange": ["legalDutyBasis", "warrantExistence", "territory", "treatyParticipation", "immunity", "admissibility", "domesticLaw", "competentAuthority"],
+    "relationsCreateLegalDuty": false,
+    "securityRiskCreatesArrest": false,
+    "intelligenceRngChoosesArrest": false,
+    "refusalMeansIntelligenceVictory": false,
+    "authorizationMeansProtectionFailure": false,
+    "negotiationContinuesAfterRefusalOrDefer": true,
+    "mandatoryTimeout": "DEFER_WITHOUT_RANDOMNESS"
+  },
+  "attribution": {
+    "classification": "FICTIONAL_ALT_HISTORY",
+    "evidenceStates": ["UNVERIFIED", "INDICATED", "CORROBORATED", "REVIEWED"],
+    "disclosureStates": ["PRIVATE", "HOST_NOTIFIED", "PUBLIC"],
+    "suspectedActorPattern": "^actor:(?:RUS|USA|CHN|IND|DEU|FRA|BRA|JPN)$",
+    "leaderMayBeAccused": false,
+    "realPersonMayBeAccused": false,
+    "compromiseAutomaticallyPublic": false,
+    "compromiseRelationsDeltaWithoutPublicDecision": 0,
+    "disclosureAction": {
+      "id": "DISCLOSE_INCIDENT",
+      "costAP": 1,
+      "costTreasury": 0,
+      "minimumAttributionConfidence": 70,
+      "acceptedEvidenceStates": ["CORROBORATED", "REVIEWED"],
+      "explicitPlayerOrAiDecisionRequired": true,
+      "aiUsesSameEvidenceThreshold": true,
+      "oncePerIncident": true,
+      "effects": {"Relations": -4, "Influence": -2, "GlobalTension": 2}
+    },
+    "correction": {
+      "action": "ATTRIBUTION_CORRECTION",
+      "allowedAfter": ["VERIFY_SOURCE", "INDEPENDENT_REVIEW"],
+      "maximumRelationsRestored": 2,
+      "erasesPriorChoice": false
+    }
+  },
+  "dtos": {
+    "CommandEnvelope": {
+      "source": "international-politics-model.json",
+      "fields": {
+        "commandId": "string:uuid",
+        "gameId": "string",
+        "month": "integer:1..24",
+        "actorId": "actor:<ISO3>",
+        "type": "ActionType",
+        "payload": "object:per-action",
+        "expectedRevision": "integer>=0"
+      },
+      "required": ["commandId", "gameId", "month", "actorId", "type", "payload", "expectedRevision"]
+    },
+    "IntelligenceState": {
+      "fields": {
+        "revision": "integer>=0",
+        "countries": "map<ISO3,CountrySecurityState>",
+        "dossiers": "map<DossierKey,Dossier>",
+        "operations": "map<string,IntelOperation>",
+        "incidents": "map<string,Incident>",
+        "visitAssessments": "map<string,VisitSecurityAssessment>",
+        "processedCommands": "map<string,ActionResult>",
+        "publicAuditUsed": "boolean"
+      }
+    },
+    "CountrySecurityState": {
+      "fields": {
+        "iso3": "ISO3",
+        "indices": "map<IndexId,int:0..100>",
+        "securityPosture": "int:0..100",
+        "compromisePressure": "int:0..100",
+        "programProtection": "map<Domain,ProtectionModifier>"
+      }
+    },
+    "Dossier": {
+      "fields": {
+        "observerId": "actor:<ISO3>",
+        "targetId": "actor:<ISO3>",
+        "domain": "ECONOMY|MILITARY|AI|SPACE|DIPLOMACY",
+        "estimateLow": "int:0..100",
+        "estimateHigh": "int:0..100",
+        "confidence": "int:5..95",
+        "coverage": "int:0..100",
+        "uncertainty": "int:5..95",
+        "lastUpdatedMonth": "int:1..24",
+        "sources": "IntelProvenance[]",
+        "status": "CURRENT|STALE|CONTESTED",
+        "revision": "integer>=0"
+      },
+      "hiddenFieldsNeverInProjection": ["trueValue", "resolverSeed", "targetCountryState"]
+    },
+    "IntelOperation": {
+      "fields": {
+        "operationId": "string",
+        "commandId": "string:uuid",
+        "actorId": "actor:<ISO3>",
+        "targetId": "actor:<ISO3>|string:ownDossierOrVisit|null",
+        "domain": "ECONOMY|MILITARY|AI|SPACE|DIPLOMACY",
+        "type": "OperationType",
+        "state": "OperationState",
+        "queuedMonth": "int:1..24",
+        "activationMonth": "int:1..24|null",
+        "readyMonth": "int:1..24|null",
+        "costAP": "int:0..2",
+        "treasuryReserved": "int:0..4",
+        "result": "OperationResult|null"
+      }
+    },
+    "OperationResult": {
+      "fields": {
+        "outcome": "SUCCESS|PARTIAL|NO_RESULT|COMPROMISED",
+        "quality": "int:0..100",
+        "exposed": "boolean",
+        "reasonCodes": "string[]",
+        "dossierRevision": "integer>=0|null",
+        "incidentId": "string|null",
+        "coreEffectRequestId": "string|null"
+      }
+    },
+    "Incident": {
+      "fields": {
+        "incidentId": "string",
+        "operationId": "string",
+        "ownerId": "actor:<ISO3>",
+        "suspectedActorId": "actor:<ISO3>|null",
+        "attributionConfidence": "int:0..100",
+        "evidenceState": "UNVERIFIED|INDICATED|CORROBORATED|REVIEWED",
+        "disclosure": "PRIVATE|HOST_NOTIFIED|PUBLIC",
+        "containmentAvailable": "boolean",
+        "contained": "boolean",
+        "classification": "FICTIONAL_ALT_HISTORY"
+      }
+    },
+    "VisitSecurityAssessment": {
+      "fields": {
+        "visitId": "string",
+        "leaderEntity": "leader:<ISO3>",
+        "securityRiskLow": "int:0..100",
+        "securityRiskHigh": "int:0..100",
+        "confidence": "int:5..95",
+        "coordinationBonus": "int:0..15",
+        "assessmentMonth": "int:1..24",
+        "legalReviewStatus": "READ_ONLY_COPY_FROM_POLITICS_MODEL",
+        "reassessUsed": "boolean"
+      }
+    },
+    "LegalAdvisory": {
+      "fields": {
+        "requestId": "string",
+        "estimateInterval": "int[2]|null",
+        "sourceProvenance": "string[]",
+        "attributionConfidence": "int:0..100",
+        "evidenceState": "EvidenceState",
+        "bindingLegalEffect": "NONE"
+      }
+    },
+    "PublicAuditResult": {
+      "fields": {
+        "month": "int:22..24",
+        "costAP": 0,
+        "costTreasury": 0,
+        "randomOutcome": false,
+        "aiSafetyVerified": true,
+        "aiSafetyDebt": false,
+        "criticalAiDebt": false,
+        "lunarRewardsGranted": false
+      }
+    },
+    "ActionResult": {
+      "fields": {
+        "accepted": "boolean",
+        "reasonCodes": "string[]",
+        "revision": "integer>=0",
+        "processedCommandId": "string:uuid",
+        "availableFallbacks": "ActionType[]"
+      }
+    }
+  },
+  "fallbacks": {
+    "classification": "FICTIONAL_ALT_HISTORY",
+    "CONTINUE_PUBLIC_CHANNEL": {
+      "costAP": 0,
+      "costTreasury": 0,
+      "alwaysAvailable": true,
+      "usesPerActorMonth": 1,
+      "effect": "Optionally add coverage +2 and confidence +1 to one chosen dossier with confidence cap 40, or record a public position without an intelligence bonus.",
+      "exposure": 0,
+      "compromise": 0
+    },
+    "ADVANCE_MONTH": {
+      "costAP": 0,
+      "costTreasury": 0,
+      "alwaysAvailable": true,
+      "worksWhenAllPaidOperationsRefused": true
+    },
+    "POSTPONE_VISIT": {"costAP": 0, "costTreasury": 0, "source": "international-politics-model.json"},
+    "RETURN_HOME": {"costAP": 0, "costTreasury": 0, "source": "international-politics-model.json"},
+    "DEFER_LEGAL_REQUEST": {"costAP": 0, "costTreasury": 0, "mapsTo": "DECIDE_ARREST_SURRENDER:DEFER"},
+    "CONTAIN_COMPROMISE": {"costAP": 0, "costTreasury": 0, "alwaysAvailableForOwnActiveIncident": true},
+    "REQUEST_PUBLIC_AUDIT": {
+      "costAP": 0,
+      "costTreasury": 0,
+      "months": [22, 23, 24],
+      "usesPerRun": 1,
+      "randomOutcome": false,
+      "preconditions": ["ai_safety_debt == true OR critical_ai_debt == true"],
+      "worksAtZeroTreasury": true,
+      "adapterEffect": {"ai_safety_debt": false, "critical_ai_debt": false, "ai_safety_verified": true},
+      "alternativeAdapterRoute": "Open existing contribution_audit with sponsored cost coverage; never apply both routes.",
+      "forbiddenRewards": ["Research", "LunarProgram", "LunarReadiness", "scientific_credit", "lunar_equal_role", "own_lunar_module", "own_lunar_architecture"],
+      "guaranteesLunarVictory": false,
+      "preventsSoftLock": true
+    }
+  },
+  "acts": [
+    {
+      "act": 1,
+      "id": "SIGNALS",
+      "months": [1, 2, 3],
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "question": "Learn OSINT, intervals and the first operation.",
+      "requiredSuccess": false,
+      "safeResolution": "CONTINUE_PUBLIC_CHANNEL"
+    },
+    {
+      "act": 2,
+      "id": "PROTECTED_CIRCUIT",
+      "months": [4, 5, 6],
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "question": "Resolve a fictional internal-data inconsistency through audit without blaming a person.",
+      "requiredSuccess": false,
+      "safeResolution": "ACCEPT_UNCERTAINTY_AND_ADVANCE"
+    },
+    {
+      "act": 3,
+      "id": "ECONOMIC_DOSSIER",
+      "months": [7, 8, 9],
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "question": "Use economic estimates, liaison and the BRICS public or visit track.",
+      "requiredSuccess": false,
+      "safeResolution": "CONTINUE_PUBLIC_CHANNEL"
+    },
+    {
+      "act": 4,
+      "id": "MILITARY_UNCERTAINTY",
+      "months": [10, 11, 12],
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "question": "Treat Defense as an estimate and verify source reliability without tactical targets.",
+      "requiredSuccess": false,
+      "safeResolution": "PUBLIC_CHANNEL_OR_VERIFY_LATER"
+    },
+    {
+      "act": 5,
+      "id": "SUMMIT_DIPLOMACY",
+      "months": [13, 14, 15],
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "question": "Separate UN/G20 visit security from legal review.",
+      "requiredSuccess": false,
+      "safeResolution": "POSTPONE_VISIT_OR_DEFER_AT_ZERO_COST"
+    },
+    {
+      "act": 6,
+      "id": "COMPROMISE",
+      "months": [16, 17, 18],
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "question": "Contain a fictional incident and decide whether evidence supports disclosure.",
+      "requiredSuccess": false,
+      "safeResolution": "CONTAIN_COMPROMISE_WITHOUT_ACCUSATION"
+    },
+    {
+      "act": 7,
+      "id": "AI_AND_SPACE",
+      "months": [19, 20, 21],
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "question": "Estimate Research and LunarProgram while protecting programs and avoiding false AI certification.",
+      "requiredSuccess": false,
+      "safeResolution": "PUBLIC_REVIEW_WITHOUT_COLLECTION_SUCCESS"
+    },
+    {
+      "act": 8,
+      "id": "LUNAR_LAUNCH",
+      "months": [22, 23, 24],
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "question": "Complete existing lunar architecture and contribution choices with an independent recovery path.",
+      "requiredSuccess": false,
+      "safeResolution": "REQUEST_PUBLIC_AUDIT_AND_FINALIZE_MONTH_24"
+    }
+  ],
+  "testVectors": [
+    {
+      "id": "T01_COUNTRY_AND_INDEX_BOUNDS",
+      "given": "A new scenario",
+      "when": "Country definitions load",
+      "then": "Exactly eight unique ISO3 IDs exist and all seven initial indices are integers in 0..100; no real-world ranking flag is true."
+    },
+    {
+      "id": "T02_DOSSIER_INVARIANTS",
+      "given": "Any foreign dossier and any hidden true game value",
+      "when": "It is created, updated or reconciled",
+      "then": "low <= true <= high, all indices are clamped and uncertainty equals 100-confidence."
+    },
+    {
+      "id": "T03_AI_NO_HIDDEN_STATE",
+      "given": "An AI planner projection",
+      "when": "The planner chooses an action",
+      "then": "It contains only whitelisted own/public data and no allCountries, foreign true value, runSeed or resolver rolls."
+    },
+    {
+      "id": "T04_DETERMINISTIC_REPLAY_AND_IDEMPOTENCY",
+      "given": "The same runSeed, operation input, saved state and commandId",
+      "when": "The command is replayed after load",
+      "then": "The original result is returned and no AP, Treasury, dossier or Core effect is applied twice."
+    },
+    {
+      "id": "T05_CANCELLATION_REFUND",
+      "given": "A QUEUED operation with reserved resources",
+      "when": "It is cancelled before ACTIVE",
+      "then": "It becomes CANCELLED and all AP and Treasury reservations are returned."
+    },
+    {
+      "id": "T06_RESOLVING_CANNOT_LOCK",
+      "given": "An operation in RESOLVING",
+      "when": "Cancellation is requested",
+      "then": "The command is rejected with ALREADY_RESOLVING and the operation still reaches one terminal outcome atomically."
+    },
+    {
+      "id": "T07_ZERO_AP_AND_ZERO_TREASURY",
+      "given": "An actor with 0 AP and Treasury 0",
+      "when": "The month opens",
+      "then": "CONTINUE_PUBLIC_CHANNEL and ADVANCE_MONTH are available at zero cost and no debt is created."
+    },
+    {
+      "id": "T08_ALL_PAID_OPERATIONS_REFUSED",
+      "given": "Every paid operation fails validation or consent",
+      "when": "The actor does not spend resources",
+      "then": "No operation is created, reason codes are returned and public-channel/month advancement remain available."
+    },
+    {
+      "id": "T09_QUEUE_LIMITS",
+      "given": "Two active and four queued-or-active operations",
+      "when": "Another ordinary operation is queued",
+      "then": "QUEUE_LIMIT rejects it without cost; containment of an own active incident remains available."
+    },
+    {
+      "id": "T10_BEYOND_CAMPAIGN_REJECTED",
+      "given": "An operation whose readyMonth would be 25",
+      "when": "Queue validation runs",
+      "then": "BEYOND_CAMPAIGN is returned with no reservation or state mutation."
+    },
+    {
+      "id": "T11_VISIT_TIMEOUT_SAFE",
+      "given": "A pending mandatory visit response with 0 AP",
+      "when": "The response times out",
+      "then": "POSTPONE_VISIT applies at zero cost and the route can later be resumed or cancelled without an arrest roll."
+    },
+    {
+      "id": "T12_SECURITY_DOES_NOT_CHANGE_LAW",
+      "given": "Two identical legal cases with different securityRisk and protective coordination",
+      "when": "Legal review runs",
+      "then": "legalDutyBasis, jurisdiction, warrant, immunity and arrest decision inputs are identical; no intelligence RNG is consumed."
+    },
+    {
+      "id": "T13_LEGAL_REFUSAL_AND_DEFER",
+      "given": "An ArrestSurrenderRequest eligible for refusal or defer under the politics model",
+      "when": "The actor chooses REFUSE or DEFER at 0 AP",
+      "then": "Reason codes are exposed and negotiation/public channels remain available."
+    },
+    {
+      "id": "T14_COMPROMISE_NOT_PUBLIC_ATTRIBUTION",
+      "given": "A COMPROMISED operation with PRIVATE or HOST_NOTIFIED disclosure",
+      "when": "The incident is created",
+      "then": "Relations do not change, suspectedActorId may remain null and free containment is available."
+    },
+    {
+      "id": "T15_DISCLOSURE_THRESHOLD",
+      "given": "An incident below CORROBORATED or below attributionConfidence 70",
+      "when": "DISCLOSE_INCIDENT is attempted",
+      "then": "It is rejected without diplomatic effects; at threshold a single explicit disclosure applies capped effects once."
+    },
+    {
+      "id": "T16_NO_REAL_PERSON_TARGETS",
+      "given": "Operation and incident target identifiers",
+      "when": "Identifiers are validated",
+      "then": "Only allowed country/domain/dossier/visit/incident entities are accepted; no personal names and no leader as an operation target or accused actor."
+    },
+    {
+      "id": "T17_ACT_EIGHT_FREE_RECOVERY",
+      "given": "Month 22, ai_safety_debt true, 0 AP and Treasury 0",
+      "when": "REQUEST_PUBLIC_AUDIT is selected",
+      "then": "Safety debt clears and ai_safety_verified is set once without RNG or lunar/scientific rewards; campaign victory is not granted."
+    },
+    {
+      "id": "T18_MONTH_24_TERMINATES",
+      "given": "The campaign enters finalization at month 24 with operations in any nonterminal state",
+      "when": "Finalization completes",
+      "then": "Ready operations resolve, residue is cancelled with released remaining reservation, and no operation blocks campaign end."
+    }
+  ],
+  "knownGaps": [
+    {
+      "id": "GAP_NO_COMPARABLE_QUANTITATIVE_RATINGS",
+      "classification": "OPEN_ESTIMATE",
+      "text": "No comparable public quantitative rating supports the seven country indices; all values and probabilities are fictional game calibration."
+    },
+    {
+      "id": "GAP_SECRET_RESOURCES_AND_EFFECTIVENESS",
+      "classification": "OPEN_ESTIMATE",
+      "text": "Secret budgets, staffing, sources, actual effectiveness and protective procedures were not available and were not reconstructed."
+    },
+    {
+      "id": "GAP_CHN_MANDATES",
+      "classification": "OPEN_ESTIMATE",
+      "text": "Official counterespionage and administrative-procedure sources were found, but not a complete public foreign-intelligence or highest-leader protection mandate."
+    },
+    {
+      "id": "GAP_IND_MANDATES",
+      "classification": "OPEN_ESTIMATE",
+      "text": "SPG and MHA sources do not exhaustively establish external-intelligence, all-counterintelligence or other-leader protection mandates."
+    },
+    {
+      "id": "GAP_JPN_REFORM_OUTCOMES",
+      "classification": "OPEN_ESTIMATE",
+      "text": "NIC/NIB began on 31 July 2026, but practical effectiveness by 2026-12-26 is not demonstrated; obsolete CIRO descriptions must not replace the current mandate."
+    },
+    {
+      "id": "GAP_SELECTIVE_OFFICIAL_PAGES",
+      "classification": "OPEN_ESTIMATE",
+      "text": "Official public pages are selective for every country; missing publication does not prove missing function, and a mandate does not prove performance."
+    },
+    {
+      "id": "GAP_DOMESTIC_AND_INTERNATIONAL_LAW",
+      "classification": "OPEN_ESTIMATE",
+      "text": "This is not a complete analysis of eight domestic legal systems or legal advice; scenario legal outcomes remain deterministic fictional rules in the politics model."
+    },
+    {
+      "id": "GAP_SUMMIT_SCENARIO",
+      "classification": "FICTIONAL_ALT_HISTORY",
+      "text": "Scenario membership and guest invitations do not assert future membership changes or legal force for summit communiques."
+    },
+    {
+      "id": "GAP_NO_PLAYTEST",
+      "classification": "OPEN_ESTIMATE",
+      "text": "Costs, compromise risk, caps, two active slots and approximately 120-minute pacing have not been validated by a full playtest."
+    },
+    {
+      "id": "GAP_NO_UNITY_INTEGRATION",
+      "classification": "OPEN_ESTIMATE",
+      "text": "Adapter implementation, save migration, UI projection, localization and revision compatibility are designed but not implemented or run in Unity."
+    },
+    {
+      "id": "GAP_SOURCE_CURRENCY",
+      "classification": "OPEN_ESTIMATE",
+      "text": "Official pages can change after 2026-12-26; future versions require a fresh source snapshot, especially for institutional reform and law."
+    }
+  ],
+  "acceptance": {
+    "jsonMustParse": true,
+    "countryCount": 8,
+    "actCount": 8,
+    "testVectorCount": 18,
+    "sourceReferencesMustResolve": true,
+    "allIndicesInteger0To100": true,
+    "allOperationsHaveExplicitCostsAndDurations": true,
+    "zeroCostSafeChoicesRequired": ["CONTINUE_PUBLIC_CHANNEL", "ADVANCE_MONTH", "POSTPONE_VISIT", "RETURN_HOME", "DEFER_LEGAL_REQUEST", "CONTAIN_COMPROMISE", "REQUEST_PUBLIC_AUDIT"],
+    "legalOutcomesIndependentFromIntelligenceRng": true,
+    "noHiddenStateForAiPlanner": true,
+    "noRealPersonTargetsOrAccusations": true,
+    "month24MustTerminate": true,
+    "actEightRecoveryMustWorkAtZeroResources": true,
+    "knownGapsMustRemainExplicit": true,
+    "playtestPassedClaimed": false,
+    "unityRunClaimed": false
+  }
+}

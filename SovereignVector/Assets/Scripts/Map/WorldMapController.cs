@@ -649,7 +649,8 @@ namespace SovereignVector.Map
                 foreach (WorldMapPointData source in polygon.points)
                 {
                     Vector2 point = new Vector2(source.x, source.y);
-                    if (float.IsFinite(point.x) && float.IsFinite(point.y) && seen.Add(point))
+                    if (!float.IsNaN(point.x) && !float.IsInfinity(point.x) &&
+                        !float.IsNaN(point.y) && !float.IsInfinity(point.y) && seen.Add(point))
                         points.Add(point);
                 }
                 if (points.Count < 3)

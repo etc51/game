@@ -6,6 +6,7 @@ using TMPro;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.TextCore.LowLevel;
 
 public static class PrototypeBootstrap
@@ -21,6 +22,7 @@ public static class PrototypeBootstrap
         ConfigureTextures();
         ConfigureFont();
         ConfigureMaterials();
+        ConfigureRuntimeShaders();
 
         var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
         var cameraObject = new GameObject("MainCamera");
@@ -119,6 +121,36 @@ public static class PrototypeBootstrap
         CreateUnlit("MapSelection", true, new Color(1f, 0.62f, 0.18f, 0.70f));
         CreateSpriteMaterial("MapBorder");
         CreateSpriteMaterial("EffectsLine");
+    }
+
+    private static void ConfigureRuntimeShaders()
+    {
+        string[] names =
+        {
+            "SovereignVector/Environment/Current",
+            "SovereignVector/Environment/Cloud",
+            "SovereignVector/Environment/Storm",
+            "SovereignVector/Environment/Line"
+        };
+        UnityEngine.Object[] settings = AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/GraphicsSettings.asset");
+        if (settings.Length == 0) throw new InvalidOperationException("GraphicsSettings asset not found.");
+        var serialized = new SerializedObject(settings[0]);
+        SerializedProperty included = serialized.FindProperty("m_AlwaysIncludedShaders");
+        if (included == null) throw new InvalidOperationException("Always Included Shaders property not found.");
+        foreach (string name in names)
+        {
+            Shader shader = Shader.Find(name);
+            if (shader == null) throw new FileNotFoundException("Runtime environment shader not found", name);
+            bool exists = false;
+            for (int i = 0; i < included.arraySize; i++)
+                exists |= included.GetArrayElementAtIndex(i).objectReferenceValue == shader;
+            if (exists) continue;
+            int index = included.arraySize;
+            included.InsertArrayElementAtIndex(index);
+            included.GetArrayElementAtIndex(index).objectReferenceValue = shader;
+        }
+        serialized.ApplyModifiedPropertiesWithoutUndo();
+        AssetDatabase.SaveAssets();
     }
 
     private static void CreateUnlit(string name, bool transparent, Color color)

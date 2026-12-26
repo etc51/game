@@ -1,4 +1,5 @@
 using System;
+using SovereignVector.Difficulty;
 
 namespace SovereignVector.Core
 {
@@ -34,7 +35,8 @@ namespace SovereignVector.Core
             if (State.GlobalTension > 60)
                 reliability -= (State.GlobalTension - 60) * 0.5;
             reliability -= State.GetPlayer().TradeRestrictions.Count * 3;
-            return Clamp((int)Math.Round(reliability), 5, 95);
+            int baseReliability = Clamp((int)Math.Round(reliability), 5, 95);
+            return GetCurrentDifficulty().Modifiers.ApplyLunarReliability(baseReliability);
         }
 
         public MissionResult GetLunarMissionPreview()
@@ -74,19 +76,20 @@ namespace SovereignVector.Core
                 return false;
             }
             CountryState player = State.GetPlayer();
-            if (State.LunarReadiness < 40)
+            DifficultyModifiers modifiers = GetCurrentDifficulty().Modifiers;
+            if (State.LunarReadiness < modifiers.MinimumLunarReadiness)
             {
-                reason = "Лунная готовность должна быть не ниже 40.";
+                reason = "Лунная готовность должна быть не ниже " + modifiers.MinimumLunarReadiness + ".";
                 return false;
             }
-            if (player.Industry < 45)
+            if (player.Industry < modifiers.MinimumLunarIndustry)
             {
-                reason = "Производство для запуска должно быть не ниже 45.";
+                reason = "Производство для запуска должно быть не ниже " + modifiers.MinimumLunarIndustry + ".";
                 return false;
             }
-            if (player.Research < 45)
+            if (player.Research < modifiers.MinimumLunarResearch)
             {
-                reason = "Исследования для запуска должны быть не ниже 45.";
+                reason = "Исследования для запуска должны быть не ниже " + modifiers.MinimumLunarResearch + ".";
                 return false;
             }
             int cost = GetLunarMissionCost();

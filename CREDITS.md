@@ -37,3 +37,10 @@
 - Это оригинальные обобщённые маркеры классов, а не модели конкретной реальной техники. В финальных PNG нет пикселей сторонних наборов (`third_party_pixels_in_final = false` в манифестах).
 - Референсные превью Kenney/OpenGameArt хранятся только во вложенных `_research` и не входят в Unity Assets или сборку.
 - Контактные листы визуально проверены; исходные размеры, прозрачность и SHA-256 указаны в `SourceAssets/Units/asset_manifest.json` и `SourceAssets/Effects/asset_manifest.json`.
+
+## NASA — текстура Луны
+
+- `SovereignVector/Assets/Resources/Space/moon-lroc-color-2k.jpg`: NASA CGI Moon Kit, 2019 LROC color map, визуализация NASA/Goddard/Scientific Visualization Studio; визуализатор Ernie Wright (USRA), научный консультант Noah Petro (NASA/GSFC).
+- Официальная страница: https://science.nasa.gov/svs/cgi-moon-kit/ ; условия использования: https://www.nasa.gov/nasa-brand-center/images-and-media/ .
+- Файл получен из официального NASA-домена без изменения байтов. Размеры, источник и SHA-256 зафиксированы в `SovereignVector/Assets/Resources/Space/SOURCES.md`.
+- NASA указана как источник; одобрение игры NASA не заявляется и не подразумевается.
